@@ -1,0 +1,133 @@
+{
+  "format": "story-editor-sync-chapter",
+  "id": "sevnf9ft",
+  "nodes": {
+    "lcalbv8k": {
+      "children": [
+        "1yn74b49"
+      ],
+      "id": "lcalbv8k",
+      "props": {
+        "slug": "chapter_1_test"
+      },
+      "textId": "Chapter_1_test",
+      "type": "scene"
+    },
+    "1yn74b49": {
+      "children": [
+        "e1g385f4",
+        "o7dm1fil",
+        "1hozhl06",
+        "x1fnffyq",
+        "z8y233c0"
+      ],
+      "id": "1yn74b49",
+      "props": {
+        "dirs": [
+          "forward"
+        ]
+      },
+      "textId": "Abc",
+      "type": "move"
+    },
+    "e1g385f4": {
+      "children": [],
+      "id": "e1g385f4",
+      "props": {},
+      "textId": "Player berjalan",
+      "type": "narration"
+    },
+    "o7dm1fil": {
+      "children": [],
+      "id": "o7dm1fil",
+      "props": {},
+      "textId": "Pilih apa ?",
+      "type": "narration"
+    },
+    "1hozhl06": {
+      "children": [
+        "85vm0bvh",
+        "xdl9g3eo"
+      ],
+      "id": "1hozhl06",
+      "props": {},
+      "textId": "2",
+      "type": "choice"
+    },
+    "85vm0bvh": {
+      "children": [],
+      "id": "85vm0bvh",
+      "props": {},
+      "textId": "Kamu memilih 2",
+      "type": "narration"
+    },
+    "xdl9g3eo": {
+      "children": [],
+      "id": "xdl9g3eo",
+      "props": {},
+      "textId": "",
+      "type": "end"
+    },
+    "x1fnffyq": {
+      "children": [
+        "qvzi80cn",
+        "my8l6sp1"
+      ],
+      "id": "x1fnffyq",
+      "props": {
+        "sticky": false,
+        "timeoutDefault": true
+      },
+      "textId": "1",
+      "type": "choice"
+    },
+    "qvzi80cn": {
+      "children": [],
+      "id": "qvzi80cn",
+      "props": {},
+      "textId": "Kamu memilih 1",
+      "type": "narration"
+    },
+    "my8l6sp1": {
+      "children": [],
+      "id": "my8l6sp1",
+      "props": {},
+      "textId": "",
+      "type": "end"
+    },
+    "z8y233c0": {
+      "children": [
+        "1anhamyk",
+        "hht78yd2"
+      ],
+      "id": "z8y233c0",
+      "props": {},
+      "textId": "Ambil",
+      "type": "choice"
+    },
+    "1anhamyk": {
+      "children": [],
+      "id": "1anhamyk",
+      "props": {
+        "args": {
+          "item": "key_room"
+        },
+        "kind": "item_add"
+      },
+      "textId": "Kunci ABC",
+      "type": "event"
+    },
+    "hht78yd2": {
+      "children": [],
+      "id": "hht78yd2",
+      "props": {},
+      "textId": "Kamu mendapatkan kuncu",
+      "type": "narration"
+    }
+  },
+  "rootIds": [
+    "lcalbv8k"
+  ],
+  "title": "Chapter_1_test",
+  "version": 1
+}

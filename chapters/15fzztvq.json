@@ -1,0 +1,2374 @@
+{
+  "format": "story-editor-sync-chapter",
+  "id": "15fzztvq",
+  "nodes": {
+    "ugzgqzs4": {
+      "children": [
+        "3b0acul9",
+        "jm9ocq5y",
+        "p3z8e2o1",
+        "yonsdogz",
+        "3lvht9am",
+        "dvlkqktq",
+        "x4jas9u6",
+        "b9qnq69i",
+        "2hihg2l2",
+        "7p0ao65y"
+      ],
+      "id": "ugzgqzs4",
+      "props": {
+        "slug": "room"
+      },
+      "textId": "Room",
+      "type": "scene"
+    },
+    "3b0acul9": {
+      "children": [],
+      "id": "3b0acul9",
+      "props": {},
+      "textId": "Converted from test.ink (Unity). Directions: N = depan, S = belakang, W = kiri, E = kanan.",
+      "type": "note"
+    },
+    "jm9ocq5y": {
+      "children": [],
+      "id": "jm9ocq5y",
+      "props": {
+        "args": {
+          "name": "Room"
+        },
+        "kind": "location"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "p3z8e2o1": {
+      "children": [],
+      "id": "p3z8e2o1",
+      "props": {
+        "args": {
+          "key": "footstep_sound",
+          "value": "footstep_tiles"
+        },
+        "kind": "info_stats"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "yonsdogz": {
+      "children": [],
+      "id": "yonsdogz",
+      "props": {},
+      "textId": "Kamu terbangun di sebuah tempat yang gelap, kamu melihat bahwa sepertinya kamu di sebuah ruangan. Namun kamu tidak bisa bergerak. Kamu menyadari bahwa kamu duduk di kursi dengan tangan diikat.",
+      "type": "narration"
+    },
+    "3lvht9am": {
+      "children": [
+        "rl251flx",
+        "mlcci94p",
+        "l7jvwogf",
+        "0mhwequ2",
+        "wdlwdeo4",
+        "homxgsib",
+        "b201n6mm",
+        "69jngwpr"
+      ],
+      "id": "3lvht9am",
+      "props": {},
+      "textId": "Lepas tali",
+      "type": "choice"
+    },
+    "rl251flx": {
+      "children": [],
+      "id": "rl251flx",
+      "props": {},
+      "textId": "Kamu mencoba melepaskan tali di tanganmu.",
+      "type": "narration"
+    },
+    "mlcci94p": {
+      "children": [],
+      "id": "mlcci94p",
+      "props": {
+        "args": {
+          "name": "cut_rope"
+        },
+        "kind": "sfx"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "l7jvwogf": {
+      "children": [],
+      "id": "l7jvwogf",
+      "props": {
+        "args": {
+          "name": "cut_rope_release"
+        },
+        "kind": "sfx"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "0mhwequ2": {
+      "children": [],
+      "id": "0mhwequ2",
+      "props": {},
+      "textId": "Dan berhasil.",
+      "type": "narration"
+    },
+    "wdlwdeo4": {
+      "children": [],
+      "id": "wdlwdeo4",
+      "props": {
+        "args": {
+          "seconds": 1
+        },
+        "kind": "delay"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "homxgsib": {
+      "children": [],
+      "id": "homxgsib",
+      "props": {},
+      "textId": "Kamu pun melihat-lihat di sekelilingmu",
+      "type": "narration"
+    },
+    "b201n6mm": {
+      "children": [],
+      "id": "b201n6mm",
+      "props": {
+        "args": {
+          "text": "Gunakan [WASD] untuk bergerak, atau tekan [H] pada keyboard untuk bantuan"
+        },
+        "kind": "tutorial"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "69jngwpr": {
+      "children": [],
+      "id": "69jngwpr",
+      "props": {
+        "target": "Room_Loop"
+      },
+      "textId": "Room_Loop",
+      "type": "jump"
+    },
+    "dvlkqktq": {
+      "children": [],
+      "id": "dvlkqktq",
+      "props": {
+        "name": "Room_Loop"
+      },
+      "textId": "Room_Loop",
+      "type": "label"
+    },
+    "x4jas9u6": {
+      "children": [
+        "i8wrhh22",
+        "um1ppz3h"
+      ],
+      "id": "x4jas9u6",
+      "props": {
+        "dirs": [
+          "forward"
+        ]
+      },
+      "textId": "Jalan ke depan",
+      "type": "move"
+    },
+    "i8wrhh22": {
+      "children": [],
+      "id": "i8wrhh22",
+      "props": {},
+      "textId": "Kamu melihat pintu di depanmu",
+      "type": "narration"
+    },
+    "um1ppz3h": {
+      "children": [
+        "fyy82sag",
+        "k7n2uzoc",
+        "83n0r1vq",
+        "6kwvdhvp",
+        "hbxjrsjw"
+      ],
+      "id": "um1ppz3h",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Buka",
+      "type": "choice"
+    },
+    "fyy82sag": {
+      "children": [],
+      "id": "fyy82sag",
+      "props": {},
+      "textId": "Kamu mencoba membuka pintunya...",
+      "type": "narration"
+    },
+    "k7n2uzoc": {
+      "children": [],
+      "id": "k7n2uzoc",
+      "props": {
+        "args": {
+          "name": "door_locked"
+        },
+        "kind": "sfx"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "83n0r1vq": {
+      "children": [],
+      "id": "83n0r1vq",
+      "props": {},
+      "textId": "...namun tidak bisa. Sepertinya terkunci",
+      "type": "narration"
+    },
+    "6kwvdhvp": {
+      "children": [
+        "o8bgidar"
+      ],
+      "id": "6kwvdhvp",
+      "props": {
+        "condition": {
+          "has": true,
+          "key": "door_key",
+          "kind": "item"
+        }
+      },
+      "textId": "",
+      "type": "if"
+    },
+    "o8bgidar": {
+      "children": [
+        "0p49a9t9",
+        "311t95pa",
+        "cfutleji",
+        "c8i4w26s",
+        "m48so1jr",
+        "ueyopqxb",
+        "9tmq7sgl",
+        "nw0m2mz3"
+      ],
+      "id": "o8bgidar",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Pakai kunci",
+      "type": "choice"
+    },
+    "0p49a9t9": {
+      "children": [],
+      "id": "0p49a9t9",
+      "props": {},
+      "textId": "Kamu membuka pintu itu menggunakan kunci...",
+      "type": "narration"
+    },
+    "311t95pa": {
+      "children": [],
+      "id": "311t95pa",
+      "props": {
+        "args": {
+          "name": "door_unlocking"
+        },
+        "kind": "sfx"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "cfutleji": {
+      "children": [],
+      "id": "cfutleji",
+      "props": {
+        "args": {
+          "name": "door_wood_open"
+        },
+        "kind": "sfx"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "c8i4w26s": {
+      "children": [],
+      "id": "c8i4w26s",
+      "props": {
+        "args": {
+          "name": "bgm_forest"
+        },
+        "kind": "bgm"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "m48so1jr": {
+      "children": [],
+      "id": "m48so1jr",
+      "props": {
+        "args": {
+          "name": "door_wood_close"
+        },
+        "kind": "sfx"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "ueyopqxb": {
+      "children": [],
+      "id": "ueyopqxb",
+      "props": {},
+      "textId": "...dan berhasil keluar",
+      "type": "narration"
+    },
+    "9tmq7sgl": {
+      "children": [],
+      "id": "9tmq7sgl",
+      "props": {
+        "args": {
+          "seconds": 1
+        },
+        "kind": "delay"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "nw0m2mz3": {
+      "children": [],
+      "id": "nw0m2mz3",
+      "props": {},
+      "textId": "",
+      "type": "next"
+    },
+    "hbxjrsjw": {
+      "children": [
+        "2ex2ozj9"
+      ],
+      "id": "hbxjrsjw",
+      "props": {},
+      "textId": "",
+      "type": "else"
+    },
+    "2ex2ozj9": {
+      "children": [],
+      "id": "2ex2ozj9",
+      "props": {
+        "target": "Room_Loop"
+      },
+      "textId": "Room_Loop",
+      "type": "jump"
+    },
+    "b9qnq69i": {
+      "children": [
+        "7oftr7zd",
+        "5f9ei4mv"
+      ],
+      "id": "b9qnq69i",
+      "props": {
+        "dirs": [
+          "back"
+        ]
+      },
+      "textId": "Jalan ke belakang",
+      "type": "move"
+    },
+    "7oftr7zd": {
+      "children": [],
+      "id": "7oftr7zd",
+      "props": {},
+      "textId": "Kamu melihat kursi tempat kamu duduk sebelumnya",
+      "type": "narration"
+    },
+    "5f9ei4mv": {
+      "children": [
+        "3zi9c2y7",
+        "8s28jead"
+      ],
+      "id": "5f9ei4mv",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Cek kursi",
+      "type": "choice"
+    },
+    "3zi9c2y7": {
+      "children": [],
+      "id": "3zi9c2y7",
+      "props": {},
+      "textId": "Kamu mengecek kursi itu, namun kamu tidak melihat apapun yang menarik perhatianmu",
+      "type": "narration"
+    },
+    "8s28jead": {
+      "children": [],
+      "id": "8s28jead",
+      "props": {
+        "target": "Room_Loop"
+      },
+      "textId": "Room_Loop",
+      "type": "jump"
+    },
+    "2hihg2l2": {
+      "children": [
+        "49126gx2"
+      ],
+      "id": "2hihg2l2",
+      "props": {
+        "dirs": [
+          "left"
+        ]
+      },
+      "textId": "Jalan ke kiri",
+      "type": "move"
+    },
+    "49126gx2": {
+      "children": [],
+      "id": "49126gx2",
+      "props": {},
+      "textId": "Kamu melihat barang-barang yang tertutup dengan debu, dan tidak ada yang menarik perhatianmu",
+      "type": "narration"
+    },
+    "7p0ao65y": {
+      "children": [
+        "tcnhcgzw",
+        "z5v5y8u0"
+      ],
+      "id": "7p0ao65y",
+      "props": {
+        "dirs": [
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kanan",
+      "type": "move"
+    },
+    "tcnhcgzw": {
+      "children": [
+        "xtqzs9c2",
+        "z4cq8zyl",
+        "zer6ey2m"
+      ],
+      "id": "tcnhcgzw",
+      "props": {
+        "condition": {
+          "has": false,
+          "key": "door_key",
+          "kind": "item"
+        }
+      },
+      "textId": "",
+      "type": "if"
+    },
+    "xtqzs9c2": {
+      "children": [],
+      "id": "xtqzs9c2",
+      "props": {},
+      "textId": "Kamu melihat sesuatu yang terlihat mengkilap",
+      "type": "narration"
+    },
+    "z4cq8zyl": {
+      "children": [
+        "zniv5es0",
+        "q9zcopbd",
+        "cjpgr4sc",
+        "fm87j1cq",
+        "7c6yo2i5",
+        "ewb1zvv2"
+      ],
+      "id": "z4cq8zyl",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Ambil",
+      "type": "choice"
+    },
+    "zniv5es0": {
+      "children": [],
+      "id": "zniv5es0",
+      "props": {},
+      "textId": "Kamu mengambil benda itu dan membersihkannya dari debu. Setelah bersih, kamu menyadari bahwa itu adalah sebuah kunci",
+      "type": "narration"
+    },
+    "q9zcopbd": {
+      "children": [],
+      "id": "q9zcopbd",
+      "props": {
+        "args": {
+          "name": "get_key"
+        },
+        "kind": "sfx"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "cjpgr4sc": {
+      "children": [],
+      "id": "cjpgr4sc",
+      "props": {
+        "args": {
+          "item": "door_key"
+        },
+        "kind": "item_add"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "fm87j1cq": {
+      "children": [],
+      "id": "fm87j1cq",
+      "props": {
+        "args": {
+          "name": "access_inventory"
+        },
+        "kind": "event"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "7c6yo2i5": {
+      "children": [],
+      "id": "7c6yo2i5",
+      "props": {
+        "args": {
+          "text": "Kamu bisa membuka inventory dengan tombol I"
+        },
+        "kind": "tutorial"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "ewb1zvv2": {
+      "children": [],
+      "id": "ewb1zvv2",
+      "props": {
+        "target": "Room_Loop"
+      },
+      "textId": "Room_Loop",
+      "type": "jump"
+    },
+    "zer6ey2m": {
+      "children": [
+        "5iv3zok2",
+        "bjn1y4sw"
+      ],
+      "id": "zer6ey2m",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Jangan ambil",
+      "type": "choice"
+    },
+    "5iv3zok2": {
+      "children": [],
+      "id": "5iv3zok2",
+      "props": {},
+      "textId": "Kamu memutuskan tidak mengambil benda itu",
+      "type": "narration"
+    },
+    "bjn1y4sw": {
+      "children": [],
+      "id": "bjn1y4sw",
+      "props": {
+        "target": "Room_Loop"
+      },
+      "textId": "Room_Loop",
+      "type": "jump"
+    },
+    "z5v5y8u0": {
+      "children": [
+        "9dlzm3hv"
+      ],
+      "id": "z5v5y8u0",
+      "props": {},
+      "textId": "",
+      "type": "else"
+    },
+    "9dlzm3hv": {
+      "children": [],
+      "id": "9dlzm3hv",
+      "props": {},
+      "textId": "Kamu tidak melihat apapun yang menarik perhatianmu",
+      "type": "narration"
+    },
+    "uz0jj45j": {
+      "children": [
+        "uivx099k",
+        "up8p13zj",
+        "55qbygw7",
+        "beraq04h",
+        "cdinqfl0",
+        "na25n6m6"
+      ],
+      "id": "uz0jj45j",
+      "props": {
+        "slug": "outside_room"
+      },
+      "textId": "Outside_Room",
+      "type": "scene"
+    },
+    "uivx099k": {
+      "children": [],
+      "id": "uivx099k",
+      "props": {
+        "args": {
+          "name": "Forest"
+        },
+        "kind": "location"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "up8p13zj": {
+      "children": [],
+      "id": "up8p13zj",
+      "props": {
+        "args": {
+          "key": "footstep_sound",
+          "value": "footstep_forest"
+        },
+        "kind": "info_stats"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "55qbygw7": {
+      "children": [],
+      "id": "55qbygw7",
+      "props": {},
+      "textId": "Kamu melihat bahwa kamu sedang berada di jalan kampung, jauh dari perkotaan",
+      "type": "narration"
+    },
+    "beraq04h": {
+      "children": [
+        "wk07aueh"
+      ],
+      "id": "beraq04h",
+      "props": {
+        "dirs": [
+          "forward"
+        ]
+      },
+      "textId": "Jalan ke depan",
+      "type": "move"
+    },
+    "wk07aueh": {
+      "children": [],
+      "id": "wk07aueh",
+      "props": {
+        "target": "Village"
+      },
+      "textId": "Village",
+      "type": "jump"
+    },
+    "cdinqfl0": {
+      "children": [
+        "yde1kq66"
+      ],
+      "id": "cdinqfl0",
+      "props": {
+        "dirs": [
+          "back"
+        ]
+      },
+      "textId": "Jalan ke belakang",
+      "type": "move"
+    },
+    "yde1kq66": {
+      "children": [],
+      "id": "yde1kq66",
+      "props": {},
+      "textId": "Kamu merasa tidak perlu kembali ke rumah itu lagi",
+      "type": "narration"
+    },
+    "na25n6m6": {
+      "children": [
+        "swdldbgg"
+      ],
+      "id": "na25n6m6",
+      "props": {
+        "dirs": [
+          "left",
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kiri, kanan",
+      "type": "move"
+    },
+    "swdldbgg": {
+      "children": [],
+      "id": "swdldbgg",
+      "props": {},
+      "textId": "Kamu tidak melihat apapun yang menarik perhatianmu",
+      "type": "narration"
+    },
+    "syne44c1": {
+      "children": [
+        "l1ft8vvj",
+        "4vhnqki4",
+        "05lz13dq",
+        "rvfwfppn",
+        "tpphomgf",
+        "nswb28b7",
+        "zmna0spo",
+        "k81x7gfx",
+        "f7q0l1jh",
+        "jsd3uxtf",
+        "ceyb9x14",
+        "s9g451j8",
+        "dxa5x8b9",
+        "dnd8dsvs",
+        "es60wfy2",
+        "14aoumeo",
+        "dy1bzioa"
+      ],
+      "id": "syne44c1",
+      "props": {
+        "slug": "village"
+      },
+      "textId": "Village",
+      "type": "scene"
+    },
+    "l1ft8vvj": {
+      "children": [],
+      "id": "l1ft8vvj",
+      "props": {
+        "args": {
+          "name": "Village"
+        },
+        "kind": "location"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "4vhnqki4": {
+      "children": [],
+      "id": "4vhnqki4",
+      "props": {},
+      "textId": "Kamu berada di tengah kampung. Kamu melihat bahwa di depanmu adalah pos masuk kampung. Di sekelilingmu pun ada rumah",
+      "type": "narration"
+    },
+    "05lz13dq": {
+      "children": [],
+      "id": "05lz13dq",
+      "props": {},
+      "textId": "test.ink shows this text once ({!…}); here the village returns to Village_Hub, after the text.",
+      "type": "note"
+    },
+    "rvfwfppn": {
+      "children": [],
+      "id": "rvfwfppn",
+      "props": {
+        "name": "Village_Hub"
+      },
+      "textId": "Village_Hub",
+      "type": "label"
+    },
+    "tpphomgf": {
+      "children": [
+        "i6al4guc",
+        "9kq6dh2z",
+        "umkdaxge"
+      ],
+      "id": "tpphomgf",
+      "props": {
+        "dirs": [
+          "forward"
+        ]
+      },
+      "textId": "Jalan ke depan",
+      "type": "move"
+    },
+    "i6al4guc": {
+      "children": [],
+      "id": "i6al4guc",
+      "props": {},
+      "textId": "Kamu pun berada di pos masuk, kamu bisa keluar dari kampung lewat jalan ini",
+      "type": "narration"
+    },
+    "9kq6dh2z": {
+      "children": [
+        "0hr8uug8",
+        "6g4gs972"
+      ],
+      "id": "9kq6dh2z",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Keluar dari kampung",
+      "type": "choice"
+    },
+    "0hr8uug8": {
+      "children": [],
+      "id": "0hr8uug8",
+      "props": {},
+      "textId": "Kamu pun keluar dari kampung itu",
+      "type": "narration"
+    },
+    "6g4gs972": {
+      "children": [],
+      "id": "6g4gs972",
+      "props": {
+        "target": "Outside_Village"
+      },
+      "textId": "Outside_Village",
+      "type": "jump"
+    },
+    "umkdaxge": {
+      "children": [
+        "w5gm5sd1",
+        "gt6bxir3"
+      ],
+      "id": "umkdaxge",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Tidak",
+      "type": "choice"
+    },
+    "w5gm5sd1": {
+      "children": [],
+      "id": "w5gm5sd1",
+      "props": {},
+      "textId": "Kamu memtuskan untuk tidak keluar dari kampung itu",
+      "type": "narration"
+    },
+    "gt6bxir3": {
+      "children": [],
+      "id": "gt6bxir3",
+      "props": {
+        "target": "Village_Hub"
+      },
+      "textId": "Village_Hub",
+      "type": "jump"
+    },
+    "nswb28b7": {
+      "children": [
+        "5hz99lwd"
+      ],
+      "id": "nswb28b7",
+      "props": {
+        "dirs": [
+          "back"
+        ]
+      },
+      "textId": "Jalan ke belakang",
+      "type": "move"
+    },
+    "5hz99lwd": {
+      "children": [],
+      "id": "5hz99lwd",
+      "props": {
+        "target": "Outside_Room"
+      },
+      "textId": "Outside_Room",
+      "type": "jump"
+    },
+    "zmna0spo": {
+      "children": [
+        "w863k4ui",
+        "6n370ocd",
+        "0kqc2pmb",
+        "ysswav7c"
+      ],
+      "id": "zmna0spo",
+      "props": {
+        "dirs": [
+          "left"
+        ]
+      },
+      "textId": "Jalan ke kiri",
+      "type": "move"
+    },
+    "w863k4ui": {
+      "children": [],
+      "id": "w863k4ui",
+      "props": {},
+      "textId": "Kamu melihat beberapa tanaman, kamu menyadari bahwa itu adalah tanaman obat",
+      "type": "narration"
+    },
+    "6n370ocd": {
+      "children": [
+        "93rp5yap",
+        "12ktj4af"
+      ],
+      "id": "6n370ocd",
+      "props": {
+        "condition": {
+          "key": "is_take_herbs_village",
+          "kind": "flag",
+          "op": "==",
+          "value": true
+        }
+      },
+      "textId": "",
+      "type": "if"
+    },
+    "93rp5yap": {
+      "children": [],
+      "id": "93rp5yap",
+      "props": {},
+      "textId": "Kamu tidak perlu mengambilnya lagi",
+      "type": "narration"
+    },
+    "12ktj4af": {
+      "children": [],
+      "id": "12ktj4af",
+      "props": {
+        "target": "Village_Hub"
+      },
+      "textId": "Village_Hub",
+      "type": "jump"
+    },
+    "0kqc2pmb": {
+      "children": [
+        "sscoqujk",
+        "v087n3my",
+        "gnofcxje",
+        "zoyhkprp"
+      ],
+      "id": "0kqc2pmb",
+      "props": {
+        "condition": {
+          "key": "is_take_herbs_village",
+          "kind": "flag",
+          "op": "==",
+          "value": false
+        },
+        "sticky": true
+      },
+      "textId": "Ambil",
+      "type": "choice"
+    },
+    "sscoqujk": {
+      "children": [],
+      "id": "sscoqujk",
+      "props": {},
+      "textId": "Kamu mengambil tanaman itu dan mengubahnya menjadi obat",
+      "type": "narration"
+    },
+    "v087n3my": {
+      "children": [],
+      "id": "v087n3my",
+      "props": {
+        "args": {
+          "item": "herbs"
+        },
+        "kind": "item_add"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "gnofcxje": {
+      "children": [],
+      "id": "gnofcxje",
+      "props": {
+        "args": {
+          "flag": "is_take_herbs_village",
+          "value": "true"
+        },
+        "kind": "flag_set"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "zoyhkprp": {
+      "children": [],
+      "id": "zoyhkprp",
+      "props": {
+        "target": "Village_Hub"
+      },
+      "textId": "Village_Hub",
+      "type": "jump"
+    },
+    "ysswav7c": {
+      "children": [
+        "8v5n31bv",
+        "svept40d"
+      ],
+      "id": "ysswav7c",
+      "props": {
+        "condition": {
+          "key": "is_take_herbs_village",
+          "kind": "flag",
+          "op": "==",
+          "value": false
+        },
+        "sticky": true
+      },
+      "textId": "Tidak ambil",
+      "type": "choice"
+    },
+    "8v5n31bv": {
+      "children": [],
+      "id": "8v5n31bv",
+      "props": {},
+      "textId": "Kamu tidak mengambil obat itu",
+      "type": "narration"
+    },
+    "svept40d": {
+      "children": [],
+      "id": "svept40d",
+      "props": {
+        "target": "Village_Hub"
+      },
+      "textId": "Village_Hub",
+      "type": "jump"
+    },
+    "k81x7gfx": {
+      "children": [
+        "nr75ijeg",
+        "n7yn8hln",
+        "7f88oj98",
+        "fq82yw6s",
+        "kaa5qn2v",
+        "k2yi2en4",
+        "l3rhxq2i",
+        "9zd8flta",
+        "ivrvr8w7"
+      ],
+      "id": "k81x7gfx",
+      "props": {
+        "dirs": [
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kanan",
+      "type": "move"
+    },
+    "nr75ijeg": {
+      "children": [],
+      "id": "nr75ijeg",
+      "props": {},
+      "textId": "Kamu melihat ada rumah disitu dan kamu berada di depan pintu",
+      "type": "narration"
+    },
+    "n7yn8hln": {
+      "children": [
+        "ufsv11c9",
+        "ykuy51hk",
+        "vfs2qfaw",
+        "ziryk64s",
+        "orn3w0ht"
+      ],
+      "id": "n7yn8hln",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Buka pintu",
+      "type": "choice"
+    },
+    "ufsv11c9": {
+      "children": [],
+      "id": "ufsv11c9",
+      "props": {},
+      "textId": "Kamu membuka pintu, dan ternyata tidak dikunci. Tiba-tiba kamu melihat tangan melaju dengan cepat ke muka mu. Kamu pun dipukul dan jatuh ke lantai",
+      "type": "narration"
+    },
+    "ykuy51hk": {
+      "children": [],
+      "id": "ykuy51hk",
+      "props": {
+        "args": {
+          "name": "knock_down_hit"
+        },
+        "kind": "sfx"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "vfs2qfaw": {
+      "children": [],
+      "id": "vfs2qfaw",
+      "props": {
+        "args": {
+          "amount": 1
+        },
+        "kind": "damage"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "ziryk64s": {
+      "children": [],
+      "id": "ziryk64s",
+      "props": {},
+      "textId": "Kemudian seseorang berkata di depanmu, \"Kamu masuk tanpa izin, itulah hadiah untukmu\"",
+      "type": "narration"
+    },
+    "orn3w0ht": {
+      "children": [],
+      "id": "orn3w0ht",
+      "props": {
+        "target": "House_Meet"
+      },
+      "textId": "House_Meet",
+      "type": "jump"
+    },
+    "7f88oj98": {
+      "children": [
+        "3h6jggvr",
+        "23523iux",
+        "cvshf3kr",
+        "ex7fawnl",
+        "kjc6uelf",
+        "6orh7fok"
+      ],
+      "id": "7f88oj98",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Ketuk pintu",
+      "type": "choice"
+    },
+    "3h6jggvr": {
+      "children": [],
+      "id": "3h6jggvr",
+      "props": {},
+      "textId": "Kamu mengetuk pintu...",
+      "type": "narration"
+    },
+    "23523iux": {
+      "children": [],
+      "id": "23523iux",
+      "props": {
+        "args": {
+          "name": "knock_door"
+        },
+        "kind": "sfx"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "cvshf3kr": {
+      "children": [],
+      "id": "cvshf3kr",
+      "props": {},
+      "textId": "Dan kemudian pintu dibuka",
+      "type": "narration"
+    },
+    "ex7fawnl": {
+      "children": [],
+      "id": "ex7fawnl",
+      "props": {
+        "args": {
+          "seconds": 5
+        },
+        "kind": "delay"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "kjc6uelf": {
+      "children": [],
+      "id": "kjc6uelf",
+      "props": {},
+      "textId": "Player pun bertemu orang di dalam rumah",
+      "type": "narration"
+    },
+    "6orh7fok": {
+      "children": [],
+      "id": "6orh7fok",
+      "props": {
+        "target": "House_Meet"
+      },
+      "textId": "House_Meet",
+      "type": "jump"
+    },
+    "fq82yw6s": {
+      "children": [
+        "f3zr7aqp",
+        "fdjisp27"
+      ],
+      "id": "fq82yw6s",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Pergi",
+      "type": "choice"
+    },
+    "f3zr7aqp": {
+      "children": [],
+      "id": "f3zr7aqp",
+      "props": {},
+      "textId": "kamu tidak masuk ke rumah itu",
+      "type": "narration"
+    },
+    "fdjisp27": {
+      "children": [],
+      "id": "fdjisp27",
+      "props": {
+        "target": "Village_Hub"
+      },
+      "textId": "Village_Hub",
+      "type": "jump"
+    },
+    "kaa5qn2v": {
+      "children": [],
+      "id": "kaa5qn2v",
+      "props": {},
+      "textId": "test.ink: the gather after these choices (-- #delay:3) is the label House_Meet.",
+      "type": "note"
+    },
+    "k2yi2en4": {
+      "children": [],
+      "id": "k2yi2en4",
+      "props": {
+        "name": "House_Meet"
+      },
+      "textId": "House_Meet",
+      "type": "label"
+    },
+    "l3rhxq2i": {
+      "children": [],
+      "id": "l3rhxq2i",
+      "props": {
+        "args": {
+          "seconds": 3
+        },
+        "kind": "delay"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "9zd8flta": {
+      "children": [],
+      "id": "9zd8flta",
+      "props": {},
+      "textId": "Kamu pun bertemu dengan pemilik rumah. Dia pun berkata \"Kamu orang yang mereka ikat itu bukan ? Kamu harus pergi dari sini sebelum mereka tahu bahwa kamu kabur.\"",
+      "type": "narration"
+    },
+    "ivrvr8w7": {
+      "children": [],
+      "id": "ivrvr8w7",
+      "props": {
+        "target": "Local_Villager_Room"
+      },
+      "textId": "Local_Villager_Room",
+      "type": "jump"
+    },
+    "f7q0l1jh": {
+      "children": [],
+      "id": "f7q0l1jh",
+      "props": {
+        "name": "Local_Villager_Room"
+      },
+      "textId": "Local_Villager_Room",
+      "type": "label"
+    },
+    "jsd3uxtf": {
+      "children": [
+        "qkycwdil",
+        "wxeoiqif"
+      ],
+      "id": "jsd3uxtf",
+      "props": {
+        "dirs": [
+          "forward"
+        ]
+      },
+      "textId": "Jalan ke depan",
+      "type": "move"
+    },
+    "qkycwdil": {
+      "children": [],
+      "id": "qkycwdil",
+      "props": {},
+      "textId": "Kamu berada di ruang tamu",
+      "type": "narration"
+    },
+    "wxeoiqif": {
+      "children": [],
+      "id": "wxeoiqif",
+      "props": {
+        "target": "Living_Room"
+      },
+      "textId": "Living_Room",
+      "type": "jump"
+    },
+    "ceyb9x14": {
+      "children": [
+        "1xndltph",
+        "pid8igzn"
+      ],
+      "id": "ceyb9x14",
+      "props": {
+        "dirs": [
+          "back"
+        ]
+      },
+      "textId": "Jalan ke belakang",
+      "type": "move"
+    },
+    "1xndltph": {
+      "children": [],
+      "id": "1xndltph",
+      "props": {},
+      "textId": "Kamu pun pergi keluar dari rumah itu",
+      "type": "narration"
+    },
+    "pid8igzn": {
+      "children": [],
+      "id": "pid8igzn",
+      "props": {
+        "target": "Village_Hub"
+      },
+      "textId": "Village_Hub",
+      "type": "jump"
+    },
+    "s9g451j8": {
+      "children": [
+        "4d3zm3of",
+        "7ne952co"
+      ],
+      "id": "s9g451j8",
+      "props": {
+        "dirs": [
+          "left"
+        ]
+      },
+      "textId": "Jalan ke kiri",
+      "type": "move"
+    },
+    "4d3zm3of": {
+      "children": [],
+      "id": "4d3zm3of",
+      "props": {},
+      "textId": "Kamu melihat tidak ada apa-apa selain dinding.",
+      "type": "narration"
+    },
+    "7ne952co": {
+      "children": [],
+      "id": "7ne952co",
+      "props": {
+        "target": "Living_Room"
+      },
+      "textId": "Living_Room",
+      "type": "jump"
+    },
+    "dxa5x8b9": {
+      "children": [
+        "l5xv8fpx",
+        "8i52ues1"
+      ],
+      "id": "dxa5x8b9",
+      "props": {
+        "dirs": [
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kanan",
+      "type": "move"
+    },
+    "l5xv8fpx": {
+      "children": [],
+      "id": "l5xv8fpx",
+      "props": {},
+      "textId": "Kamu berada di dapur. Kamu pun melihat-lihat peralatan dapur. Peralatan dapur itu terlihat biasa saja, tidak ada yang istimewa. Kamu pun melihat pisau dapur dan kamu pun berpikir bahwa mungkin bisa kamu minta untuk pertahanan diri",
+      "type": "narration"
+    },
+    "8i52ues1": {
+      "children": [
+        "4o8ri6al",
+        "f93w99nd",
+        "jr5z39fd"
+      ],
+      "id": "8i52ues1",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Ambil",
+      "type": "choice"
+    },
+    "4o8ri6al": {
+      "children": [],
+      "id": "4o8ri6al",
+      "props": {},
+      "textId": "Kamu bertanya apakah boleh meminta pisau untuk dirimu. Pemilik rumah pun mengizinkan”",
+      "type": "narration"
+    },
+    "f93w99nd": {
+      "children": [],
+      "id": "f93w99nd",
+      "props": {
+        "args": {
+          "item": "knife"
+        },
+        "kind": "item_add"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "jr5z39fd": {
+      "children": [],
+      "id": "jr5z39fd",
+      "props": {
+        "target": "Living_Room"
+      },
+      "textId": "Living_Room",
+      "type": "jump"
+    },
+    "dnd8dsvs": {
+      "children": [],
+      "id": "dnd8dsvs",
+      "props": {
+        "name": "Living_Room"
+      },
+      "textId": "Living_Room",
+      "type": "label"
+    },
+    "es60wfy2": {
+      "children": [
+        "e6ehsjkl"
+      ],
+      "id": "es60wfy2",
+      "props": {
+        "dirs": [
+          "forward",
+          "left"
+        ]
+      },
+      "textId": "Jalan ke depan, kiri",
+      "type": "move"
+    },
+    "e6ehsjkl": {
+      "children": [],
+      "id": "e6ehsjkl",
+      "props": {},
+      "textId": "Kamu melihat tidak ada apa-apa selain dinding",
+      "type": "narration"
+    },
+    "14aoumeo": {
+      "children": [
+        "1fpmhm0r",
+        "qvycdodi"
+      ],
+      "id": "14aoumeo",
+      "props": {
+        "dirs": [
+          "back"
+        ]
+      },
+      "textId": "Jalan ke belakang",
+      "type": "move"
+    },
+    "1fpmhm0r": {
+      "children": [],
+      "id": "1fpmhm0r",
+      "props": {},
+      "textId": "Kamu keluar dari rumah itu",
+      "type": "narration"
+    },
+    "qvycdodi": {
+      "children": [],
+      "id": "qvycdodi",
+      "props": {
+        "target": "Village_Hub"
+      },
+      "textId": "Village_Hub",
+      "type": "jump"
+    },
+    "dy1bzioa": {
+      "children": [
+        "p09mn1ep",
+        "npzzlrqq",
+        "btlplb3n"
+      ],
+      "id": "dy1bzioa",
+      "props": {
+        "dirs": [
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kanan",
+      "type": "move"
+    },
+    "p09mn1ep": {
+      "children": [],
+      "id": "p09mn1ep",
+      "props": {},
+      "textId": "Kamu berada di pintu sebuah kamar",
+      "type": "narration"
+    },
+    "npzzlrqq": {
+      "children": [
+        "hk8m9xee",
+        "c14wd4wb"
+      ],
+      "id": "npzzlrqq",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Buka",
+      "type": "choice"
+    },
+    "hk8m9xee": {
+      "children": [],
+      "id": "hk8m9xee",
+      "props": {},
+      "textId": "Pemilik rumah pun berkata dari jauh \"Hei jangan masuk kamar ku\"",
+      "type": "narration"
+    },
+    "c14wd4wb": {
+      "children": [],
+      "id": "c14wd4wb",
+      "props": {
+        "target": "Living_Room"
+      },
+      "textId": "Living_Room",
+      "type": "jump"
+    },
+    "btlplb3n": {
+      "children": [
+        "aqxbnt8g",
+        "8tacbcmx"
+      ],
+      "id": "btlplb3n",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Ketuk",
+      "type": "choice"
+    },
+    "aqxbnt8g": {
+      "children": [],
+      "id": "aqxbnt8g",
+      "props": {},
+      "textId": "Pemilik rumah pun berkata dari jauh \"Itu kamarku dan kamu tidak usah masuk ke dalam\"",
+      "type": "narration"
+    },
+    "8tacbcmx": {
+      "children": [],
+      "id": "8tacbcmx",
+      "props": {
+        "target": "Living_Room"
+      },
+      "textId": "Living_Room",
+      "type": "jump"
+    },
+    "fbsvg0n7": {
+      "children": [
+        "xcp5lvcg",
+        "03a8uap1",
+        "g3wxhqbh",
+        "b4ak8n91",
+        "5ckitntz",
+        "yrqrdan3",
+        "gn5wmtcb",
+        "3487b5qa",
+        "slugbj64",
+        "4ka3okf7",
+        "anenbc4y",
+        "gqhld418",
+        "d0d3anf9",
+        "ta1f61v4",
+        "1dk5f9lz",
+        "9an1vd6y"
+      ],
+      "id": "fbsvg0n7",
+      "props": {
+        "slug": "outside_village"
+      },
+      "textId": "Outside_Village",
+      "type": "scene"
+    },
+    "xcp5lvcg": {
+      "children": [],
+      "id": "xcp5lvcg",
+      "props": {},
+      "textId": "test.ink counts the steps forward with currentLoop; here each step is a label (Step_1, Step_2).",
+      "type": "note"
+    },
+    "03a8uap1": {
+      "children": [
+        "bm956u4o",
+        "0qlmdu7w"
+      ],
+      "id": "03a8uap1",
+      "props": {
+        "dirs": [
+          "forward"
+        ]
+      },
+      "textId": "Jalan ke depan",
+      "type": "move"
+    },
+    "bm956u4o": {
+      "children": [],
+      "id": "bm956u4o",
+      "props": {},
+      "textId": "Kamu berada di tengah hutan, jalan di depan mu masih ada",
+      "type": "narration"
+    },
+    "0qlmdu7w": {
+      "children": [],
+      "id": "0qlmdu7w",
+      "props": {
+        "target": "Step_1"
+      },
+      "textId": "Step_1",
+      "type": "jump"
+    },
+    "g3wxhqbh": {
+      "children": [
+        "50sept02"
+      ],
+      "id": "g3wxhqbh",
+      "props": {
+        "dirs": [
+          "back"
+        ]
+      },
+      "textId": "Jalan ke belakang",
+      "type": "move"
+    },
+    "50sept02": {
+      "children": [],
+      "id": "50sept02",
+      "props": {},
+      "textId": "Kamu tidak merasa ingin kembali",
+      "type": "narration"
+    },
+    "b4ak8n91": {
+      "children": [
+        "fw21zu4i"
+      ],
+      "id": "b4ak8n91",
+      "props": {
+        "dirs": [
+          "left",
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kiri, kanan",
+      "type": "move"
+    },
+    "fw21zu4i": {
+      "children": [],
+      "id": "fw21zu4i",
+      "props": {},
+      "textId": "Kamu tidak ingin tersesat, sehingga kamu memutuskan untuk tidak keluar dari jalur",
+      "type": "narration"
+    },
+    "5ckitntz": {
+      "children": [],
+      "id": "5ckitntz",
+      "props": {
+        "name": "Step_1"
+      },
+      "textId": "Step_1",
+      "type": "label"
+    },
+    "yrqrdan3": {
+      "children": [
+        "fpsyemq9",
+        "ahqc6qb4"
+      ],
+      "id": "yrqrdan3",
+      "props": {
+        "dirs": [
+          "forward"
+        ]
+      },
+      "textId": "Jalan ke depan",
+      "type": "move"
+    },
+    "fpsyemq9": {
+      "children": [],
+      "id": "fpsyemq9",
+      "props": {},
+      "textId": "Kamu masih berjalan di tengah hutan",
+      "type": "narration"
+    },
+    "ahqc6qb4": {
+      "children": [],
+      "id": "ahqc6qb4",
+      "props": {
+        "target": "Step_2"
+      },
+      "textId": "Step_2",
+      "type": "jump"
+    },
+    "gn5wmtcb": {
+      "children": [
+        "os7pj36q"
+      ],
+      "id": "gn5wmtcb",
+      "props": {
+        "dirs": [
+          "back"
+        ]
+      },
+      "textId": "Jalan ke belakang",
+      "type": "move"
+    },
+    "os7pj36q": {
+      "children": [],
+      "id": "os7pj36q",
+      "props": {},
+      "textId": "Kamu tidak merasa ingin kembali",
+      "type": "narration"
+    },
+    "3487b5qa": {
+      "children": [
+        "b7sxoq2v"
+      ],
+      "id": "3487b5qa",
+      "props": {
+        "dirs": [
+          "left",
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kiri, kanan",
+      "type": "move"
+    },
+    "b7sxoq2v": {
+      "children": [],
+      "id": "b7sxoq2v",
+      "props": {},
+      "textId": "Kamu tidak ingin tersesat, sehingga kamu memutuskan untuk tidak keluar dari jalur",
+      "type": "narration"
+    },
+    "slugbj64": {
+      "children": [],
+      "id": "slugbj64",
+      "props": {
+        "name": "Step_2"
+      },
+      "textId": "Step_2",
+      "type": "label"
+    },
+    "4ka3okf7": {
+      "children": [
+        "xayg1im8",
+        "7hc8j1ze",
+        "90jb5c95"
+      ],
+      "id": "4ka3okf7",
+      "props": {
+        "dirs": [
+          "forward"
+        ]
+      },
+      "textId": "Jalan ke depan",
+      "type": "move"
+    },
+    "xayg1im8": {
+      "children": [],
+      "id": "xayg1im8",
+      "props": {},
+      "textId": "Kamu sedang berjalan dan kamu melihat seseorang di sebelah kanan. Orang tersebut tiba-tiba berteriak ke kamu. Kamu pun menyadari bahwa dia adalah orang kampung yang mencari kamu. Kamu berlari sekuat mungkin dan kamu pun berada di sebuah tempat dengan banyak semak yang lebat. Kamu mendengar suara orang tersebut dari belakang",
+      "type": "narration"
+    },
+    "7hc8j1ze": {
+      "children": [
+        "st8ehb3l",
+        "on56xmmb"
+      ],
+      "id": "7hc8j1ze",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Bersembunyi",
+      "type": "choice"
+    },
+    "st8ehb3l": {
+      "children": [],
+      "id": "st8ehb3l",
+      "props": {},
+      "textId": "Kamu pun mencoba bersembunyi di balik semak. Orang itu mencoba mencari kamu namun tidak membuahkan hasil. Dia pun pergi dan kamu pun pergi dari situ",
+      "type": "narration"
+    },
+    "on56xmmb": {
+      "children": [],
+      "id": "on56xmmb",
+      "props": {
+        "target": "Handy_Talky_Event"
+      },
+      "textId": "Handy_Talky_Event",
+      "type": "jump"
+    },
+    "90jb5c95": {
+      "children": [
+        "4pqb6r07",
+        "8mkwb6u3",
+        "g53h8sq4",
+        "d6gmjewv"
+      ],
+      "id": "90jb5c95",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Lawan",
+      "type": "choice"
+    },
+    "4pqb6r07": {
+      "children": [],
+      "id": "4pqb6r07",
+      "props": {},
+      "textId": "Kamu memutuskan untuk melawan orang tersebut",
+      "type": "narration"
+    },
+    "8mkwb6u3": {
+      "children": [],
+      "id": "8mkwb6u3",
+      "props": {
+        "args": {
+          "enemy": "thug_stats"
+        },
+        "kind": "battle"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "g53h8sq4": {
+      "children": [
+        "2qiunvq0"
+      ],
+      "id": "g53h8sq4",
+      "props": {
+        "condition": {
+          "kind": "battle",
+          "result": "win"
+        }
+      },
+      "textId": "",
+      "type": "if"
+    },
+    "2qiunvq0": {
+      "children": [],
+      "id": "2qiunvq0",
+      "props": {
+        "target": "Handy_Talky_Event"
+      },
+      "textId": "Handy_Talky_Event",
+      "type": "jump"
+    },
+    "d6gmjewv": {
+      "children": [
+        "flm9pzpm",
+        "ga62r0ql"
+      ],
+      "id": "d6gmjewv",
+      "props": {
+        "condition": {
+          "kind": "battle",
+          "result": "lose"
+        }
+      },
+      "textId": "",
+      "type": "if"
+    },
+    "flm9pzpm": {
+      "children": [],
+      "id": "flm9pzpm",
+      "props": {},
+      "textId": "Kamu mengalami luka serius dan tidak mampu berdiri kembali. Pandanganmu meredup dan kemudian kamu sudah tidak sadar",
+      "type": "narration"
+    },
+    "ga62r0ql": {
+      "children": [],
+      "id": "ga62r0ql",
+      "props": {},
+      "textId": "",
+      "type": "end"
+    },
+    "anenbc4y": {
+      "children": [
+        "ci8xvmyd"
+      ],
+      "id": "anenbc4y",
+      "props": {
+        "dirs": [
+          "back"
+        ]
+      },
+      "textId": "Jalan ke belakang",
+      "type": "move"
+    },
+    "ci8xvmyd": {
+      "children": [],
+      "id": "ci8xvmyd",
+      "props": {},
+      "textId": "Kamu tidak merasa ingin kembali",
+      "type": "narration"
+    },
+    "gqhld418": {
+      "children": [
+        "27lgcr3v"
+      ],
+      "id": "gqhld418",
+      "props": {
+        "dirs": [
+          "left",
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kiri, kanan",
+      "type": "move"
+    },
+    "27lgcr3v": {
+      "children": [],
+      "id": "27lgcr3v",
+      "props": {},
+      "textId": "Kamu tidak ingin tersesat, sehingga kamu memutuskan untuk tidak keluar dari jalur",
+      "type": "narration"
+    },
+    "d0d3anf9": {
+      "children": [],
+      "id": "d0d3anf9",
+      "props": {},
+      "textId": "test.ink also has a branch for after the battle (isEventBattleDone: \"Kamu terus berjalan\" -> Road_Jungle); nothing ever sets it, so it is left out.",
+      "type": "note"
+    },
+    "ta1f61v4": {
+      "children": [],
+      "id": "ta1f61v4",
+      "props": {
+        "name": "Handy_Talky_Event"
+      },
+      "textId": "Handy_Talky_Event",
+      "type": "label"
+    },
+    "1dk5f9lz": {
+      "children": [],
+      "id": "1dk5f9lz",
+      "props": {},
+      "textId": "Di dalam hutan, kamu melihat sekeliling. Dan kamu melihat sesuatu tergantung diatas pohon",
+      "type": "narration"
+    },
+    "9an1vd6y": {
+      "children": [
+        "p1iy4wxc",
+        "pfs5s5rt",
+        "5gflsc2r"
+      ],
+      "id": "9an1vd6y",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Ambil",
+      "type": "choice"
+    },
+    "p1iy4wxc": {
+      "children": [],
+      "id": "p1iy4wxc",
+      "props": {},
+      "textId": "Setelah diambil dan dilihat lebih dekat, ternyata itu adalah tas mu. Sepertinya tas itu tertinggal saat kamu datang ke tempat ini. Namun kamu tidak bisa mengingat apa yang terjadi saat itu. Kamu pun mencoba untuk membuka tas itu, di dalam nya kamu melihat sebuah kertas dan HT",
+      "type": "narration"
+    },
+    "pfs5s5rt": {
+      "children": [],
+      "id": "pfs5s5rt",
+      "props": {},
+      "textId": "Kamu mencoba menghubungi frekuensi itu menggunakan HT namun hanya stasis. Kamu mencoba lagi namun hasilnya tetap stasis. Kamu melihat sebuah penunjuk jalan dengan tulisan ‘STASIUN RADIO’. Kamu memutuskan untuk pergi ke sana",
+      "type": "narration"
+    },
+    "5gflsc2r": {
+      "children": [],
+      "id": "5gflsc2r",
+      "props": {},
+      "textId": "",
+      "type": "next"
+    },
+    "kjmesuxm": {
+      "children": [
+        "rshe2l5p",
+        "g0wi9poj",
+        "714kpobp"
+      ],
+      "id": "kjmesuxm",
+      "props": {
+        "slug": "road_jungle"
+      },
+      "textId": "Road_Jungle",
+      "type": "scene"
+    },
+    "rshe2l5p": {
+      "children": [],
+      "id": "rshe2l5p",
+      "props": {},
+      "textId": "jalan2 dan battle (10x)",
+      "type": "note"
+    },
+    "g0wi9poj": {
+      "children": [],
+      "id": "g0wi9poj",
+      "props": {},
+      "textId": "Kamu pun sudah sampai di stasiun radio. Bangunan ini terlihat terbengkalai dan sudah ditinggalkan. Meskipun kamu tidak yakin apakah stasiun ini bisa dipakai, namun kamu tetap berharap bahwa stasiun ini masih bisa dipakai",
+      "type": "narration"
+    },
+    "714kpobp": {
+      "children": [],
+      "id": "714kpobp",
+      "props": {},
+      "textId": "",
+      "type": "next"
+    },
+    "oshfwv4i": {
+      "children": [
+        "au3vgwle",
+        "psfb39r3",
+        "vcvng6c2",
+        "zqefq2oq",
+        "g6s1507a",
+        "a067jqsl",
+        "fo9ujzqh",
+        "9cxh57zy",
+        "sxmmkxw1",
+        "j5s0jzer"
+      ],
+      "id": "oshfwv4i",
+      "props": {
+        "slug": "radio_station"
+      },
+      "textId": "Radio_Station",
+      "type": "scene"
+    },
+    "au3vgwle": {
+      "children": [],
+      "id": "au3vgwle",
+      "props": {
+        "name": "Outside"
+      },
+      "textId": "Outside",
+      "type": "label"
+    },
+    "psfb39r3": {
+      "children": [
+        "csndzfp0",
+        "x22eegvq",
+        "x40q6vx8"
+      ],
+      "id": "psfb39r3",
+      "props": {
+        "dirs": [
+          "forward"
+        ]
+      },
+      "textId": "Jalan ke depan",
+      "type": "move"
+    },
+    "csndzfp0": {
+      "children": [],
+      "id": "csndzfp0",
+      "props": {},
+      "textId": "Kamu melihat pintu masuk",
+      "type": "narration"
+    },
+    "x22eegvq": {
+      "children": [
+        "oiftoeol",
+        "7z8si4xl",
+        "8ht5v6j6",
+        "81t15kij"
+      ],
+      "id": "x22eegvq",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Buka",
+      "type": "choice"
+    },
+    "oiftoeol": {
+      "children": [],
+      "id": "oiftoeol",
+      "props": {
+        "args": {
+          "name": "door_cannot_open"
+        },
+        "kind": "sfx"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "7z8si4xl": {
+      "children": [],
+      "id": "7z8si4xl",
+      "props": {},
+      "textId": "Sfx suara pintu tidak bisa dibuka",
+      "type": "note"
+    },
+    "8ht5v6j6": {
+      "children": [],
+      "id": "8ht5v6j6",
+      "props": {},
+      "textId": "Kamu mencoba membuka pintu itu namun pintu itu tidak bisa terbuka",
+      "type": "narration"
+    },
+    "81t15kij": {
+      "children": [],
+      "id": "81t15kij",
+      "props": {
+        "target": "Outside"
+      },
+      "textId": "Outside",
+      "type": "jump"
+    },
+    "x40q6vx8": {
+      "children": [
+        "0njcotou",
+        "cfus6vxr"
+      ],
+      "id": "x40q6vx8",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Ketuk",
+      "type": "choice"
+    },
+    "0njcotou": {
+      "children": [],
+      "id": "0njcotou",
+      "props": {},
+      "textId": "Kamu mengetuk pintu itu, namun tidak ada jawaban",
+      "type": "narration"
+    },
+    "cfus6vxr": {
+      "children": [],
+      "id": "cfus6vxr",
+      "props": {
+        "target": "Outside"
+      },
+      "textId": "Outside",
+      "type": "jump"
+    },
+    "vcvng6c2": {
+      "children": [
+        "e0lie98e"
+      ],
+      "id": "vcvng6c2",
+      "props": {
+        "dirs": [
+          "back"
+        ]
+      },
+      "textId": "Jalan ke belakang",
+      "type": "move"
+    },
+    "e0lie98e": {
+      "children": [],
+      "id": "e0lie98e",
+      "props": {},
+      "textId": "Kamu tidak merasa ingin kembali ke jalan hutan itu lagi",
+      "type": "narration"
+    },
+    "zqefq2oq": {
+      "children": [
+        "mk2k3ihe"
+      ],
+      "id": "zqefq2oq",
+      "props": {
+        "dirs": [
+          "left"
+        ]
+      },
+      "textId": "Jalan ke kiri",
+      "type": "move"
+    },
+    "mk2k3ihe": {
+      "children": [],
+      "id": "mk2k3ihe",
+      "props": {},
+      "textId": "Kamu melihat pagar besi di depanmu, dan kamu tidak bisa melaluinya",
+      "type": "narration"
+    },
+    "g6s1507a": {
+      "children": [
+        "1g2trjci",
+        "73twuzhd",
+        "wbflb5e0"
+      ],
+      "id": "g6s1507a",
+      "props": {
+        "dirs": [
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kanan",
+      "type": "move"
+    },
+    "1g2trjci": {
+      "children": [],
+      "id": "1g2trjci",
+      "props": {},
+      "textId": "Kamu berjalan sepanjang sisi bangunan. Matamu tertarik pada sebuah tangga yang berada di sisi dinding bangunan",
+      "type": "narration"
+    },
+    "73twuzhd": {
+      "children": [
+        "2h4khe3f",
+        "4lv1dssi"
+      ],
+      "id": "73twuzhd",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Naik",
+      "type": "choice"
+    },
+    "2h4khe3f": {
+      "children": [],
+      "id": "2h4khe3f",
+      "props": {},
+      "textId": "Kamu menaiki tangga itu. Di atas kamu melihat panel kontrol untuk stasiun radio",
+      "type": "narration"
+    },
+    "4lv1dssi": {
+      "children": [
+        "8i1tc67j",
+        "4ufkt40m"
+      ],
+      "id": "4lv1dssi",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Gunakan",
+      "type": "choice"
+    },
+    "8i1tc67j": {
+      "children": [],
+      "id": "8i1tc67j",
+      "props": {},
+      "textId": "test.ink: \"Gunakan\" has no content and falls back to Outside.",
+      "type": "note"
+    },
+    "4ufkt40m": {
+      "children": [],
+      "id": "4ufkt40m",
+      "props": {
+        "target": "Outside"
+      },
+      "textId": "Outside",
+      "type": "jump"
+    },
+    "wbflb5e0": {
+      "children": [
+        "f25xqoio",
+        "cwtutbvr",
+        "2sfbctu0"
+      ],
+      "id": "wbflb5e0",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Cek",
+      "type": "choice"
+    },
+    "f25xqoio": {
+      "children": [],
+      "id": "f25xqoio",
+      "props": {},
+      "textId": "Kamu mengecek tangga itu. Tangga itu sudah berkarat namun terlihat masih kuat",
+      "type": "narration"
+    },
+    "cwtutbvr": {
+      "children": [],
+      "id": "cwtutbvr",
+      "props": {},
+      "textId": "test.ink: \"Cek\" goes Inside (probably swapped with \"Gunakan\").",
+      "type": "note"
+    },
+    "2sfbctu0": {
+      "children": [],
+      "id": "2sfbctu0",
+      "props": {
+        "target": "Inside"
+      },
+      "textId": "Inside",
+      "type": "jump"
+    },
+    "a067jqsl": {
+      "children": [],
+      "id": "a067jqsl",
+      "props": {
+        "name": "Inside"
+      },
+      "textId": "Inside",
+      "type": "label"
+    },
+    "fo9ujzqh": {
+      "children": [],
+      "id": "fo9ujzqh",
+      "props": {},
+      "textId": "Kamu menyalakan stasiun radio itu, dan mencoba kembali menghubungi frekuensi itu. HT itu terhubung. Suara samar-samar pun terdengar dari HT itu.\n“MISI BATAL. KAMU SENDIRIAN”\nMendengar ini kamu pun marah karena merasa ditinggalkan. Setelah berpikir apa langkahmu selanjutnya, kamu pun memutuskan untuk pergi ke kota.",
+      "type": "narration"
+    },
+    "9cxh57zy": {
+      "children": [],
+      "id": "9cxh57zy",
+      "props": {
+        "name": "Inside_Loop"
+      },
+      "textId": "Inside_Loop",
+      "type": "label"
+    },
+    "sxmmkxw1": {
+      "children": [
+        "fc6l6b0q"
+      ],
+      "id": "sxmmkxw1",
+      "props": {
+        "dirs": [
+          "forward",
+          "left",
+          "right"
+        ]
+      },
+      "textId": "Jalan ke depan, kiri, kanan",
+      "type": "move"
+    },
+    "fc6l6b0q": {
+      "children": [],
+      "id": "fc6l6b0q",
+      "props": {},
+      "textId": "Tidak ada sesuatu yang menarik perhatianmu",
+      "type": "narration"
+    },
+    "j5s0jzer": {
+      "children": [
+        "nhci6oti",
+        "bjipx4pv",
+        "cpdlg7zh"
+      ],
+      "id": "j5s0jzer",
+      "props": {
+        "dirs": [
+          "back"
+        ]
+      },
+      "textId": "Jalan ke belakang",
+      "type": "move"
+    },
+    "nhci6oti": {
+      "children": [],
+      "id": "nhci6oti",
+      "props": {},
+      "textId": "test.ink: written as [Jalan belakang] instead of [S]; Unity picks it by index, so it works as S.",
+      "type": "note"
+    },
+    "bjipx4pv": {
+      "children": [],
+      "id": "bjipx4pv",
+      "props": {},
+      "textId": "HT mu tiba-tiba berbunyi dan mengeluarkan suara samar-samar yang mengatakan bahwa seseorang mengkhianati player sehingga player tertangkap. Suara itu juga mengatakan bahwa orang tersebut ada di kota, dan player diminta untuk mencari orang itu jika ingin tahu kebenarannya.",
+      "type": "narration"
+    },
+    "cpdlg7zh": {
+      "children": [],
+      "id": "cpdlg7zh",
+      "props": {},
+      "textId": "",
+      "type": "end"
+    }
+  },
+  "rootIds": [
+    "ugzgqzs4",
+    "uz0jj45j",
+    "syne44c1",
+    "fbsvg0n7",
+    "kjmesuxm",
+    "oshfwv4i"
+  ],
+  "title": "Chapter 1",
+  "version": 1
+}
