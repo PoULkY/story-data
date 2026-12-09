@@ -1,0 +1,43 @@
+{
+  "chapterOrder": [
+    "sevnf9ft",
+    "9mlm7xwu",
+    "15fzztvq"
+  ],
+  "flags": [
+    {
+      "key": "sudah_baca_kertas",
+      "kind": "bool"
+    },
+    {
+      "key": "is_take_herbs_village",
+      "kind": "bool"
+    }
+  ],
+  "format": "story-editor-sync-project",
+  "id": "nc53aoyj",
+  "items": [
+    {
+      "key": "key_room",
+      "nameId": "Kunci"
+    },
+    {
+      "key": "kunci",
+      "nameId": "kunci"
+    },
+    {
+      "key": "door_key",
+      "nameId": "door_key"
+    },
+    {
+      "key": "herbs",
+      "nameId": "herbs"
+    },
+    {
+      "key": "knife",
+      "nameId": "knife"
+    }
+  ],
+  "title": "Chapter_1_main_test",
+  "version": 1
+}
