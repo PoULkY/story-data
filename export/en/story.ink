@@ -3,7 +3,6 @@
 
 INCLUDE chapters/chapter_1_test.ink
 INCLUDE chapters/chapter_1.ink
-INCLUDE chapters/chapter_1_2.ink
 
 EXTERNAL getItem(itemName)
 EXTERNAL isHasItem(itemName)
