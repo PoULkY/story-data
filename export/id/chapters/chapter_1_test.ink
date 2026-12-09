@@ -6,7 +6,7 @@
 -> chapter_1_test.h_1yn74b49
 
 = h_1yn74b49
-// Abcdeex123
+// Abcdeex12345
 + [N]
     Player berjalan
     Pilih apa ?
