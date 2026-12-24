@@ -6,66 +6,52 @@
 // Converted from test.ink (Unity). Directions: N = depan, S = belakang, W = kiri, E = kanan.
 #location:Room
 #info_stats:footstep_sound+footstep_tiles
-// TODO-EN
-Kamu terbangun di sebuah tempat yang gelap, kamu melihat bahwa sepertinya kamu di sebuah ruangan. Namun kamu tidak bisa bergerak. Kamu menyadari bahwa kamu duduk di kursi dengan tangan diikat.
+You wake up in a dark place and see that you seem to be in a room. But you can't move. You realize you're sitting in a chair with your hands tied.
 -> room.h_3lvht9am
 
 = h_3lvht9am
-// TODO-EN
-* [Lepas tali]
-    // TODO-EN
-    Kamu mencoba melepaskan tali di tanganmu.
+* [Untie the rope]
+    You try to untie the rope around your hands.
     #sfx:cut_rope
     #sfx:cut_rope_release
-    // TODO-EN
-    Dan berhasil.
+    And you succeed.
     #delay:1
-    // TODO-EN
-    Kamu pun melihat-lihat di sekelilingmu
-    // TODO-EN
-    #tutorial:Gunakan \[WASD\] untuk bergerak, atau tekan \[H\] pada keyboard untuk bantuan
+    You take a look around
+    #tutorial:Use \[WASD\] to move, or press \[H\] on your keyboard for help
     -> room.room_loop
 
 = room_loop
 -> room.h_x4jas9u6
 
 = h_x4jas9u6
-// Jalan ke depan
+// Walk forward
 + [N]
-    // TODO-EN
-    Kamu melihat pintu di depanmu
+    You see a door in front of you
     -> room.h_um1ppz3h
-// Jalan ke belakang
+// Walk backward
 + [S]
-    // TODO-EN
-    Kamu melihat kursi tempat kamu duduk sebelumnya
+    You see the chair you were sitting in earlier
     -> room.h_5f9ei4mv
-// Jalan ke kiri
+// Walk left
 + [W]
-    // TODO-EN
-    Kamu melihat barang-barang yang tertutup dengan debu, dan tidak ada yang menarik perhatianmu
+    You see things covered in dust, and nothing catches your attention
     -> room.h_x4jas9u6
-// Jalan ke kanan
+// Walk right
 + [E]
     {
         - not isHasItem("door_key"):
-            // TODO-EN
-            Kamu melihat sesuatu yang terlihat mengkilap
+            You see something shiny
             -> room.h_z4cq8zyl
         - else:
-            // TODO-EN
-            Kamu tidak melihat apapun yang menarik perhatianmu
+            You don't see anything that catches your attention
     }
     -> room.h_x4jas9u6
 
 = h_um1ppz3h
-// TODO-EN
-+ [Buka]
-    // TODO-EN
-    Kamu mencoba membuka pintunya...
++ [Open]
+    You try to open the door...
     #sfx:door_locked
-    // TODO-EN
-    ...namun tidak bisa. Sepertinya terkunci
+    ...but you can't. It seems to be locked
     {
         - isHasItem("door_key"):
             -> room.h_o8bgidar
@@ -75,77 +61,63 @@ Kamu terbangun di sebuah tempat yang gelap, kamu melihat bahwa sepertinya kamu d
     -> room.h_um1ppz3h
 
 = h_o8bgidar
-// TODO-EN
-+ [Pakai kunci]
-    // TODO-EN
-    Kamu membuka pintu itu menggunakan kunci...
++ [Use key]
+    You open the door using the key...
     #sfx:door_unlocking
     #sfx:door_wood_open
     #bgm:bgm_forest
     #sfx:door_wood_close
-    // TODO-EN
-    ...dan berhasil keluar
+    ...and manage to get out
     #delay:1
     -> outside_room
 
 = h_5f9ei4mv
-// TODO-EN
-+ [Cek kursi]
-    // TODO-EN
-    Kamu mengecek kursi itu, namun kamu tidak melihat apapun yang menarik perhatianmu
++ [Check the chair]
+    You check the chair, but you don't see anything that catches your attention
     -> room.room_loop
 
 = h_z4cq8zyl
-// TODO-EN
-+ [Ambil]
-    // TODO-EN
-    Kamu mengambil benda itu dan membersihkannya dari debu. Setelah bersih, kamu menyadari bahwa itu adalah sebuah kunci
++ [Take]
+    You pick up the object and wipe the dust off it. Once it's clean, you realize it's a key
     #sfx:get_key
     ~ getItem("door_key")
     #event:access_inventory
-    // TODO-EN
-    #tutorial:Kamu bisa membuka inventory dengan tombol I
+    #tutorial:You can open your inventory with the I key
     -> room.room_loop
-// TODO-EN
-+ [Jangan ambil]
-    // TODO-EN
-    Kamu memutuskan tidak mengambil benda itu
++ [Don't take]
+    You decide not to take the object
     -> room.room_loop
 
 === outside_room ===
 // Outside_Room
 #location:Forest
 #info_stats:footstep_sound+footstep_forest
-// TODO-EN
-Kamu melihat bahwa kamu sedang berada di jalan kampung, jauh dari perkotaan
+You see that you're on a village road, far from the city
 -> outside_room.h_beraq04h
 
 = h_beraq04h
-// Jalan ke depan
+// Walk forward
 + [N]
     -> village
-// Jalan ke belakang
+// Walk backward
 + [S]
-    // TODO-EN
-    Kamu merasa tidak perlu kembali ke rumah itu lagi
+    You feel there's no need to go back to that house
     -> outside_room.h_beraq04h
-// Jalan ke kiri, kanan
+// Walk left, right
 + [W]
     -> outside_room.m_na25n6m6
-// Jalan ke kiri, kanan
+// Walk left, right
 + [E]
     -> outside_room.m_na25n6m6
 
 = m_na25n6m6
-// TODO-EN
-Kamu tidak melihat apapun yang menarik perhatianmu
+You don't see anything that catches your attention
 -> outside_room.h_beraq04h
 
 === village ===
 // Village
 #location:Village
-// TODO-EN
-Kamu berada di tengah kampung. Kamu melihat bahwa di depanmu adalah pos masuk kampung. Di sekelilingmu pun ada rumah
+You're in the middle of the village. You see the village entrance post ahead of you. There are houses all around you
 // test.ink shows this text once ({!…}); here the village returns to Village_Hub, after the text.
 -> village.village_hub
 
@@ -153,121 +125,93 @@ Kamu berada di tengah kampung. Kamu melihat bahwa di depanmu adalah pos masuk ka
 -> village.h_tpphomgf
 
 = h_tpphomgf
-// Jalan ke depan
+// Walk forward
 + [N]
-    // TODO-EN
-    Kamu pun berada di pos masuk, kamu bisa keluar dari kampung lewat jalan ini
+    You're now at the entrance post. You can leave the village through this road
     -> village.h_9kq6dh2z
-// Jalan ke belakang
+// Walk backward
 + [S]
     -> outside_room
-// Jalan ke kiri
+// Walk left
 + [W]
-    // TODO-EN
-    Kamu melihat beberapa tanaman, kamu menyadari bahwa itu adalah tanaman obat
+    You see some plants and realize they're medicinal herbs
     {
         - is_take_herbs_village == true:
-            // TODO-EN
-            Kamu tidak perlu mengambilnya lagi
+            You don't need to take any more
             -> village.village_hub
     }
     -> village.h_0kqc2pmb
-// Jalan ke kanan
+// Walk right
 + [E]
-    // TODO-EN
-    Kamu melihat ada rumah disitu dan kamu berada di depan pintu
+    You see a house there, and you're standing at its door
     -> village.h_n7yn8hln
 
 = h_9kq6dh2z
-// TODO-EN
-+ [Keluar dari kampung]
-    // TODO-EN
-    Kamu pun keluar dari kampung itu
++ [Leave the village]
+    You leave the village
     -> outside_village
-// TODO-EN
-+ [Tidak]
-    // TODO-EN
-    Kamu memtuskan untuk tidak keluar dari kampung itu
++ [No]
+    You decide not to leave the village
     -> village.village_hub
 
 = h_0kqc2pmb
-// TODO-EN
-+ {is_take_herbs_village == false} [Ambil]
-    // TODO-EN
-    Kamu mengambil tanaman itu dan mengubahnya menjadi obat
++ {is_take_herbs_village == false} [Take]
+    You take the plant and turn it into medicine
     ~ getItem("herbs")
     ~ is_take_herbs_village = true
     -> village.village_hub
-// TODO-EN
-+ {is_take_herbs_village == false} [Tidak ambil]
-    // TODO-EN
-    Kamu tidak mengambil obat itu
++ {is_take_herbs_village == false} [Don't take]
+    You don't take the medicine
     -> village.village_hub
 
 = h_n7yn8hln
 // test.ink: the gather after these choices (-- #delay:3) is the label House_Meet.
-// TODO-EN
-+ [Buka pintu]
-    // TODO-EN
-    Kamu membuka pintu, dan ternyata tidak dikunci. Tiba-tiba kamu melihat tangan melaju dengan cepat ke muka mu. Kamu pun dipukul dan jatuh ke lantai
++ [Open the door]
+    You open the door, and it turns out it isn't locked. Suddenly you see a fist flying fast toward your face. You're punched and fall to the floor
     #sfx:knock_down_hit
     #damage:1
-    // TODO-EN
-    Kemudian seseorang berkata di depanmu, "Kamu masuk tanpa izin, itulah hadiah untukmu"
+    Then someone standing in front of you says, "You came in without permission, so that's your reward"
     -> village.house_meet
-// TODO-EN
-+ [Ketuk pintu]
-    // TODO-EN
-    Kamu mengetuk pintu...
++ [Knock on the door]
+    You knock on the door...
     #sfx:knock_door
-    // TODO-EN
-    Dan kemudian pintu dibuka
+    And then the door opens
     #delay:5
-    // TODO-EN
-    Player pun bertemu orang di dalam rumah
+    The player meets the person inside the house
     -> village.house_meet
-// TODO-EN
-+ [Pergi]
-    // TODO-EN
-    kamu tidak masuk ke rumah itu
++ [Leave]
+    You don't go into the house
     -> village.village_hub
 
 = house_meet
 #delay:3
-// TODO-EN
-Kamu pun bertemu dengan pemilik rumah. Dia pun berkata "Kamu orang yang mereka ikat itu bukan ? Kamu harus pergi dari sini sebelum mereka tahu bahwa kamu kabur."
+You meet the owner of the house, who says, "You're the one they tied up, aren't you? You have to get out of here before they find out you've escaped."
 -> village.local_villager_room
 
 = local_villager_room
 -> village.h_jsd3uxtf
 
 = h_jsd3uxtf
-// Jalan ke depan
+// Walk forward
 + [N]
-    // TODO-EN
-    Kamu berada di ruang tamu
+    You're in the living room
     -> village.living_room
-// Jalan ke belakang
+// Walk backward
 + [S]
-    // TODO-EN
-    Kamu pun pergi keluar dari rumah itu
+    You head out of the house
     -> village.village_hub
-// Jalan ke kiri
+// Walk left
 + [W]
-    // TODO-EN
-    Kamu melihat tidak ada apa-apa selain dinding.
+    You see nothing but a wall.
     -> village.living_room
-// Jalan ke kanan
+// Walk right
 + [E]
-    // TODO-EN
-    Kamu berada di dapur. Kamu pun melihat-lihat peralatan dapur. Peralatan dapur itu terlihat biasa saja, tidak ada yang istimewa. Kamu pun melihat pisau dapur dan kamu pun berpikir bahwa mungkin bisa kamu minta untuk pertahanan diri
+    You're in the kitchen. You look over the kitchen utensils. They look ordinary, nothing special. Then you see a kitchen knife and think that maybe you could ask for it for self-defense
     -> village.h_8i52ues1
 
 = h_8i52ues1
-// TODO-EN
-+ [Ambil]
-    // TODO-EN
-    Kamu bertanya apakah boleh meminta pisau untuk dirimu. Pemilik rumah pun mengizinkan”
++ [Take]
+    You ask whether you can have the knife. The owner of the house agrees
     ~ getItem("knife")
     -> village.living_room
 
@@ -275,38 +219,31 @@ Kamu pun bertemu dengan pemilik rumah. Dia pun berkata "Kamu orang yang mereka i
 -> village.h_es60wfy2
 
 = h_es60wfy2
-// Jalan ke depan, kiri
+// Walk forward, left
 + [N]
     -> village.m_es60wfy2
-// Jalan ke belakang
+// Walk backward
 + [S]
-    // TODO-EN
-    Kamu keluar dari rumah itu
+    You leave the house
     -> village.village_hub
-// Jalan ke depan, kiri
+// Walk forward, left
 + [W]
     -> village.m_es60wfy2
-// Jalan ke kanan
+// Walk right
 + [E]
-    // TODO-EN
-    Kamu berada di pintu sebuah kamar
+    You're at the door of a room
     -> village.h_npzzlrqq
 
 = m_es60wfy2
-// TODO-EN
-Kamu melihat tidak ada apa-apa selain dinding
+You see nothing but a wall
 -> village.h_es60wfy2
 
 = h_npzzlrqq
-// TODO-EN
-+ [Buka]
-    // TODO-EN
-    Pemilik rumah pun berkata dari jauh "Hei jangan masuk kamar ku"
++ [Open]
+    The owner of the house calls from afar, "Hey, don't go into my room"
     -> village.living_room
-// TODO-EN
-+ [Ketuk]
-    // TODO-EN
-    Pemilik rumah pun berkata dari jauh "Itu kamarku dan kamu tidak usah masuk ke dalam"
++ [Knock]
+    The owner of the house calls from afar, "That's my room, and you don't need to go in there"
     -> village.living_room
 
 === outside_village ===
@@ -315,52 +252,46 @@ Kamu melihat tidak ada apa-apa selain dinding
 -> outside_village.h_03a8uap1
 
 = h_03a8uap1
-// Jalan ke depan
+// Walk forward
 + [N]
-    // TODO-EN
-    Kamu berada di tengah hutan, jalan di depan mu masih ada
+    You're in the middle of a forest, and the path still stretches ahead of you
     -> outside_village.step_1
-// Jalan ke belakang
+// Walk backward
 + [S]
-    // TODO-EN
-    Kamu tidak merasa ingin kembali
+    You don't feel like going back
     -> outside_village.h_03a8uap1
-// Jalan ke kiri, kanan
+// Walk left, right
 + [W]
     -> outside_village.m_b4ak8n91
-// Jalan ke kiri, kanan
+// Walk left, right
 + [E]
     -> outside_village.m_b4ak8n91
 
 = m_b4ak8n91
-// TODO-EN
-Kamu tidak ingin tersesat, sehingga kamu memutuskan untuk tidak keluar dari jalur
+You don't want to get lost, so you decide not to stray from the path
 -> outside_village.h_03a8uap1
 
 = step_1
 -> outside_village.h_yrqrdan3
 
 = h_yrqrdan3
-// Jalan ke depan
+// Walk forward
 + [N]
-    // TODO-EN
-    Kamu masih berjalan di tengah hutan
+    You're still walking through the forest
     -> outside_village.step_2
-// Jalan ke belakang
+// Walk backward
 + [S]
-    // TODO-EN
-    Kamu tidak merasa ingin kembali
+    You don't feel like going back
     -> outside_village.h_yrqrdan3
-// Jalan ke kiri, kanan
+// Walk left, right
 + [W]
     -> outside_village.m_3487b5qa
-// Jalan ke kiri, kanan
+// Walk left, right
 + [E]
     -> outside_village.m_3487b5qa
 
 = m_3487b5qa
-// TODO-EN
-Kamu tidak ingin tersesat, sehingga kamu memutuskan untuk tidak keluar dari jalur
+You don't want to get lost, so you decide not to stray from the path
 -> outside_village.h_yrqrdan3
 
 = step_2
@@ -368,54 +299,43 @@ Kamu tidak ingin tersesat, sehingga kamu memutuskan untuk tidak keluar dari jalu
 
 = h_4ka3okf7
 // test.ink also has a branch for after the battle (isEventBattleDone: "Kamu terus berjalan" -> Road_Jungle); nothing ever sets it, so it is left out.
-// Jalan ke depan
+// Walk forward
 + [N]
-    // TODO-EN
-    Kamu sedang berjalan dan kamu melihat seseorang di sebelah kanan. Orang tersebut tiba-tiba berteriak ke kamu. Kamu pun menyadari bahwa dia adalah orang kampung yang mencari kamu. Kamu berlari sekuat mungkin dan kamu pun berada di sebuah tempat dengan banyak semak yang lebat. Kamu mendengar suara orang tersebut dari belakang
+    As you walk, you see someone on your right. The person suddenly shouts at you. You realize it's one of the villagers looking for you. You run as hard as you can and end up in a place full of thick bushes. You hear the person's voice behind you
     -> outside_village.h_7hc8j1ze
-// Jalan ke belakang
+// Walk backward
 + [S]
-    // TODO-EN
-    Kamu tidak merasa ingin kembali
+    You don't feel like going back
     -> outside_village.h_4ka3okf7
-// Jalan ke kiri, kanan
+// Walk left, right
 + [W]
     -> outside_village.m_gqhld418
-// Jalan ke kiri, kanan
+// Walk left, right
 + [E]
     -> outside_village.m_gqhld418
 
 = h_7hc8j1ze
-// TODO-EN
-+ [Bersembunyi]
-    // TODO-EN
-    Kamu pun mencoba bersembunyi di balik semak. Orang itu mencoba mencari kamu namun tidak membuahkan hasil. Dia pun pergi dan kamu pun pergi dari situ
++ [Hide]
+    You try to hide behind the bushes. The person searches for you but with no luck. They leave, and you get out of there too
     -> outside_village.handy_talky_event
-// TODO-EN
-+ [Lawan]
-    // TODO-EN
-    Kamu memutuskan untuk melawan orang tersebut
++ [Fight]
+    You decide to fight the person
     ~ saveKnot("b_8mkwb6u3")
     #battle:thug_stats
     -> DONE
 
 = m_gqhld418
-// TODO-EN
-Kamu tidak ingin tersesat, sehingga kamu memutuskan untuk tidak keluar dari jalur
+You don't want to get lost, so you decide not to stray from the path
 -> outside_village.h_4ka3okf7
 
 = handy_talky_event
-// TODO-EN
-Di dalam hutan, kamu melihat sekeliling. Dan kamu melihat sesuatu tergantung diatas pohon
+In the forest, you look around. And you see something hanging up in a tree
 -> outside_village.h_9an1vd6y
 
 = h_9an1vd6y
-// TODO-EN
-+ [Ambil]
-    // TODO-EN
-    Setelah diambil dan dilihat lebih dekat, ternyata itu adalah tas mu. Sepertinya tas itu tertinggal saat kamu datang ke tempat ini. Namun kamu tidak bisa mengingat apa yang terjadi saat itu. Kamu pun mencoba untuk membuka tas itu, di dalam nya kamu melihat sebuah kertas dan HT
-    // TODO-EN
-    Kamu mencoba menghubungi frekuensi itu menggunakan HT namun hanya stasis. Kamu mencoba lagi namun hasilnya tetap stasis. Kamu melihat sebuah penunjuk jalan dengan tulisan ‘STASIUN RADIO’. Kamu memutuskan untuk pergi ke sana
++ [Take]
+    After taking it down and looking closer, you find that it's your bag. It seems it was left behind when you came to this place. But you can't remember what happened back then. You try opening the bag, and inside you see a piece of paper and a walkie-talkie
+    You try to contact that frequency with the walkie-talkie, but there's only static. You try again, but it's still just static. You see a signpost that reads ‘RADIO STATION’. You decide to head there
     -> road_jungle
 
 === b_8mkwb6u3 ===
@@ -424,15 +344,13 @@ Di dalam hutan, kamu melihat sekeliling. Dan kamu melihat sesuatu tergantung dia
 -> outside_village.handy_talky_event
 
 = Battle_Lose
-// TODO-EN
-Kamu mengalami luka serius dan tidak mampu berdiri kembali. Pandanganmu meredup dan kemudian kamu sudah tidak sadar
+You're badly injured and can't get back up. Your vision fades, and then you lose consciousness
 -> END
 
 === road_jungle ===
 // Road_Jungle
 // jalan2 dan battle (10x)
-// TODO-EN
-Kamu pun sudah sampai di stasiun radio. Bangunan ini terlihat terbengkalai dan sudah ditinggalkan. Meskipun kamu tidak yakin apakah stasiun ini bisa dipakai, namun kamu tetap berharap bahwa stasiun ini masih bisa dipakai
+You've arrived at the radio station. The building looks run-down and abandoned. Although you're not sure the station still works, you hold out hope that it does
 -> radio_station
 
 === radio_station ===
@@ -443,88 +361,72 @@ Kamu pun sudah sampai di stasiun radio. Bangunan ini terlihat terbengkalai dan s
 -> radio_station.h_psfb39r3
 
 = h_psfb39r3
-// Jalan ke depan
+// Walk forward
 + [N]
-    // TODO-EN
-    Kamu melihat pintu masuk
+    You see the entrance
     -> radio_station.h_x22eegvq
-// Jalan ke belakang
+// Walk backward
 + [S]
-    // TODO-EN
-    Kamu tidak merasa ingin kembali ke jalan hutan itu lagi
+    You don't feel like going back to that forest path
     -> radio_station.h_psfb39r3
-// Jalan ke kiri
+// Walk left
 + [W]
-    // TODO-EN
-    Kamu melihat pagar besi di depanmu, dan kamu tidak bisa melaluinya
+    You see an iron fence in front of you, and you can't get past it
     -> radio_station.h_psfb39r3
-// Jalan ke kanan
+// Walk right
 + [E]
-    // TODO-EN
-    Kamu berjalan sepanjang sisi bangunan. Matamu tertarik pada sebuah tangga yang berada di sisi dinding bangunan
+    You walk along the side of the building. A ladder against one of its walls catches your eye
     -> radio_station.h_73twuzhd
 
 = h_x22eegvq
-// TODO-EN
-+ [Buka]
++ [Open]
     #sfx:door_cannot_open
     // Sfx suara pintu tidak bisa dibuka
-    // TODO-EN
-    Kamu mencoba membuka pintu itu namun pintu itu tidak bisa terbuka
+    You try to open the door, but it won't budge
     -> radio_station.outside
-// TODO-EN
-+ [Ketuk]
-    // TODO-EN
-    Kamu mengetuk pintu itu, namun tidak ada jawaban
++ [Knock]
+    You knock on the door, but there's no answer
     -> radio_station.outside
 
 = h_73twuzhd
-// TODO-EN
-+ [Naik]
-    // TODO-EN
-    Kamu menaiki tangga itu. Di atas kamu melihat panel kontrol untuk stasiun radio
++ [Climb]
+    You climb the ladder. At the top, you see the control panel for the radio station
     -> radio_station.h_4lv1dssi
-// TODO-EN
-+ [Cek]
-    // TODO-EN
-    Kamu mengecek tangga itu. Tangga itu sudah berkarat namun terlihat masih kuat
++ [Check]
+    You check the ladder. It's rusty but still looks sturdy
     // test.ink: "Cek" goes Inside (probably swapped with "Gunakan").
     -> radio_station.inside
 
 = h_4lv1dssi
-// TODO-EN
-+ [Gunakan]
++ [Use]
     // test.ink: "Gunakan" has no content and falls back to Outside.
     -> radio_station.outside
 
 = inside
-// TODO-EN
-Kamu menyalakan stasiun radio itu, dan mencoba kembali menghubungi frekuensi itu. HT itu terhubung. Suara samar-samar pun terdengar dari HT itu.
-“MISI BATAL. KAMU SENDIRIAN”
-Mendengar ini kamu pun marah karena merasa ditinggalkan. Setelah berpikir apa langkahmu selanjutnya, kamu pun memutuskan untuk pergi ke kota.
+You turn on the radio station and try contacting that frequency again. The walkie-talkie connects. A faint voice comes through it.
+“MISSION ABORTED. YOU'RE ON YOUR OWN”
+Hearing this, you're furious at being abandoned. After thinking about your next move, you decide to head to the city.
 -> radio_station.inside_loop
 
 = inside_loop
 -> radio_station.h_sxmmkxw1
 
 = h_sxmmkxw1
-// Jalan ke depan, kiri, kanan
+// Walk forward, left, right
 + [N]
     -> radio_station.m_sxmmkxw1
-// Jalan ke belakang
+// Walk backward
 + [S]
     // test.ink: written as [Jalan belakang] instead of [S]; Unity picks it by index, so it works as S.
-    // TODO-EN
-    HT mu tiba-tiba berbunyi dan mengeluarkan suara samar-samar yang mengatakan bahwa seseorang mengkhianati player sehingga player tertangkap. Suara itu juga mengatakan bahwa orang tersebut ada di kota, dan player diminta untuk mencari orang itu jika ingin tahu kebenarannya.
+    Your walkie-talkie suddenly crackles, and a faint voice says that someone betrayed the player, which is why the player was captured. The voice also says that this person is in the city, and tells the player to find them if they want to know the truth.
     -> END
-// Jalan ke depan, kiri, kanan
+// Walk forward, left, right
 + [W]
     -> radio_station.m_sxmmkxw1
-// Jalan ke depan, kiri, kanan
+// Walk forward, left, right
 + [E]
     -> radio_station.m_sxmmkxw1
 
 = m_sxmmkxw1
-// TODO-EN
-Tidak ada sesuatu yang menarik perhatianmu
+Nothing catches your attention
 -> radio_station.h_sxmmkxw1

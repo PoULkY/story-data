@@ -56,8 +56,10 @@
     },
     "yonsdogz": {
       "children": [],
+      "enSourceHash": "adfa9022",
       "id": "yonsdogz",
       "props": {},
+      "textEn": "You wake up in a dark place and see that you seem to be in a room. But you can't move. You realize you're sitting in a chair with your hands tied.",
       "textId": "Kamu terbangun di sebuah tempat yang gelap, kamu melihat bahwa sepertinya kamu di sebuah ruangan. Namun kamu tidak bisa bergerak. Kamu menyadari bahwa kamu duduk di kursi dengan tangan diikat.",
       "type": "narration"
     },
@@ -72,15 +74,19 @@
         "b201n6mm",
         "69jngwpr"
       ],
+      "enSourceHash": "5b08084e",
       "id": "3lvht9am",
       "props": {},
+      "textEn": "Untie the rope",
       "textId": "Lepas tali",
       "type": "choice"
     },
     "rl251flx": {
       "children": [],
+      "enSourceHash": "687d9bdd",
       "id": "rl251flx",
       "props": {},
+      "textEn": "You try to untie the rope around your hands.",
       "textId": "Kamu mencoba melepaskan tali di tanganmu.",
       "type": "narration"
     },
@@ -110,8 +116,10 @@
     },
     "0mhwequ2": {
       "children": [],
+      "enSourceHash": "1f01449c",
       "id": "0mhwequ2",
       "props": {},
+      "textEn": "And you succeed.",
       "textId": "Dan berhasil.",
       "type": "narration"
     },
@@ -129,13 +137,16 @@
     },
     "homxgsib": {
       "children": [],
+      "enSourceHash": "4cf79637",
       "id": "homxgsib",
       "props": {},
+      "textEn": "You take a look around",
       "textId": "Kamu pun melihat-lihat di sekelilingmu",
       "type": "narration"
     },
     "b201n6mm": {
       "children": [],
+      "enSourceHash": "f34f19f4",
       "id": "b201n6mm",
       "props": {
         "args": {
@@ -143,6 +154,7 @@
         },
         "kind": "tutorial"
       },
+      "textEn": "Use [WASD] to move, or press [H] on your keyboard for help",
       "textId": "",
       "type": "event"
     },
@@ -169,19 +181,23 @@
         "i8wrhh22",
         "um1ppz3h"
       ],
+      "enSourceHash": "a3155803",
       "id": "x4jas9u6",
       "props": {
         "dirs": [
           "forward"
         ]
       },
+      "textEn": "Walk forward",
       "textId": "Jalan ke depan",
       "type": "move"
     },
     "i8wrhh22": {
       "children": [],
+      "enSourceHash": "c15fe240",
       "id": "i8wrhh22",
       "props": {},
+      "textEn": "You see a door in front of you",
       "textId": "Kamu melihat pintu di depanmu",
       "type": "narration"
     },
@@ -193,17 +209,21 @@
         "6kwvdhvp",
         "hbxjrsjw"
       ],
+      "enSourceHash": "ac16fc00",
       "id": "um1ppz3h",
       "props": {
         "sticky": true
       },
+      "textEn": "Open",
       "textId": "Buka",
       "type": "choice"
     },
     "fyy82sag": {
       "children": [],
+      "enSourceHash": "0b75a8ee",
       "id": "fyy82sag",
       "props": {},
+      "textEn": "You try to open the door...",
       "textId": "Kamu mencoba membuka pintunya...",
       "type": "narration"
     },
@@ -221,8 +241,10 @@
     },
     "83n0r1vq": {
       "children": [],
+      "enSourceHash": "45073857",
       "id": "83n0r1vq",
       "props": {},
+      "textEn": "...but you can't. It seems to be locked",
       "textId": "...namun tidak bisa. Sepertinya terkunci",
       "type": "narration"
     },
@@ -252,17 +274,21 @@
         "9tmq7sgl",
         "nw0m2mz3"
       ],
+      "enSourceHash": "9857f41f",
       "id": "o8bgidar",
       "props": {
         "sticky": true
       },
+      "textEn": "Use key",
       "textId": "Pakai kunci",
       "type": "choice"
     },
     "0p49a9t9": {
       "children": [],
+      "enSourceHash": "de885553",
       "id": "0p49a9t9",
       "props": {},
+      "textEn": "You open the door using the key...",
       "textId": "Kamu membuka pintu itu menggunakan kunci...",
       "type": "narration"
     },
@@ -316,8 +342,10 @@
     },
     "ueyopqxb": {
       "children": [],
+      "enSourceHash": "b7517d72",
       "id": "ueyopqxb",
       "props": {},
+      "textEn": "...and manage to get out",
       "textId": "...dan berhasil keluar",
       "type": "narration"
     },
@@ -363,19 +391,23 @@
         "7oftr7zd",
         "5f9ei4mv"
       ],
+      "enSourceHash": "00d57816",
       "id": "b9qnq69i",
       "props": {
         "dirs": [
           "back"
         ]
       },
+      "textEn": "Walk backward",
       "textId": "Jalan ke belakang",
       "type": "move"
     },
     "7oftr7zd": {
       "children": [],
+      "enSourceHash": "61d6167c",
       "id": "7oftr7zd",
       "props": {},
+      "textEn": "You see the chair you were sitting in earlier",
       "textId": "Kamu melihat kursi tempat kamu duduk sebelumnya",
       "type": "narration"
     },
@@ -384,17 +416,21 @@
         "3zi9c2y7",
         "8s28jead"
       ],
+      "enSourceHash": "431d6d34",
       "id": "5f9ei4mv",
       "props": {
         "sticky": true
       },
+      "textEn": "Check the chair",
       "textId": "Cek kursi",
       "type": "choice"
     },
     "3zi9c2y7": {
       "children": [],
+      "enSourceHash": "d520b5cb",
       "id": "3zi9c2y7",
       "props": {},
+      "textEn": "You check the chair, but you don't see anything that catches your attention",
       "textId": "Kamu mengecek kursi itu, namun kamu tidak melihat apapun yang menarik perhatianmu",
       "type": "narration"
     },
@@ -411,19 +447,23 @@
       "children": [
         "49126gx2"
       ],
+      "enSourceHash": "7e826efa",
       "id": "2hihg2l2",
       "props": {
         "dirs": [
           "left"
         ]
       },
+      "textEn": "Walk left",
       "textId": "Jalan ke kiri",
       "type": "move"
     },
     "49126gx2": {
       "children": [],
+      "enSourceHash": "837f0b53",
       "id": "49126gx2",
       "props": {},
+      "textEn": "You see things covered in dust, and nothing catches your attention",
       "textId": "Kamu melihat barang-barang yang tertutup dengan debu, dan tidak ada yang menarik perhatianmu",
       "type": "narration"
     },
@@ -432,12 +472,14 @@
         "tcnhcgzw",
         "z5v5y8u0"
       ],
+      "enSourceHash": "b4fc2440",
       "id": "7p0ao65y",
       "props": {
         "dirs": [
           "right"
         ]
       },
+      "textEn": "Walk right",
       "textId": "Jalan ke kanan",
       "type": "move"
     },
@@ -460,8 +502,10 @@
     },
     "xtqzs9c2": {
       "children": [],
+      "enSourceHash": "d30f6c7d",
       "id": "xtqzs9c2",
       "props": {},
+      "textEn": "You see something shiny",
       "textId": "Kamu melihat sesuatu yang terlihat mengkilap",
       "type": "narration"
     },
@@ -474,17 +518,21 @@
         "7c6yo2i5",
         "ewb1zvv2"
       ],
+      "enSourceHash": "339aecf6",
       "id": "z4cq8zyl",
       "props": {
         "sticky": true
       },
+      "textEn": "Take",
       "textId": "Ambil",
       "type": "choice"
     },
     "zniv5es0": {
       "children": [],
+      "enSourceHash": "f4799f59",
       "id": "zniv5es0",
       "props": {},
+      "textEn": "You pick up the object and wipe the dust off it. Once it's clean, you realize it's a key",
       "textId": "Kamu mengambil benda itu dan membersihkannya dari debu. Setelah bersih, kamu menyadari bahwa itu adalah sebuah kunci",
       "type": "narration"
     },
@@ -526,6 +574,7 @@
     },
     "7c6yo2i5": {
       "children": [],
+      "enSourceHash": "f8220b9b",
       "id": "7c6yo2i5",
       "props": {
         "args": {
@@ -533,6 +582,7 @@
         },
         "kind": "tutorial"
       },
+      "textEn": "You can open your inventory with the I key",
       "textId": "",
       "type": "event"
     },
@@ -550,17 +600,21 @@
         "5iv3zok2",
         "bjn1y4sw"
       ],
+      "enSourceHash": "494c219d",
       "id": "zer6ey2m",
       "props": {
         "sticky": true
       },
+      "textEn": "Don't take",
       "textId": "Jangan ambil",
       "type": "choice"
     },
     "5iv3zok2": {
       "children": [],
+      "enSourceHash": "6ac24d92",
       "id": "5iv3zok2",
       "props": {},
+      "textEn": "You decide not to take the object",
       "textId": "Kamu memutuskan tidak mengambil benda itu",
       "type": "narration"
     },
@@ -584,8 +638,10 @@
     },
     "9dlzm3hv": {
       "children": [],
+      "enSourceHash": "11c97261",
       "id": "9dlzm3hv",
       "props": {},
+      "textEn": "You don't see anything that catches your attention",
       "textId": "Kamu tidak melihat apapun yang menarik perhatianmu",
       "type": "narration"
     },
@@ -632,8 +688,10 @@
     },
     "55qbygw7": {
       "children": [],
+      "enSourceHash": "d53b8a08",
       "id": "55qbygw7",
       "props": {},
+      "textEn": "You see that you're on a village road, far from the city",
       "textId": "Kamu melihat bahwa kamu sedang berada di jalan kampung, jauh dari perkotaan",
       "type": "narration"
     },
@@ -641,12 +699,14 @@
       "children": [
         "wk07aueh"
       ],
+      "enSourceHash": "a3155803",
       "id": "beraq04h",
       "props": {
         "dirs": [
           "forward"
         ]
       },
+      "textEn": "Walk forward",
       "textId": "Jalan ke depan",
       "type": "move"
     },
@@ -663,19 +723,23 @@
       "children": [
         "yde1kq66"
       ],
+      "enSourceHash": "00d57816",
       "id": "cdinqfl0",
       "props": {
         "dirs": [
           "back"
         ]
       },
+      "textEn": "Walk backward",
       "textId": "Jalan ke belakang",
       "type": "move"
     },
     "yde1kq66": {
       "children": [],
+      "enSourceHash": "c07565f2",
       "id": "yde1kq66",
       "props": {},
+      "textEn": "You feel there's no need to go back to that house",
       "textId": "Kamu merasa tidak perlu kembali ke rumah itu lagi",
       "type": "narration"
     },
@@ -683,6 +747,7 @@
       "children": [
         "swdldbgg"
       ],
+      "enSourceHash": "3d466f63",
       "id": "na25n6m6",
       "props": {
         "dirs": [
@@ -690,13 +755,16 @@
           "right"
         ]
       },
+      "textEn": "Walk left, right",
       "textId": "Jalan ke kiri, kanan",
       "type": "move"
     },
     "swdldbgg": {
       "children": [],
+      "enSourceHash": "11c97261",
       "id": "swdldbgg",
       "props": {},
+      "textEn": "You don't see anything that catches your attention",
       "textId": "Kamu tidak melihat apapun yang menarik perhatianmu",
       "type": "narration"
     },
@@ -741,8 +809,10 @@
     },
     "4vhnqki4": {
       "children": [],
+      "enSourceHash": "e5b0a176",
       "id": "4vhnqki4",
       "props": {},
+      "textEn": "You're in the middle of the village. You see the village entrance post ahead of you. There are houses all around you",
       "textId": "Kamu berada di tengah kampung. Kamu melihat bahwa di depanmu adalah pos masuk kampung. Di sekelilingmu pun ada rumah",
       "type": "narration"
     },
@@ -768,19 +838,23 @@
         "9kq6dh2z",
         "umkdaxge"
       ],
+      "enSourceHash": "a3155803",
       "id": "tpphomgf",
       "props": {
         "dirs": [
           "forward"
         ]
       },
+      "textEn": "Walk forward",
       "textId": "Jalan ke depan",
       "type": "move"
     },
     "i6al4guc": {
       "children": [],
+      "enSourceHash": "b14aaa2c",
       "id": "i6al4guc",
       "props": {},
+      "textEn": "You're now at the entrance post. You can leave the village through this road",
       "textId": "Kamu pun berada di pos masuk, kamu bisa keluar dari kampung lewat jalan ini",
       "type": "narration"
     },
@@ -789,17 +863,21 @@
         "0hr8uug8",
         "6g4gs972"
       ],
+      "enSourceHash": "9f21349e",
       "id": "9kq6dh2z",
       "props": {
         "sticky": true
       },
+      "textEn": "Leave the village",
       "textId": "Keluar dari kampung",
       "type": "choice"
     },
     "0hr8uug8": {
       "children": [],
+      "enSourceHash": "959b96d1",
       "id": "0hr8uug8",
       "props": {},
+      "textEn": "You leave the village",
       "textId": "Kamu pun keluar dari kampung itu",
       "type": "narration"
     },
@@ -817,17 +895,21 @@
         "w5gm5sd1",
         "gt6bxir3"
       ],
+      "enSourceHash": "fe9d0be2",
       "id": "umkdaxge",
       "props": {
         "sticky": true
       },
+      "textEn": "No",
       "textId": "Tidak",
       "type": "choice"
     },
     "w5gm5sd1": {
       "children": [],
+      "enSourceHash": "c29e8aad",
       "id": "w5gm5sd1",
       "props": {},
+      "textEn": "You decide not to leave the village",
       "textId": "Kamu memtuskan untuk tidak keluar dari kampung itu",
       "type": "narration"
     },
@@ -844,12 +926,14 @@
       "children": [
         "5hz99lwd"
       ],
+      "enSourceHash": "00d57816",
       "id": "nswb28b7",
       "props": {
         "dirs": [
           "back"
         ]
       },
+      "textEn": "Walk backward",
       "textId": "Jalan ke belakang",
       "type": "move"
     },
@@ -869,19 +953,23 @@
         "0kqc2pmb",
         "ysswav7c"
       ],
+      "enSourceHash": "7e826efa",
       "id": "zmna0spo",
       "props": {
         "dirs": [
           "left"
         ]
       },
+      "textEn": "Walk left",
       "textId": "Jalan ke kiri",
       "type": "move"
     },
     "w863k4ui": {
       "children": [],
+      "enSourceHash": "bc1a4923",
       "id": "w863k4ui",
       "props": {},
+      "textEn": "You see some plants and realize they're medicinal herbs",
       "textId": "Kamu melihat beberapa tanaman, kamu menyadari bahwa itu adalah tanaman obat",
       "type": "narration"
     },
@@ -904,8 +992,10 @@
     },
     "93rp5yap": {
       "children": [],
+      "enSourceHash": "6c3009db",
       "id": "93rp5yap",
       "props": {},
+      "textEn": "You don't need to take any more",
       "textId": "Kamu tidak perlu mengambilnya lagi",
       "type": "narration"
     },
@@ -925,6 +1015,7 @@
         "gnofcxje",
         "zoyhkprp"
       ],
+      "enSourceHash": "339aecf6",
       "id": "0kqc2pmb",
       "props": {
         "condition": {
@@ -935,13 +1026,16 @@
         },
         "sticky": true
       },
+      "textEn": "Take",
       "textId": "Ambil",
       "type": "choice"
     },
     "sscoqujk": {
       "children": [],
+      "enSourceHash": "c2429df9",
       "id": "sscoqujk",
       "props": {},
+      "textEn": "You take the plant and turn it into medicine",
       "textId": "Kamu mengambil tanaman itu dan mengubahnya menjadi obat",
       "type": "narration"
     },
@@ -984,6 +1078,7 @@
         "8v5n31bv",
         "svept40d"
       ],
+      "enSourceHash": "ca6cf80b",
       "id": "ysswav7c",
       "props": {
         "condition": {
@@ -994,13 +1089,16 @@
         },
         "sticky": true
       },
+      "textEn": "Don't take",
       "textId": "Tidak ambil",
       "type": "choice"
     },
     "8v5n31bv": {
       "children": [],
+      "enSourceHash": "1c0c6198",
       "id": "8v5n31bv",
       "props": {},
+      "textEn": "You don't take the medicine",
       "textId": "Kamu tidak mengambil obat itu",
       "type": "narration"
     },
@@ -1025,19 +1123,23 @@
         "9zd8flta",
         "ivrvr8w7"
       ],
+      "enSourceHash": "b4fc2440",
       "id": "k81x7gfx",
       "props": {
         "dirs": [
           "right"
         ]
       },
+      "textEn": "Walk right",
       "textId": "Jalan ke kanan",
       "type": "move"
     },
     "nr75ijeg": {
       "children": [],
+      "enSourceHash": "0ec95383",
       "id": "nr75ijeg",
       "props": {},
+      "textEn": "You see a house there, and you're standing at its door",
       "textId": "Kamu melihat ada rumah disitu dan kamu berada di depan pintu",
       "type": "narration"
     },
@@ -1049,17 +1151,21 @@
         "ziryk64s",
         "orn3w0ht"
       ],
+      "enSourceHash": "2195c5dc",
       "id": "n7yn8hln",
       "props": {
         "sticky": true
       },
+      "textEn": "Open the door",
       "textId": "Buka pintu",
       "type": "choice"
     },
     "ufsv11c9": {
       "children": [],
+      "enSourceHash": "70f8558b",
       "id": "ufsv11c9",
       "props": {},
+      "textEn": "You open the door, and it turns out it isn't locked. Suddenly you see a fist flying fast toward your face. You're punched and fall to the floor",
       "textId": "Kamu membuka pintu, dan ternyata tidak dikunci. Tiba-tiba kamu melihat tangan melaju dengan cepat ke muka mu. Kamu pun dipukul dan jatuh ke lantai",
       "type": "narration"
     },
@@ -1089,8 +1195,10 @@
     },
     "ziryk64s": {
       "children": [],
+      "enSourceHash": "7fa9aaad",
       "id": "ziryk64s",
       "props": {},
+      "textEn": "Then someone standing in front of you says, \"You came in without permission, so that's your reward\"",
       "textId": "Kemudian seseorang berkata di depanmu, \"Kamu masuk tanpa izin, itulah hadiah untukmu\"",
       "type": "narration"
     },
@@ -1112,17 +1220,21 @@
         "kjc6uelf",
         "6orh7fok"
       ],
+      "enSourceHash": "2fdaad03",
       "id": "7f88oj98",
       "props": {
         "sticky": true
       },
+      "textEn": "Knock on the door",
       "textId": "Ketuk pintu",
       "type": "choice"
     },
     "3h6jggvr": {
       "children": [],
+      "enSourceHash": "31b0e925",
       "id": "3h6jggvr",
       "props": {},
+      "textEn": "You knock on the door...",
       "textId": "Kamu mengetuk pintu...",
       "type": "narration"
     },
@@ -1140,8 +1252,10 @@
     },
     "cvshf3kr": {
       "children": [],
+      "enSourceHash": "f955eb00",
       "id": "cvshf3kr",
       "props": {},
+      "textEn": "And then the door opens",
       "textId": "Dan kemudian pintu dibuka",
       "type": "narration"
     },
@@ -1159,8 +1273,10 @@
     },
     "kjc6uelf": {
       "children": [],
+      "enSourceHash": "75b15051",
       "id": "kjc6uelf",
       "props": {},
+      "textEn": "The player meets the person inside the house",
       "textId": "Player pun bertemu orang di dalam rumah",
       "type": "narration"
     },
@@ -1178,17 +1294,21 @@
         "f3zr7aqp",
         "fdjisp27"
       ],
+      "enSourceHash": "7a0d8350",
       "id": "fq82yw6s",
       "props": {
         "sticky": true
       },
+      "textEn": "Leave",
       "textId": "Pergi",
       "type": "choice"
     },
     "f3zr7aqp": {
       "children": [],
+      "enSourceHash": "045a2fae",
       "id": "f3zr7aqp",
       "props": {},
+      "textEn": "You don't go into the house",
       "textId": "kamu tidak masuk ke rumah itu",
       "type": "narration"
     },
@@ -1231,8 +1351,10 @@
     },
     "9zd8flta": {
       "children": [],
+      "enSourceHash": "7b484367",
       "id": "9zd8flta",
       "props": {},
+      "textEn": "You meet the owner of the house, who says, \"You're the one they tied up, aren't you? You have to get out of here before they find out you've escaped.\"",
       "textId": "Kamu pun bertemu dengan pemilik rumah. Dia pun berkata \"Kamu orang yang mereka ikat itu bukan ? Kamu harus pergi dari sini sebelum mereka tahu bahwa kamu kabur.\"",
       "type": "narration"
     },
@@ -1259,19 +1381,23 @@
         "qkycwdil",
         "wxeoiqif"
       ],
+      "enSourceHash": "a3155803",
       "id": "jsd3uxtf",
       "props": {
         "dirs": [
           "forward"
         ]
       },
+      "textEn": "Walk forward",
       "textId": "Jalan ke depan",
       "type": "move"
     },
     "qkycwdil": {
       "children": [],
+      "enSourceHash": "891d0987",
       "id": "qkycwdil",
       "props": {},
+      "textEn": "You're in the living room",
       "textId": "Kamu berada di ruang tamu",
       "type": "narration"
     },
@@ -1289,19 +1415,23 @@
         "1xndltph",
         "pid8igzn"
       ],
+      "enSourceHash": "00d57816",
       "id": "ceyb9x14",
       "props": {
         "dirs": [
           "back"
         ]
       },
+      "textEn": "Walk backward",
       "textId": "Jalan ke belakang",
       "type": "move"
     },
     "1xndltph": {
       "children": [],
+      "enSourceHash": "609c6034",
       "id": "1xndltph",
       "props": {},
+      "textEn": "You head out of the house",
       "textId": "Kamu pun pergi keluar dari rumah itu",
       "type": "narration"
     },
@@ -1319,19 +1449,23 @@
         "4d3zm3of",
         "7ne952co"
       ],
+      "enSourceHash": "7e826efa",
       "id": "s9g451j8",
       "props": {
         "dirs": [
           "left"
         ]
       },
+      "textEn": "Walk left",
       "textId": "Jalan ke kiri",
       "type": "move"
     },
     "4d3zm3of": {
       "children": [],
+      "enSourceHash": "e4f7ba4e",
       "id": "4d3zm3of",
       "props": {},
+      "textEn": "You see nothing but a wall.",
       "textId": "Kamu melihat tidak ada apa-apa selain dinding.",
       "type": "narration"
     },
@@ -1349,19 +1483,23 @@
         "l5xv8fpx",
         "8i52ues1"
       ],
+      "enSourceHash": "b4fc2440",
       "id": "dxa5x8b9",
       "props": {
         "dirs": [
           "right"
         ]
       },
+      "textEn": "Walk right",
       "textId": "Jalan ke kanan",
       "type": "move"
     },
     "l5xv8fpx": {
       "children": [],
+      "enSourceHash": "22ec7236",
       "id": "l5xv8fpx",
       "props": {},
+      "textEn": "You're in the kitchen. You look over the kitchen utensils. They look ordinary, nothing special. Then you see a kitchen knife and think that maybe you could ask for it for self-defense",
       "textId": "Kamu berada di dapur. Kamu pun melihat-lihat peralatan dapur. Peralatan dapur itu terlihat biasa saja, tidak ada yang istimewa. Kamu pun melihat pisau dapur dan kamu pun berpikir bahwa mungkin bisa kamu minta untuk pertahanan diri",
       "type": "narration"
     },
@@ -1371,17 +1509,21 @@
         "f93w99nd",
         "jr5z39fd"
       ],
+      "enSourceHash": "339aecf6",
       "id": "8i52ues1",
       "props": {
         "sticky": true
       },
+      "textEn": "Take",
       "textId": "Ambil",
       "type": "choice"
     },
     "4o8ri6al": {
       "children": [],
+      "enSourceHash": "c9368402",
       "id": "4o8ri6al",
       "props": {},
+      "textEn": "You ask whether you can have the knife. The owner of the house agrees",
       "textId": "Kamu bertanya apakah boleh meminta pisau untuk dirimu. Pemilik rumah pun mengizinkan”",
       "type": "narration"
     },
@@ -1419,6 +1561,7 @@
       "children": [
         "e6ehsjkl"
       ],
+      "enSourceHash": "f84e0982",
       "id": "es60wfy2",
       "props": {
         "dirs": [
@@ -1426,13 +1569,16 @@
           "left"
         ]
       },
+      "textEn": "Walk forward, left",
       "textId": "Jalan ke depan, kiri",
       "type": "move"
     },
     "e6ehsjkl": {
       "children": [],
+      "enSourceHash": "1d028514",
       "id": "e6ehsjkl",
       "props": {},
+      "textEn": "You see nothing but a wall",
       "textId": "Kamu melihat tidak ada apa-apa selain dinding",
       "type": "narration"
     },
@@ -1441,19 +1587,23 @@
         "1fpmhm0r",
         "qvycdodi"
       ],
+      "enSourceHash": "00d57816",
       "id": "14aoumeo",
       "props": {
         "dirs": [
           "back"
         ]
       },
+      "textEn": "Walk backward",
       "textId": "Jalan ke belakang",
       "type": "move"
     },
     "1fpmhm0r": {
       "children": [],
+      "enSourceHash": "2f6d4380",
       "id": "1fpmhm0r",
       "props": {},
+      "textEn": "You leave the house",
       "textId": "Kamu keluar dari rumah itu",
       "type": "narration"
     },
@@ -1472,19 +1622,23 @@
         "npzzlrqq",
         "btlplb3n"
       ],
+      "enSourceHash": "b4fc2440",
       "id": "dy1bzioa",
       "props": {
         "dirs": [
           "right"
         ]
       },
+      "textEn": "Walk right",
       "textId": "Jalan ke kanan",
       "type": "move"
     },
     "p09mn1ep": {
       "children": [],
+      "enSourceHash": "e9c2ca8f",
       "id": "p09mn1ep",
       "props": {},
+      "textEn": "You're at the door of a room",
       "textId": "Kamu berada di pintu sebuah kamar",
       "type": "narration"
     },
@@ -1493,17 +1647,21 @@
         "hk8m9xee",
         "c14wd4wb"
       ],
+      "enSourceHash": "ac16fc00",
       "id": "npzzlrqq",
       "props": {
         "sticky": true
       },
+      "textEn": "Open",
       "textId": "Buka",
       "type": "choice"
     },
     "hk8m9xee": {
       "children": [],
+      "enSourceHash": "be32956e",
       "id": "hk8m9xee",
       "props": {},
+      "textEn": "The owner of the house calls from afar, \"Hey, don't go into my room\"",
       "textId": "Pemilik rumah pun berkata dari jauh \"Hei jangan masuk kamar ku\"",
       "type": "narration"
     },
@@ -1521,17 +1679,21 @@
         "aqxbnt8g",
         "8tacbcmx"
       ],
+      "enSourceHash": "20a70103",
       "id": "btlplb3n",
       "props": {
         "sticky": true
       },
+      "textEn": "Knock",
       "textId": "Ketuk",
       "type": "choice"
     },
     "aqxbnt8g": {
       "children": [],
+      "enSourceHash": "e30545cf",
       "id": "aqxbnt8g",
       "props": {},
+      "textEn": "The owner of the house calls from afar, \"That's my room, and you don't need to go in there\"",
       "textId": "Pemilik rumah pun berkata dari jauh \"Itu kamarku dan kamu tidak usah masuk ke dalam\"",
       "type": "narration"
     },
@@ -1582,19 +1744,23 @@
         "bm956u4o",
         "0qlmdu7w"
       ],
+      "enSourceHash": "a3155803",
       "id": "03a8uap1",
       "props": {
         "dirs": [
           "forward"
         ]
       },
+      "textEn": "Walk forward",
       "textId": "Jalan ke depan",
       "type": "move"
     },
     "bm956u4o": {
       "children": [],
+      "enSourceHash": "47fee35b",
       "id": "bm956u4o",
       "props": {},
+      "textEn": "You're in the middle of a forest, and the path still stretches ahead of you",
       "textId": "Kamu berada di tengah hutan, jalan di depan mu masih ada",
       "type": "narration"
     },
@@ -1611,19 +1777,23 @@
       "children": [
         "50sept02"
       ],
+      "enSourceHash": "00d57816",
       "id": "g3wxhqbh",
       "props": {
         "dirs": [
           "back"
         ]
       },
+      "textEn": "Walk backward",
       "textId": "Jalan ke belakang",
       "type": "move"
     },
     "50sept02": {
       "children": [],
+      "enSourceHash": "be98e77b",
       "id": "50sept02",
       "props": {},
+      "textEn": "You don't feel like going back",
       "textId": "Kamu tidak merasa ingin kembali",
       "type": "narration"
     },
@@ -1631,6 +1801,7 @@
       "children": [
         "fw21zu4i"
       ],
+      "enSourceHash": "3d466f63",
       "id": "b4ak8n91",
       "props": {
         "dirs": [
@@ -1638,13 +1809,16 @@
           "right"
         ]
       },
+      "textEn": "Walk left, right",
       "textId": "Jalan ke kiri, kanan",
       "type": "move"
     },
     "fw21zu4i": {
       "children": [],
+      "enSourceHash": "fe4ed6ec",
       "id": "fw21zu4i",
       "props": {},
+      "textEn": "You don't want to get lost, so you decide not to stray from the path",
       "textId": "Kamu tidak ingin tersesat, sehingga kamu memutuskan untuk tidak keluar dari jalur",
       "type": "narration"
     },
@@ -1662,19 +1836,23 @@
         "fpsyemq9",
         "ahqc6qb4"
       ],
+      "enSourceHash": "a3155803",
       "id": "yrqrdan3",
       "props": {
         "dirs": [
           "forward"
         ]
       },
+      "textEn": "Walk forward",
       "textId": "Jalan ke depan",
       "type": "move"
     },
     "fpsyemq9": {
       "children": [],
+      "enSourceHash": "b49645a6",
       "id": "fpsyemq9",
       "props": {},
+      "textEn": "You're still walking through the forest",
       "textId": "Kamu masih berjalan di tengah hutan",
       "type": "narration"
     },
@@ -1691,19 +1869,23 @@
       "children": [
         "os7pj36q"
       ],
+      "enSourceHash": "00d57816",
       "id": "gn5wmtcb",
       "props": {
         "dirs": [
           "back"
         ]
       },
+      "textEn": "Walk backward",
       "textId": "Jalan ke belakang",
       "type": "move"
     },
     "os7pj36q": {
       "children": [],
+      "enSourceHash": "be98e77b",
       "id": "os7pj36q",
       "props": {},
+      "textEn": "You don't feel like going back",
       "textId": "Kamu tidak merasa ingin kembali",
       "type": "narration"
     },
@@ -1711,6 +1893,7 @@
       "children": [
         "b7sxoq2v"
       ],
+      "enSourceHash": "3d466f63",
       "id": "3487b5qa",
       "props": {
         "dirs": [
@@ -1718,13 +1901,16 @@
           "right"
         ]
       },
+      "textEn": "Walk left, right",
       "textId": "Jalan ke kiri, kanan",
       "type": "move"
     },
     "b7sxoq2v": {
       "children": [],
+      "enSourceHash": "fe4ed6ec",
       "id": "b7sxoq2v",
       "props": {},
+      "textEn": "You don't want to get lost, so you decide not to stray from the path",
       "textId": "Kamu tidak ingin tersesat, sehingga kamu memutuskan untuk tidak keluar dari jalur",
       "type": "narration"
     },
@@ -1743,19 +1929,23 @@
         "7hc8j1ze",
         "90jb5c95"
       ],
+      "enSourceHash": "a3155803",
       "id": "4ka3okf7",
       "props": {
         "dirs": [
           "forward"
         ]
       },
+      "textEn": "Walk forward",
       "textId": "Jalan ke depan",
       "type": "move"
     },
     "xayg1im8": {
       "children": [],
+      "enSourceHash": "99776b04",
       "id": "xayg1im8",
       "props": {},
+      "textEn": "As you walk, you see someone on your right. The person suddenly shouts at you. You realize it's one of the villagers looking for you. You run as hard as you can and end up in a place full of thick bushes. You hear the person's voice behind you",
       "textId": "Kamu sedang berjalan dan kamu melihat seseorang di sebelah kanan. Orang tersebut tiba-tiba berteriak ke kamu. Kamu pun menyadari bahwa dia adalah orang kampung yang mencari kamu. Kamu berlari sekuat mungkin dan kamu pun berada di sebuah tempat dengan banyak semak yang lebat. Kamu mendengar suara orang tersebut dari belakang",
       "type": "narration"
     },
@@ -1764,17 +1954,21 @@
         "st8ehb3l",
         "on56xmmb"
       ],
+      "enSourceHash": "fc7c5edc",
       "id": "7hc8j1ze",
       "props": {
         "sticky": true
       },
+      "textEn": "Hide",
       "textId": "Bersembunyi",
       "type": "choice"
     },
     "st8ehb3l": {
       "children": [],
+      "enSourceHash": "a7934dc0",
       "id": "st8ehb3l",
       "props": {},
+      "textEn": "You try to hide behind the bushes. The person searches for you but with no luck. They leave, and you get out of there too",
       "textId": "Kamu pun mencoba bersembunyi di balik semak. Orang itu mencoba mencari kamu namun tidak membuahkan hasil. Dia pun pergi dan kamu pun pergi dari situ",
       "type": "narration"
     },
@@ -1794,17 +1988,21 @@
         "g53h8sq4",
         "d6gmjewv"
       ],
+      "enSourceHash": "a513d5b0",
       "id": "90jb5c95",
       "props": {
         "sticky": true
       },
+      "textEn": "Fight",
       "textId": "Lawan",
       "type": "choice"
     },
     "4pqb6r07": {
       "children": [],
+      "enSourceHash": "77f84fce",
       "id": "4pqb6r07",
       "props": {},
+      "textEn": "You decide to fight the person",
       "textId": "Kamu memutuskan untuk melawan orang tersebut",
       "type": "narration"
     },
@@ -1860,8 +2058,10 @@
     },
     "flm9pzpm": {
       "children": [],
+      "enSourceHash": "8c35da10",
       "id": "flm9pzpm",
       "props": {},
+      "textEn": "You're badly injured and can't get back up. Your vision fades, and then you lose consciousness",
       "textId": "Kamu mengalami luka serius dan tidak mampu berdiri kembali. Pandanganmu meredup dan kemudian kamu sudah tidak sadar",
       "type": "narration"
     },
@@ -1876,19 +2076,23 @@
       "children": [
         "ci8xvmyd"
       ],
+      "enSourceHash": "00d57816",
       "id": "anenbc4y",
       "props": {
         "dirs": [
           "back"
         ]
       },
+      "textEn": "Walk backward",
       "textId": "Jalan ke belakang",
       "type": "move"
     },
     "ci8xvmyd": {
       "children": [],
+      "enSourceHash": "be98e77b",
       "id": "ci8xvmyd",
       "props": {},
+      "textEn": "You don't feel like going back",
       "textId": "Kamu tidak merasa ingin kembali",
       "type": "narration"
     },
@@ -1896,6 +2100,7 @@
       "children": [
         "27lgcr3v"
       ],
+      "enSourceHash": "3d466f63",
       "id": "gqhld418",
       "props": {
         "dirs": [
@@ -1903,13 +2108,16 @@
           "right"
         ]
       },
+      "textEn": "Walk left, right",
       "textId": "Jalan ke kiri, kanan",
       "type": "move"
     },
     "27lgcr3v": {
       "children": [],
+      "enSourceHash": "fe4ed6ec",
       "id": "27lgcr3v",
       "props": {},
+      "textEn": "You don't want to get lost, so you decide not to stray from the path",
       "textId": "Kamu tidak ingin tersesat, sehingga kamu memutuskan untuk tidak keluar dari jalur",
       "type": "narration"
     },
@@ -1931,8 +2139,10 @@
     },
     "1dk5f9lz": {
       "children": [],
+      "enSourceHash": "522a4244",
       "id": "1dk5f9lz",
       "props": {},
+      "textEn": "In the forest, you look around. And you see something hanging up in a tree",
       "textId": "Di dalam hutan, kamu melihat sekeliling. Dan kamu melihat sesuatu tergantung diatas pohon",
       "type": "narration"
     },
@@ -1942,24 +2152,30 @@
         "pfs5s5rt",
         "5gflsc2r"
       ],
+      "enSourceHash": "339aecf6",
       "id": "9an1vd6y",
       "props": {
         "sticky": true
       },
+      "textEn": "Take",
       "textId": "Ambil",
       "type": "choice"
     },
     "p1iy4wxc": {
       "children": [],
+      "enSourceHash": "a15927eb",
       "id": "p1iy4wxc",
       "props": {},
+      "textEn": "After taking it down and looking closer, you find that it's your bag. It seems it was left behind when you came to this place. But you can't remember what happened back then. You try opening the bag, and inside you see a piece of paper and a walkie-talkie",
       "textId": "Setelah diambil dan dilihat lebih dekat, ternyata itu adalah tas mu. Sepertinya tas itu tertinggal saat kamu datang ke tempat ini. Namun kamu tidak bisa mengingat apa yang terjadi saat itu. Kamu pun mencoba untuk membuka tas itu, di dalam nya kamu melihat sebuah kertas dan HT",
       "type": "narration"
     },
     "pfs5s5rt": {
       "children": [],
+      "enSourceHash": "c56a083a",
       "id": "pfs5s5rt",
       "props": {},
+      "textEn": "You try to contact that frequency with the walkie-talkie, but there's only static. You try again, but it's still just static. You see a signpost that reads ‘RADIO STATION’. You decide to head there",
       "textId": "Kamu mencoba menghubungi frekuensi itu menggunakan HT namun hanya stasis. Kamu mencoba lagi namun hasilnya tetap stasis. Kamu melihat sebuah penunjuk jalan dengan tulisan ‘STASIUN RADIO’. Kamu memutuskan untuk pergi ke sana",
       "type": "narration"
     },
@@ -1992,8 +2208,10 @@
     },
     "g0wi9poj": {
       "children": [],
+      "enSourceHash": "bafe3890",
       "id": "g0wi9poj",
       "props": {},
+      "textEn": "You've arrived at the radio station. The building looks run-down and abandoned. Although you're not sure the station still works, you hold out hope that it does",
       "textId": "Kamu pun sudah sampai di stasiun radio. Bangunan ini terlihat terbengkalai dan sudah ditinggalkan. Meskipun kamu tidak yakin apakah stasiun ini bisa dipakai, namun kamu tetap berharap bahwa stasiun ini masih bisa dipakai",
       "type": "narration"
     },
@@ -2039,19 +2257,23 @@
         "x22eegvq",
         "x40q6vx8"
       ],
+      "enSourceHash": "a3155803",
       "id": "psfb39r3",
       "props": {
         "dirs": [
           "forward"
         ]
       },
+      "textEn": "Walk forward",
       "textId": "Jalan ke depan",
       "type": "move"
     },
     "csndzfp0": {
       "children": [],
+      "enSourceHash": "3f5119e2",
       "id": "csndzfp0",
       "props": {},
+      "textEn": "You see the entrance",
       "textId": "Kamu melihat pintu masuk",
       "type": "narration"
     },
@@ -2062,10 +2284,12 @@
         "8ht5v6j6",
         "81t15kij"
       ],
+      "enSourceHash": "ac16fc00",
       "id": "x22eegvq",
       "props": {
         "sticky": true
       },
+      "textEn": "Open",
       "textId": "Buka",
       "type": "choice"
     },
@@ -2090,8 +2314,10 @@
     },
     "8ht5v6j6": {
       "children": [],
+      "enSourceHash": "e13a78e5",
       "id": "8ht5v6j6",
       "props": {},
+      "textEn": "You try to open the door, but it won't budge",
       "textId": "Kamu mencoba membuka pintu itu namun pintu itu tidak bisa terbuka",
       "type": "narration"
     },
@@ -2109,17 +2335,21 @@
         "0njcotou",
         "cfus6vxr"
       ],
+      "enSourceHash": "20a70103",
       "id": "x40q6vx8",
       "props": {
         "sticky": true
       },
+      "textEn": "Knock",
       "textId": "Ketuk",
       "type": "choice"
     },
     "0njcotou": {
       "children": [],
+      "enSourceHash": "1daadf5f",
       "id": "0njcotou",
       "props": {},
+      "textEn": "You knock on the door, but there's no answer",
       "textId": "Kamu mengetuk pintu itu, namun tidak ada jawaban",
       "type": "narration"
     },
@@ -2136,19 +2366,23 @@
       "children": [
         "e0lie98e"
       ],
+      "enSourceHash": "00d57816",
       "id": "vcvng6c2",
       "props": {
         "dirs": [
           "back"
         ]
       },
+      "textEn": "Walk backward",
       "textId": "Jalan ke belakang",
       "type": "move"
     },
     "e0lie98e": {
       "children": [],
+      "enSourceHash": "0c1a11d6",
       "id": "e0lie98e",
       "props": {},
+      "textEn": "You don't feel like going back to that forest path",
       "textId": "Kamu tidak merasa ingin kembali ke jalan hutan itu lagi",
       "type": "narration"
     },
@@ -2156,19 +2390,23 @@
       "children": [
         "mk2k3ihe"
       ],
+      "enSourceHash": "7e826efa",
       "id": "zqefq2oq",
       "props": {
         "dirs": [
           "left"
         ]
       },
+      "textEn": "Walk left",
       "textId": "Jalan ke kiri",
       "type": "move"
     },
     "mk2k3ihe": {
       "children": [],
+      "enSourceHash": "806b8fa8",
       "id": "mk2k3ihe",
       "props": {},
+      "textEn": "You see an iron fence in front of you, and you can't get past it",
       "textId": "Kamu melihat pagar besi di depanmu, dan kamu tidak bisa melaluinya",
       "type": "narration"
     },
@@ -2178,19 +2416,23 @@
         "73twuzhd",
         "wbflb5e0"
       ],
+      "enSourceHash": "b4fc2440",
       "id": "g6s1507a",
       "props": {
         "dirs": [
           "right"
         ]
       },
+      "textEn": "Walk right",
       "textId": "Jalan ke kanan",
       "type": "move"
     },
     "1g2trjci": {
       "children": [],
+      "enSourceHash": "bb28aa4e",
       "id": "1g2trjci",
       "props": {},
+      "textEn": "You walk along the side of the building. A ladder against one of its walls catches your eye",
       "textId": "Kamu berjalan sepanjang sisi bangunan. Matamu tertarik pada sebuah tangga yang berada di sisi dinding bangunan",
       "type": "narration"
     },
@@ -2199,17 +2441,21 @@
         "2h4khe3f",
         "4lv1dssi"
       ],
+      "enSourceHash": "31d61b30",
       "id": "73twuzhd",
       "props": {
         "sticky": true
       },
+      "textEn": "Climb",
       "textId": "Naik",
       "type": "choice"
     },
     "2h4khe3f": {
       "children": [],
+      "enSourceHash": "56771dd5",
       "id": "2h4khe3f",
       "props": {},
+      "textEn": "You climb the ladder. At the top, you see the control panel for the radio station",
       "textId": "Kamu menaiki tangga itu. Di atas kamu melihat panel kontrol untuk stasiun radio",
       "type": "narration"
     },
@@ -2218,10 +2464,12 @@
         "8i1tc67j",
         "4ufkt40m"
       ],
+      "enSourceHash": "b2d948e6",
       "id": "4lv1dssi",
       "props": {
         "sticky": true
       },
+      "textEn": "Use",
       "textId": "Gunakan",
       "type": "choice"
     },
@@ -2247,17 +2495,21 @@
         "cwtutbvr",
         "2sfbctu0"
       ],
+      "enSourceHash": "7609957a",
       "id": "wbflb5e0",
       "props": {
         "sticky": true
       },
+      "textEn": "Check",
       "textId": "Cek",
       "type": "choice"
     },
     "f25xqoio": {
       "children": [],
+      "enSourceHash": "0357644a",
       "id": "f25xqoio",
       "props": {},
+      "textEn": "You check the ladder. It's rusty but still looks sturdy",
       "textId": "Kamu mengecek tangga itu. Tangga itu sudah berkarat namun terlihat masih kuat",
       "type": "narration"
     },
@@ -2288,8 +2540,10 @@
     },
     "fo9ujzqh": {
       "children": [],
+      "enSourceHash": "1c17776b",
       "id": "fo9ujzqh",
       "props": {},
+      "textEn": "You turn on the radio station and try contacting that frequency again. The walkie-talkie connects. A faint voice comes through it.\n“MISSION ABORTED. YOU'RE ON YOUR OWN”\nHearing this, you're furious at being abandoned. After thinking about your next move, you decide to head to the city.",
       "textId": "Kamu menyalakan stasiun radio itu, dan mencoba kembali menghubungi frekuensi itu. HT itu terhubung. Suara samar-samar pun terdengar dari HT itu.\n“MISI BATAL. KAMU SENDIRIAN”\nMendengar ini kamu pun marah karena merasa ditinggalkan. Setelah berpikir apa langkahmu selanjutnya, kamu pun memutuskan untuk pergi ke kota.",
       "type": "narration"
     },
@@ -2306,6 +2560,7 @@
       "children": [
         "fc6l6b0q"
       ],
+      "enSourceHash": "7633307b",
       "id": "sxmmkxw1",
       "props": {
         "dirs": [
@@ -2314,13 +2569,16 @@
           "right"
         ]
       },
+      "textEn": "Walk forward, left, right",
       "textId": "Jalan ke depan, kiri, kanan",
       "type": "move"
     },
     "fc6l6b0q": {
       "children": [],
+      "enSourceHash": "7f0af462",
       "id": "fc6l6b0q",
       "props": {},
+      "textEn": "Nothing catches your attention",
       "textId": "Tidak ada sesuatu yang menarik perhatianmu",
       "type": "narration"
     },
@@ -2330,12 +2588,14 @@
         "bjipx4pv",
         "cpdlg7zh"
       ],
+      "enSourceHash": "00d57816",
       "id": "j5s0jzer",
       "props": {
         "dirs": [
           "back"
         ]
       },
+      "textEn": "Walk backward",
       "textId": "Jalan ke belakang",
       "type": "move"
     },
@@ -2348,8 +2608,10 @@
     },
     "bjipx4pv": {
       "children": [],
+      "enSourceHash": "a693519f",
       "id": "bjipx4pv",
       "props": {},
+      "textEn": "Your walkie-talkie suddenly crackles, and a faint voice says that someone betrayed the player, which is why the player was captured. The voice also says that this person is in the city, and tells the player to find them if they want to know the truth.",
       "textId": "HT mu tiba-tiba berbunyi dan mengeluarkan suara samar-samar yang mengatakan bahwa seseorang mengkhianati player sehingga player tertangkap. Suara itu juga mengatakan bahwa orang tersebut ada di kota, dan player diminta untuk mencari orang itu jika ingin tahu kebenarannya.",
       "type": "narration"
     },
