@@ -8,10 +8,8 @@
 = h_1yn74b49
 // Abcdeex12345
 + [N]
-    // TODO-EN
-    Player berjalan
-    // TODO-EN
-    Pilih apa ?
+    The player walks
+    Choose what?
     -> chapter_1_test.h_1hozhl06
 + [S]
     Nothing catches your attention.
@@ -24,19 +22,13 @@
     -> chapter_1_test.h_1yn74b49
 
 = h_1hozhl06
-// TODO-EN
 * [2]
-    // TODO-EN
-    Kamu memilih 2
+    You chose 2
     -> END
-// TODO-EN
 * [1]
-    // TODO-EN
-    Kamu memilih 1
+    You chose 1
     -> END
-// TODO-EN
-* [Ambil]
+* [Take]
     ~ getItem("key_room")
-    // TODO-EN
-    Kamu mendapatkan kuncu
+    You got the key
     -> chapter_1_test.h_1hozhl06

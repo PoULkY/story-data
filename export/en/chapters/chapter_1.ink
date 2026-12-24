@@ -22,6 +22,7 @@ Kamu terbangun di sebuah tempat yang gelap, kamu melihat bahwa sepertinya kamu d
     #delay:1
     // TODO-EN
     Kamu pun melihat-lihat di sekelilingmu
+    // TODO-EN
     #tutorial:Gunakan \[WASD\] untuk bergerak, atau tekan \[H\] pada keyboard untuk bantuan
     -> room.room_loop
 
@@ -102,6 +103,7 @@ Kamu terbangun di sebuah tempat yang gelap, kamu melihat bahwa sepertinya kamu d
     #sfx:get_key
     ~ getItem("door_key")
     #event:access_inventory
+    // TODO-EN
     #tutorial:Kamu bisa membuka inventory dengan tombol I
     -> room.room_loop
 // TODO-EN

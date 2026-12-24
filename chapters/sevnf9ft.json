@@ -21,26 +21,32 @@
         "x1fnffyq",
         "z8y233c0"
       ],
+      "enSourceHash": "5aa4d480",
       "id": "1yn74b49",
       "props": {
         "dirs": [
           "forward"
         ]
       },
+      "textEn": "Abcdeex12345",
       "textId": "Abcdeex12345",
       "type": "move"
     },
     "e1g385f4": {
       "children": [],
+      "enSourceHash": "1395bb63",
       "id": "e1g385f4",
       "props": {},
+      "textEn": "The player walks",
       "textId": "Player berjalan",
       "type": "narration"
     },
     "o7dm1fil": {
       "children": [],
+      "enSourceHash": "7d77473a",
       "id": "o7dm1fil",
       "props": {},
+      "textEn": "Choose what?",
       "textId": "Pilih apa ?",
       "type": "narration"
     },
@@ -49,15 +55,19 @@
         "85vm0bvh",
         "xdl9g3eo"
       ],
+      "enSourceHash": "370cabd5",
       "id": "1hozhl06",
       "props": {},
+      "textEn": "2",
       "textId": "2",
       "type": "choice"
     },
     "85vm0bvh": {
       "children": [],
+      "enSourceHash": "978a0150",
       "id": "85vm0bvh",
       "props": {},
+      "textEn": "You chose 2",
       "textId": "Kamu memilih 2",
       "type": "narration"
     },
@@ -73,18 +83,22 @@
         "qvzi80cn",
         "my8l6sp1"
       ],
+      "enSourceHash": "340ca71c",
       "id": "x1fnffyq",
       "props": {
         "sticky": false,
         "timeoutDefault": true
       },
+      "textEn": "1",
       "textId": "1",
       "type": "choice"
     },
     "qvzi80cn": {
       "children": [],
+      "enSourceHash": "9a8a0609",
       "id": "qvzi80cn",
       "props": {},
+      "textEn": "You chose 1",
       "textId": "Kamu memilih 1",
       "type": "narration"
     },
@@ -100,8 +114,10 @@
         "1anhamyk",
         "hht78yd2"
       ],
+      "enSourceHash": "339aecf6",
       "id": "z8y233c0",
       "props": {},
+      "textEn": "Take",
       "textId": "Ambil",
       "type": "choice"
     },
@@ -119,8 +135,10 @@
     },
     "hht78yd2": {
       "children": [],
+      "enSourceHash": "51476c2b",
       "id": "hht78yd2",
       "props": {},
+      "textEn": "You got the key",
       "textId": "Kamu mendapatkan kuncu",
       "type": "narration"
     }
