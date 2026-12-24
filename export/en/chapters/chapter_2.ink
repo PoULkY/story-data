@@ -4,14 +4,12 @@
 === start ===
 // Start
 // Converted from chapter_2.ink (Unity). Written in English: rewrite the text in Indonesian (the English export then needs the translation, Phase 5).
-// TODO-EN
 You go down the stairs and you're at the bottom. You see that there is a way out in front of you
 -> start.h_4gyeab2u
 
 = h_4gyeab2u
 // Jalan ke depan
 + [N]
-    // TODO-EN
     You go along the road leaving the radio station and go back into the forest
     -> forest
 // Jalan ke belakang, kanan
@@ -19,7 +17,6 @@ You go down the stairs and you're at the bottom. You see that there is a way out
     -> start.m_f1bqhv8u
 // Jalan ke kiri
 + [W]
-    // TODO-EN
     You feel like you don't need to climb stairs anymore
     -> start.h_4gyeab2u
 // Jalan ke belakang, kanan
@@ -27,7 +24,6 @@ You go down the stairs and you're at the bottom. You see that there is a way out
     -> start.m_f1bqhv8u
 
 = m_f1bqhv8u
-// TODO-EN
 The way to town is not this way
 -> start.h_4gyeab2u
 
@@ -39,12 +35,10 @@ The way to town is not this way
 = h_oyudrzqr
 // Jalan ke depan
 + [N]
-    // TODO-EN
     You look around you and everything is a forest
     -> forest.forest_1
 // Jalan ke belakang
 + [S]
-    // TODO-EN
     The way to town is not this way
     -> forest.h_oyudrzqr
 // Jalan ke kiri, kanan
@@ -55,7 +49,6 @@ The way to town is not this way
     -> forest.m_uxk39epg
 
 = m_uxk39epg
-// TODO-EN
 You don't want to get lost so you don't want to go there
 -> forest.h_oyudrzqr
 
@@ -65,7 +58,6 @@ You don't want to get lost so you don't want to go there
 = h_skdk6npw
 // Jalan ke depan
 + [N]
-    // TODO-EN
     The forest is getting denser
     -> forest.forest_2
 // Jalan ke belakang
@@ -79,7 +71,6 @@ You don't want to get lost so you don't want to go there
     -> forest.m_ee116vde
 
 = m_ee116vde
-// TODO-EN
 You don't want to get lost so you don't want to go there
 -> forest.h_skdk6npw
 
@@ -92,7 +83,6 @@ You don't want to get lost so you don't want to go there
     -> forest.forest_people_event
 // Jalan ke belakang
 + [S]
-    // TODO-EN
     You look around you and everything is a forest
     -> forest.forest_1
 // Jalan ke kiri, kanan
@@ -103,24 +93,18 @@ You don't want to get lost so you don't want to go there
     -> forest.m_rz215d3i
 
 = m_rz215d3i
-// TODO-EN
 You don't want to get lost so you don't want to go there
 -> forest.h_du9hdnbv
 
 = forest_people_event
-// TODO-EN
 When you walk, you meet someone. The person asked you for help. He asked for medicine for himself who was dying.
 -> forest.h_32y7b7hn
 
 = h_32y7b7hn
-// TODO-EN
 * [Give the medicine]
-    // TODO-EN
     You give the person medicine. The person thanked him and gave him an item. He said that if you find a village and enter there, show him this item
     -> forest.h_94p0dvdc
-// TODO-EN
 * [Don't give]
-    // TODO-EN
     You don't give that person medicine. The person was sad and slept. You try to hold the person's hand, but a cold feeling attacks your sense of touch. You also know that he is dead.
     -> forest.h_bh86rhya
 
@@ -154,21 +138,16 @@ When you walk, you meet someone. The person asked you for help. He asked for med
 
 === forest_sign_torch ===
 // Forest_Sign_Torch
-// TODO-EN
 You find a sign that says “village”, and heads to the right. There was a burning torch stuck there
 -> forest_sign_torch.h_ihcimcdl
 
 = h_ihcimcdl
-// TODO-EN
 + [Take it]
-    // TODO-EN
     You take the torch with you
     // Added: the old Ink checks for the torch later but never gave it.
     ~ getItem("torch")
     -> forest_road_to_village
-// TODO-EN
 + [Leave it]
-    // TODO-EN
     You leave it
     -> forest_road_to_village
 
@@ -189,18 +168,15 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.m_uhoo82xg
 // Jalan ke kanan
 + [E]
-    // TODO-EN
     You keep walking to reach the village. You just realized that your surroundings were getting darker, indicating that it was already evening
     {
         - isHasItem("torch"):
-            // TODO-EN
             By using a torch, you try to penetrate the dark night and dense forest
     }
     // (sfx of night sounds in the forest such as owls, crickets, etc.)
     -> forest_road_to_village.deep_1
 
 = m_uhoo82xg
-// TODO-EN
 \TODO
 -> forest_road_to_village.h_uhoo82xg
 
@@ -219,12 +195,10 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.m_iyds00wq
 // Jalan ke kanan
 + [E]
-    // TODO-EN
     You keep going
     -> forest_road_to_village.deep_2
 
 = m_iyds00wq
-// TODO-EN
 \TODO
 -> forest_road_to_village.h_iyds00wq
 
@@ -243,13 +217,11 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.m_mga6xerd
 // Jalan ke kanan
 + [E]
-    // TODO-EN
     You look below you, there is something different, it turns out there is a poisonous snake. You stepped over the snake and continued walking
     // Without the torch (commented out in the old Ink): "You walk and feel you touch something, then something attacks your leg. You feel pain and kick something" (Status: poisoned, damaged)
     -> forest_road_to_village.deep_3
 
 = m_mga6xerd
-// TODO-EN
 \TODO
 -> forest_road_to_village.h_mga6xerd
 
@@ -268,12 +240,10 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.m_xmdy92bd
 // Jalan ke kanan
 + [E]
-    // TODO-EN
     You keep going
     -> forest_road_to_village.deep_4
 
 = m_xmdy92bd
-// TODO-EN
 \TODO
 -> forest_road_to_village.h_xmdy92bd
 
@@ -292,12 +262,10 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.m_liijauau
 // Jalan ke kanan
 + [E]
-    // TODO-EN
     You keep going
     -> forest_road_to_village.deep_5
 
 = m_liijauau
-// TODO-EN
 \TODO
 -> forest_road_to_village.h_liijauau
 
@@ -316,13 +284,11 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.m_1y6n4ze7
 // Jalan ke kanan
 + [E]
-    // TODO-EN
     Suddenly the air became colder. You feel something touch your skin. Something wet. And over time everything gets wetter. You also realize that the rain is coming.
     // (Raining event, sfx: raining)
     -> forest_road_to_village.deep_6
 
 = m_1y6n4ze7
-// TODO-EN
 \TODO
 -> forest_road_to_village.h_1y6n4ze7
 
@@ -341,13 +307,11 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.m_stqdjygv
 // Jalan ke kanan
 + [E]
-    // TODO-EN
     You look below you and see something strange. After you look closely and carefully, it turns out it is an animal trap such as for bears or dogs. You avoid the trap and keep going
     // Without the torch (commented out in the old Ink): "You are walking as usual and suddenly you step on something that feels different. Then there's a mechanical sound and your legs are in a lot of pain. You point the torch at your feet and find that you have stepped on an animal trap such as for a bear or dog. You let go of the animal's trap and started walking again" (Sfx of the sound of the trap closing, taking damage)
     -> forest_road_to_village.deep_7
 
 = m_stqdjygv
-// TODO-EN
 \TODO
 -> forest_road_to_village.h_stqdjygv
 
@@ -366,13 +330,11 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.m_q4elfuc3
 // Jalan ke kanan
 + [E]
-    // TODO-EN
     You keep walking, the rain gets heavier. And you decided to run to get to the village more quickly for shelter
     // (Event the rain gets heavier) (Sfx: sound of rain getting heavier, sound of gluduk)
     -> forest_road_to_village.deep_8
 
 = m_q4elfuc3
-// TODO-EN
 \TODO
 -> forest_road_to_village.h_q4elfuc3
 
@@ -391,12 +353,10 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.m_wutbi66c
 // Jalan ke kanan
 + [E]
-    // TODO-EN
     You keep running
     -> forest_road_to_village.deep_9
 
 = m_wutbi66c
-// TODO-EN
 \TODO
 -> forest_road_to_village.h_wutbi66c
 
@@ -415,13 +375,11 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.m_lg31jrt7
 // Jalan ke kanan
 + [E]
-    // TODO-EN
     You keep running, and suddenly you slip. Heavy rain makes the ground muddy and slippery. You enter a hole filled with water. You see that this hole is quite deep and filled with water from the rain. You also have to think quickly or you will drown
     // The old Ink showed this only when Chapter2_ForestStep10 was true (never set), so it showed "You saw that the hole you fell into was completely filled with rainwater" instead.
     -> forest_road_to_village.hole_loop
 
 = m_lg31jrt7
-// TODO-EN
 \TODO
 -> forest_road_to_village.h_lg31jrt7
 
@@ -429,14 +387,10 @@ You find a sign that says “village”, and heads to the right. There was a bur
 -> forest_road_to_village.h_6429lbfc
 
 = h_6429lbfc
-// TODO-EN
 * [Climb through the wall]
-    // TODO-EN
     You try to climb out. However, the flow of water makes the walls slippery. You fell back into the water
     -> forest_road_to_village.hole_loop
-// TODO-EN
 * [Climb through the vines]
-    // TODO-EN
     You tried to climb through the vines. Hoping that the plant doesn't break, you keep trying to climb. Finally you managed to get out of the hole
     -> forest_road_to_village.deep_10
 
@@ -458,12 +412,10 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.end_forest
 
 = m_1jmjrbeu
-// TODO-EN
 \TODO
 -> forest_road_to_village.h_1jmjrbeu
 
 = end_forest
-// TODO-EN
 After walking for a while, you finally arrive at the village gate. Someone on guard there saw you walking. You suddenly feel your body is very tired, and finally faint.
 'Hey, are you okay?’, the person asked. But you are no longer conscious.
 -> END

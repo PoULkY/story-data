@@ -26,8 +26,11 @@
     },
     "gbejul5h": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "8d40ec29",
       "id": "gbejul5h",
       "props": {},
+      "textEn": "You go down the stairs and you're at the bottom. You see that there is a way out in front of you",
       "textId": "You go down the stairs and you're at the bottom. You see that there is a way out in front of you",
       "type": "narration"
     },
@@ -36,19 +39,25 @@
         "v80zzhv9",
         "6mwgryvw"
       ],
+      "enLocked": true,
+      "enSourceHash": "a3155803",
       "id": "4gyeab2u",
       "props": {
         "dirs": [
           "forward"
         ]
       },
+      "textEn": "Jalan ke depan",
       "textId": "Jalan ke depan",
       "type": "move"
     },
     "v80zzhv9": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "288efc90",
       "id": "v80zzhv9",
       "props": {},
+      "textEn": "You go along the road leaving the radio station and go back into the forest",
       "textId": "You go along the road leaving the radio station and go back into the forest",
       "type": "narration"
     },
@@ -63,6 +72,8 @@
       "children": [
         "95jjayul"
       ],
+      "enLocked": true,
+      "enSourceHash": "6569ff3f",
       "id": "f1bqhv8u",
       "props": {
         "dirs": [
@@ -70,13 +81,17 @@
           "right"
         ]
       },
+      "textEn": "Jalan ke belakang, kanan",
       "textId": "Jalan ke belakang, kanan",
       "type": "move"
     },
     "95jjayul": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "3f4dfa44",
       "id": "95jjayul",
       "props": {},
+      "textEn": "The way to town is not this way",
       "textId": "The way to town is not this way",
       "type": "narration"
     },
@@ -84,19 +99,25 @@
       "children": [
         "hq3t58oe"
       ],
+      "enLocked": true,
+      "enSourceHash": "7e826efa",
       "id": "wn9bfj85",
       "props": {
         "dirs": [
           "left"
         ]
       },
+      "textEn": "Jalan ke kiri",
       "textId": "Jalan ke kiri",
       "type": "move"
     },
     "hq3t58oe": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "dc25fef7",
       "id": "hq3t58oe",
       "props": {},
+      "textEn": "You feel like you don't need to climb stairs anymore",
       "textId": "You feel like you don't need to climb stairs anymore",
       "type": "narration"
     },
@@ -138,19 +159,25 @@
         "f5uipnaf",
         "21mkatnc"
       ],
+      "enLocked": true,
+      "enSourceHash": "a3155803",
       "id": "oyudrzqr",
       "props": {
         "dirs": [
           "forward"
         ]
       },
+      "textEn": "Jalan ke depan",
       "textId": "Jalan ke depan",
       "type": "move"
     },
     "f5uipnaf": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "a27ab2f3",
       "id": "f5uipnaf",
       "props": {},
+      "textEn": "You look around you and everything is a forest",
       "textId": "You look around you and everything is a forest",
       "type": "narration"
     },
@@ -167,19 +194,25 @@
       "children": [
         "q4d3alwf"
       ],
+      "enLocked": true,
+      "enSourceHash": "00d57816",
       "id": "zwx3yhja",
       "props": {
         "dirs": [
           "back"
         ]
       },
+      "textEn": "Jalan ke belakang",
       "textId": "Jalan ke belakang",
       "type": "move"
     },
     "q4d3alwf": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "3f4dfa44",
       "id": "q4d3alwf",
       "props": {},
+      "textEn": "The way to town is not this way",
       "textId": "The way to town is not this way",
       "type": "narration"
     },
@@ -187,6 +220,8 @@
       "children": [
         "qg21dgmn"
       ],
+      "enLocked": true,
+      "enSourceHash": "3d466f63",
       "id": "uxk39epg",
       "props": {
         "dirs": [
@@ -194,13 +229,17 @@
           "right"
         ]
       },
+      "textEn": "Jalan ke kiri, kanan",
       "textId": "Jalan ke kiri, kanan",
       "type": "move"
     },
     "qg21dgmn": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "d1e6ad11",
       "id": "qg21dgmn",
       "props": {},
+      "textEn": "You don't want to get lost so you don't want to go there",
       "textId": "You don't want to get lost so you don't want to go there",
       "type": "narration"
     },
@@ -218,19 +257,25 @@
         "qa11622i",
         "0i78zyod"
       ],
+      "enLocked": true,
+      "enSourceHash": "a3155803",
       "id": "skdk6npw",
       "props": {
         "dirs": [
           "forward"
         ]
       },
+      "textEn": "Jalan ke depan",
       "textId": "Jalan ke depan",
       "type": "move"
     },
     "qa11622i": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "f58739c2",
       "id": "qa11622i",
       "props": {},
+      "textEn": "The forest is getting denser",
       "textId": "The forest is getting denser",
       "type": "narration"
     },
@@ -247,12 +292,15 @@
       "children": [
         "tds3sc0o"
       ],
+      "enLocked": true,
+      "enSourceHash": "00d57816",
       "id": "2skxbzuu",
       "props": {
         "dirs": [
           "back"
         ]
       },
+      "textEn": "Jalan ke belakang",
       "textId": "Jalan ke belakang",
       "type": "move"
     },
@@ -269,6 +317,8 @@
       "children": [
         "rjswx3ad"
       ],
+      "enLocked": true,
+      "enSourceHash": "3d466f63",
       "id": "ee116vde",
       "props": {
         "dirs": [
@@ -276,13 +326,17 @@
           "right"
         ]
       },
+      "textEn": "Jalan ke kiri, kanan",
       "textId": "Jalan ke kiri, kanan",
       "type": "move"
     },
     "rjswx3ad": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "d1e6ad11",
       "id": "rjswx3ad",
       "props": {},
+      "textEn": "You don't want to get lost so you don't want to go there",
       "textId": "You don't want to get lost so you don't want to go there",
       "type": "narration"
     },
@@ -299,12 +353,15 @@
       "children": [
         "k8yuerul"
       ],
+      "enLocked": true,
+      "enSourceHash": "a3155803",
       "id": "du9hdnbv",
       "props": {
         "dirs": [
           "forward"
         ]
       },
+      "textEn": "Jalan ke depan",
       "textId": "Jalan ke depan",
       "type": "move"
     },
@@ -322,19 +379,25 @@
         "kwgq77br",
         "b4vuefex"
       ],
+      "enLocked": true,
+      "enSourceHash": "00d57816",
       "id": "uhwa7w8r",
       "props": {
         "dirs": [
           "back"
         ]
       },
+      "textEn": "Jalan ke belakang",
       "textId": "Jalan ke belakang",
       "type": "move"
     },
     "kwgq77br": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "a27ab2f3",
       "id": "kwgq77br",
       "props": {},
+      "textEn": "You look around you and everything is a forest",
       "textId": "You look around you and everything is a forest",
       "type": "narration"
     },
@@ -351,6 +414,8 @@
       "children": [
         "oz6ptmw6"
       ],
+      "enLocked": true,
+      "enSourceHash": "3d466f63",
       "id": "rz215d3i",
       "props": {
         "dirs": [
@@ -358,13 +423,17 @@
           "right"
         ]
       },
+      "textEn": "Jalan ke kiri, kanan",
       "textId": "Jalan ke kiri, kanan",
       "type": "move"
     },
     "oz6ptmw6": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "d1e6ad11",
       "id": "oz6ptmw6",
       "props": {},
+      "textEn": "You don't want to get lost so you don't want to go there",
       "textId": "You don't want to get lost so you don't want to go there",
       "type": "narration"
     },
@@ -379,8 +448,11 @@
     },
     "2iv5aa3s": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "e6d46253",
       "id": "2iv5aa3s",
       "props": {},
+      "textEn": "When you walk, you meet someone. The person asked you for help. He asked for medicine for himself who was dying.",
       "textId": "When you walk, you meet someone. The person asked you for help. He asked for medicine for himself who was dying.",
       "type": "narration"
     },
@@ -389,15 +461,21 @@
         "9pxa7to2",
         "94p0dvdc"
       ],
+      "enLocked": true,
+      "enSourceHash": "d45d03bd",
       "id": "32y7b7hn",
       "props": {},
+      "textEn": "Give the medicine",
       "textId": "Give the medicine",
       "type": "choice"
     },
     "9pxa7to2": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "515b09d4",
       "id": "9pxa7to2",
       "props": {},
+      "textEn": "You give the person medicine. The person thanked him and gave him an item. He said that if you find a village and enter there, show him this item",
       "textId": "You give the person medicine. The person thanked him and gave him an item. He said that if you find a village and enter there, show him this item",
       "type": "narration"
     },
@@ -405,12 +483,15 @@
       "children": [
         "kv3uju7z"
       ],
+      "enLocked": true,
+      "enSourceHash": "a3155803",
       "id": "94p0dvdc",
       "props": {
         "dirs": [
           "forward"
         ]
       },
+      "textEn": "Jalan ke depan",
       "textId": "Jalan ke depan",
       "type": "move"
     },
@@ -426,15 +507,21 @@
         "zu4pdid7",
         "bh86rhya"
       ],
+      "enLocked": true,
+      "enSourceHash": "a161e756",
       "id": "zp4hrx89",
       "props": {},
+      "textEn": "Don't give",
       "textId": "Don't give",
       "type": "choice"
     },
     "zu4pdid7": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "8764cfa7",
       "id": "zu4pdid7",
       "props": {},
+      "textEn": "You don't give that person medicine. The person was sad and slept. You try to hold the person's hand, but a cold feeling attacks your sense of touch. You also know that he is dead.",
       "textId": "You don't give that person medicine. The person was sad and slept. You try to hold the person's hand, but a cold feeling attacks your sense of touch. You also know that he is dead.",
       "type": "narration"
     },
@@ -442,12 +529,15 @@
       "children": [
         "sqrdpvna"
       ],
+      "enLocked": true,
+      "enSourceHash": "a3155803",
       "id": "bh86rhya",
       "props": {
         "dirs": [
           "forward"
         ]
       },
+      "textEn": "Jalan ke depan",
       "textId": "Jalan ke depan",
       "type": "move"
     },
@@ -473,8 +563,11 @@
     },
     "nsj9hymw": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "cec53a38",
       "id": "nsj9hymw",
       "props": {},
+      "textEn": "You find a sign that says “village”, and heads to the right. There was a burning torch stuck there",
       "textId": "You find a sign that says “village”, and heads to the right. There was a burning torch stuck there",
       "type": "narration"
     },
@@ -485,17 +578,23 @@
         "1jczxals",
         "912jay0u"
       ],
+      "enLocked": true,
+      "enSourceHash": "1718a43f",
       "id": "ihcimcdl",
       "props": {
         "sticky": true
       },
+      "textEn": "Take it",
       "textId": "Take it",
       "type": "choice"
     },
     "rmmpmgk0": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "90942915",
       "id": "rmmpmgk0",
       "props": {},
+      "textEn": "You take the torch with you",
       "textId": "You take the torch with you",
       "type": "narration"
     },
@@ -530,17 +629,23 @@
         "p06dn9yw",
         "no41uhup"
       ],
+      "enLocked": true,
+      "enSourceHash": "fb3e2fed",
       "id": "3pfd4ona",
       "props": {
         "sticky": true
       },
+      "textEn": "Leave it",
       "textId": "Leave it",
       "type": "choice"
     },
     "p06dn9yw": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "6aaa2c04",
       "id": "p06dn9yw",
       "props": {},
+      "textEn": "You leave it",
       "textId": "You leave it",
       "type": "narration"
     },
@@ -611,6 +716,8 @@
       "children": [
         "jy6fbbf4"
       ],
+      "enLocked": true,
+      "enSourceHash": "90d2680f",
       "id": "uhoo82xg",
       "props": {
         "dirs": [
@@ -619,13 +726,17 @@
           "left"
         ]
       },
+      "textEn": "Jalan ke depan, belakang, kiri",
       "textId": "Jalan ke depan, belakang, kiri",
       "type": "move"
     },
     "jy6fbbf4": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "355fcf7d",
       "id": "jy6fbbf4",
       "props": {},
+      "textEn": "TODO",
       "textId": "TODO",
       "type": "narration"
     },
@@ -636,19 +747,25 @@
         "9c16kdg4",
         "njaqz9u8"
       ],
+      "enLocked": true,
+      "enSourceHash": "b4fc2440",
       "id": "7uv6ywxb",
       "props": {
         "dirs": [
           "right"
         ]
       },
+      "textEn": "Jalan ke kanan",
       "textId": "Jalan ke kanan",
       "type": "move"
     },
     "xqcis6sb": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "0d845934",
       "id": "xqcis6sb",
       "props": {},
+      "textEn": "You keep walking to reach the village. You just realized that your surroundings were getting darker, indicating that it was already evening",
       "textId": "You keep walking to reach the village. You just realized that your surroundings were getting darker, indicating that it was already evening",
       "type": "narration"
     },
@@ -669,8 +786,11 @@
     },
     "qj8ypoe9": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "e502401c",
       "id": "qj8ypoe9",
       "props": {},
+      "textEn": "By using a torch, you try to penetrate the dark night and dense forest",
       "textId": "By using a torch, you try to penetrate the dark night and dense forest",
       "type": "narration"
     },
@@ -703,6 +823,8 @@
       "children": [
         "dvro8n16"
       ],
+      "enLocked": true,
+      "enSourceHash": "90d2680f",
       "id": "iyds00wq",
       "props": {
         "dirs": [
@@ -711,13 +833,17 @@
           "left"
         ]
       },
+      "textEn": "Jalan ke depan, belakang, kiri",
       "textId": "Jalan ke depan, belakang, kiri",
       "type": "move"
     },
     "dvro8n16": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "355fcf7d",
       "id": "dvro8n16",
       "props": {},
+      "textEn": "TODO",
       "textId": "TODO",
       "type": "narration"
     },
@@ -726,19 +852,25 @@
         "49wnzi6l",
         "hp3fxd0g"
       ],
+      "enLocked": true,
+      "enSourceHash": "b4fc2440",
       "id": "9rqwb5sd",
       "props": {
         "dirs": [
           "right"
         ]
       },
+      "textEn": "Jalan ke kanan",
       "textId": "Jalan ke kanan",
       "type": "move"
     },
     "49wnzi6l": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "6b78a22b",
       "id": "49wnzi6l",
       "props": {},
+      "textEn": "You keep going",
       "textId": "You keep going",
       "type": "narration"
     },
@@ -764,6 +896,8 @@
       "children": [
         "hpbxxrbu"
       ],
+      "enLocked": true,
+      "enSourceHash": "90d2680f",
       "id": "mga6xerd",
       "props": {
         "dirs": [
@@ -772,13 +906,17 @@
           "left"
         ]
       },
+      "textEn": "Jalan ke depan, belakang, kiri",
       "textId": "Jalan ke depan, belakang, kiri",
       "type": "move"
     },
     "hpbxxrbu": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "355fcf7d",
       "id": "hpbxxrbu",
       "props": {},
+      "textEn": "TODO",
       "textId": "TODO",
       "type": "narration"
     },
@@ -788,19 +926,25 @@
         "6h12qoqd",
         "rgms5f6j"
       ],
+      "enLocked": true,
+      "enSourceHash": "b4fc2440",
       "id": "fvxfj6zi",
       "props": {
         "dirs": [
           "right"
         ]
       },
+      "textEn": "Jalan ke kanan",
       "textId": "Jalan ke kanan",
       "type": "move"
     },
     "gept3h0i": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "f794eff7",
       "id": "gept3h0i",
       "props": {},
+      "textEn": "You look below you, there is something different, it turns out there is a poisonous snake. You stepped over the snake and continued walking",
       "textId": "You look below you, there is something different, it turns out there is a poisonous snake. You stepped over the snake and continued walking",
       "type": "narration"
     },
@@ -833,6 +977,8 @@
       "children": [
         "3a2fv9qv"
       ],
+      "enLocked": true,
+      "enSourceHash": "90d2680f",
       "id": "xmdy92bd",
       "props": {
         "dirs": [
@@ -841,13 +987,17 @@
           "left"
         ]
       },
+      "textEn": "Jalan ke depan, belakang, kiri",
       "textId": "Jalan ke depan, belakang, kiri",
       "type": "move"
     },
     "3a2fv9qv": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "355fcf7d",
       "id": "3a2fv9qv",
       "props": {},
+      "textEn": "TODO",
       "textId": "TODO",
       "type": "narration"
     },
@@ -856,19 +1006,25 @@
         "kmstmuh3",
         "blbr7636"
       ],
+      "enLocked": true,
+      "enSourceHash": "b4fc2440",
       "id": "ctd9zw4i",
       "props": {
         "dirs": [
           "right"
         ]
       },
+      "textEn": "Jalan ke kanan",
       "textId": "Jalan ke kanan",
       "type": "move"
     },
     "kmstmuh3": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "6b78a22b",
       "id": "kmstmuh3",
       "props": {},
+      "textEn": "You keep going",
       "textId": "You keep going",
       "type": "narration"
     },
@@ -894,6 +1050,8 @@
       "children": [
         "bcrzykxy"
       ],
+      "enLocked": true,
+      "enSourceHash": "90d2680f",
       "id": "liijauau",
       "props": {
         "dirs": [
@@ -902,13 +1060,17 @@
           "left"
         ]
       },
+      "textEn": "Jalan ke depan, belakang, kiri",
       "textId": "Jalan ke depan, belakang, kiri",
       "type": "move"
     },
     "bcrzykxy": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "355fcf7d",
       "id": "bcrzykxy",
       "props": {},
+      "textEn": "TODO",
       "textId": "TODO",
       "type": "narration"
     },
@@ -917,19 +1079,25 @@
         "7nn6jnaq",
         "49wj5ukt"
       ],
+      "enLocked": true,
+      "enSourceHash": "b4fc2440",
       "id": "fhnjoj6v",
       "props": {
         "dirs": [
           "right"
         ]
       },
+      "textEn": "Jalan ke kanan",
       "textId": "Jalan ke kanan",
       "type": "move"
     },
     "7nn6jnaq": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "6b78a22b",
       "id": "7nn6jnaq",
       "props": {},
+      "textEn": "You keep going",
       "textId": "You keep going",
       "type": "narration"
     },
@@ -955,6 +1123,8 @@
       "children": [
         "1epn3mq9"
       ],
+      "enLocked": true,
+      "enSourceHash": "90d2680f",
       "id": "1y6n4ze7",
       "props": {
         "dirs": [
@@ -963,13 +1133,17 @@
           "left"
         ]
       },
+      "textEn": "Jalan ke depan, belakang, kiri",
       "textId": "Jalan ke depan, belakang, kiri",
       "type": "move"
     },
     "1epn3mq9": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "355fcf7d",
       "id": "1epn3mq9",
       "props": {},
+      "textEn": "TODO",
       "textId": "TODO",
       "type": "narration"
     },
@@ -979,19 +1153,25 @@
         "3udnuiq0",
         "3vzrf8wx"
       ],
+      "enLocked": true,
+      "enSourceHash": "b4fc2440",
       "id": "uofxesm7",
       "props": {
         "dirs": [
           "right"
         ]
       },
+      "textEn": "Jalan ke kanan",
       "textId": "Jalan ke kanan",
       "type": "move"
     },
     "6ssjs44y": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "d57413ba",
       "id": "6ssjs44y",
       "props": {},
+      "textEn": "Suddenly the air became colder. You feel something touch your skin. Something wet. And over time everything gets wetter. You also realize that the rain is coming.",
       "textId": "Suddenly the air became colder. You feel something touch your skin. Something wet. And over time everything gets wetter. You also realize that the rain is coming.",
       "type": "narration"
     },
@@ -1024,6 +1204,8 @@
       "children": [
         "xf9xbusf"
       ],
+      "enLocked": true,
+      "enSourceHash": "90d2680f",
       "id": "stqdjygv",
       "props": {
         "dirs": [
@@ -1032,13 +1214,17 @@
           "left"
         ]
       },
+      "textEn": "Jalan ke depan, belakang, kiri",
       "textId": "Jalan ke depan, belakang, kiri",
       "type": "move"
     },
     "xf9xbusf": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "355fcf7d",
       "id": "xf9xbusf",
       "props": {},
+      "textEn": "TODO",
       "textId": "TODO",
       "type": "narration"
     },
@@ -1048,19 +1234,25 @@
         "bij7ofd8",
         "p99w60dn"
       ],
+      "enLocked": true,
+      "enSourceHash": "b4fc2440",
       "id": "uos2teoi",
       "props": {
         "dirs": [
           "right"
         ]
       },
+      "textEn": "Jalan ke kanan",
       "textId": "Jalan ke kanan",
       "type": "move"
     },
     "e92a6p0c": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "3694b9c7",
       "id": "e92a6p0c",
       "props": {},
+      "textEn": "You look below you and see something strange. After you look closely and carefully, it turns out it is an animal trap such as for bears or dogs. You avoid the trap and keep going",
       "textId": "You look below you and see something strange. After you look closely and carefully, it turns out it is an animal trap such as for bears or dogs. You avoid the trap and keep going",
       "type": "narration"
     },
@@ -1093,6 +1285,8 @@
       "children": [
         "9listfwv"
       ],
+      "enLocked": true,
+      "enSourceHash": "90d2680f",
       "id": "q4elfuc3",
       "props": {
         "dirs": [
@@ -1101,13 +1295,17 @@
           "left"
         ]
       },
+      "textEn": "Jalan ke depan, belakang, kiri",
       "textId": "Jalan ke depan, belakang, kiri",
       "type": "move"
     },
     "9listfwv": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "355fcf7d",
       "id": "9listfwv",
       "props": {},
+      "textEn": "TODO",
       "textId": "TODO",
       "type": "narration"
     },
@@ -1117,19 +1315,25 @@
         "1zfkslpt",
         "vyljk3oh"
       ],
+      "enLocked": true,
+      "enSourceHash": "b4fc2440",
       "id": "9yluwnnz",
       "props": {
         "dirs": [
           "right"
         ]
       },
+      "textEn": "Jalan ke kanan",
       "textId": "Jalan ke kanan",
       "type": "move"
     },
     "bgp7xx1t": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "26d4d8ce",
       "id": "bgp7xx1t",
       "props": {},
+      "textEn": "You keep walking, the rain gets heavier. And you decided to run to get to the village more quickly for shelter",
       "textId": "You keep walking, the rain gets heavier. And you decided to run to get to the village more quickly for shelter",
       "type": "narration"
     },
@@ -1162,6 +1366,8 @@
       "children": [
         "36fhqjz3"
       ],
+      "enLocked": true,
+      "enSourceHash": "90d2680f",
       "id": "wutbi66c",
       "props": {
         "dirs": [
@@ -1170,13 +1376,17 @@
           "left"
         ]
       },
+      "textEn": "Jalan ke depan, belakang, kiri",
       "textId": "Jalan ke depan, belakang, kiri",
       "type": "move"
     },
     "36fhqjz3": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "355fcf7d",
       "id": "36fhqjz3",
       "props": {},
+      "textEn": "TODO",
       "textId": "TODO",
       "type": "narration"
     },
@@ -1185,19 +1395,25 @@
         "w4f3udwh",
         "6jybxgsy"
       ],
+      "enLocked": true,
+      "enSourceHash": "b4fc2440",
       "id": "8uh7c6sh",
       "props": {
         "dirs": [
           "right"
         ]
       },
+      "textEn": "Jalan ke kanan",
       "textId": "Jalan ke kanan",
       "type": "move"
     },
     "w4f3udwh": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "954f5aae",
       "id": "w4f3udwh",
       "props": {},
+      "textEn": "You keep running",
       "textId": "You keep running",
       "type": "narration"
     },
@@ -1223,6 +1439,8 @@
       "children": [
         "d4wleam4"
       ],
+      "enLocked": true,
+      "enSourceHash": "90d2680f",
       "id": "lg31jrt7",
       "props": {
         "dirs": [
@@ -1231,13 +1449,17 @@
           "left"
         ]
       },
+      "textEn": "Jalan ke depan, belakang, kiri",
       "textId": "Jalan ke depan, belakang, kiri",
       "type": "move"
     },
     "d4wleam4": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "355fcf7d",
       "id": "d4wleam4",
       "props": {},
+      "textEn": "TODO",
       "textId": "TODO",
       "type": "narration"
     },
@@ -1247,19 +1469,25 @@
         "00fawchp",
         "lgbj0xk6"
       ],
+      "enLocked": true,
+      "enSourceHash": "b4fc2440",
       "id": "xtx4anv6",
       "props": {
         "dirs": [
           "right"
         ]
       },
+      "textEn": "Jalan ke kanan",
       "textId": "Jalan ke kanan",
       "type": "move"
     },
     "co3qvb79": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "ee7841a6",
       "id": "co3qvb79",
       "props": {},
+      "textEn": "You keep running, and suddenly you slip. Heavy rain makes the ground muddy and slippery. You enter a hole filled with water. You see that this hole is quite deep and filled with water from the rain. You also have to think quickly or you will drown",
       "textId": "You keep running, and suddenly you slip. Heavy rain makes the ground muddy and slippery. You enter a hole filled with water. You see that this hole is quite deep and filled with water from the rain. You also have to think quickly or you will drown",
       "type": "narration"
     },
@@ -1293,15 +1521,21 @@
         "a81ph6ig",
         "n97p9ygp"
       ],
+      "enLocked": true,
+      "enSourceHash": "047481c8",
       "id": "6429lbfc",
       "props": {},
+      "textEn": "Climb through the wall",
       "textId": "Climb through the wall",
       "type": "choice"
     },
     "a81ph6ig": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "c49c384c",
       "id": "a81ph6ig",
       "props": {},
+      "textEn": "You try to climb out. However, the flow of water makes the walls slippery. You fell back into the water",
       "textId": "You try to climb out. However, the flow of water makes the walls slippery. You fell back into the water",
       "type": "narration"
     },
@@ -1319,15 +1553,21 @@
         "b7zo8kyj",
         "leatgru1"
       ],
+      "enLocked": true,
+      "enSourceHash": "50694e0d",
       "id": "4x6tnv1n",
       "props": {},
+      "textEn": "Climb through the vines",
       "textId": "Climb through the vines",
       "type": "choice"
     },
     "b7zo8kyj": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "36db17df",
       "id": "b7zo8kyj",
       "props": {},
+      "textEn": "You tried to climb through the vines. Hoping that the plant doesn't break, you keep trying to climb. Finally you managed to get out of the hole",
       "textId": "You tried to climb through the vines. Hoping that the plant doesn't break, you keep trying to climb. Finally you managed to get out of the hole",
       "type": "narration"
     },
@@ -1353,6 +1593,8 @@
       "children": [
         "i5rg4eyf"
       ],
+      "enLocked": true,
+      "enSourceHash": "90d2680f",
       "id": "1jmjrbeu",
       "props": {
         "dirs": [
@@ -1361,13 +1603,17 @@
           "left"
         ]
       },
+      "textEn": "Jalan ke depan, belakang, kiri",
       "textId": "Jalan ke depan, belakang, kiri",
       "type": "move"
     },
     "i5rg4eyf": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "355fcf7d",
       "id": "i5rg4eyf",
       "props": {},
+      "textEn": "TODO",
       "textId": "TODO",
       "type": "narration"
     },
@@ -1375,12 +1621,15 @@
       "children": [
         "ndh0zljh"
       ],
+      "enLocked": true,
+      "enSourceHash": "b4fc2440",
       "id": "v0he4gag",
       "props": {
         "dirs": [
           "right"
         ]
       },
+      "textEn": "Jalan ke kanan",
       "textId": "Jalan ke kanan",
       "type": "move"
     },
@@ -1404,8 +1653,11 @@
     },
     "x2yrxuwy": {
       "children": [],
+      "enLocked": true,
+      "enSourceHash": "79528cb2",
       "id": "x2yrxuwy",
       "props": {},
+      "textEn": "After walking for a while, you finally arrive at the village gate. Someone on guard there saw you walking. You suddenly feel your body is very tired, and finally faint.\n'Hey, are you okay?’, the person asked. But you are no longer conscious.",
       "textId": "After walking for a while, you finally arrive at the village gate. Someone on guard there saw you walking. You suddenly feel your body is very tired, and finally faint.\n'Hey, are you okay?’, the person asked. But you are no longer conscious.",
       "type": "narration"
     },
