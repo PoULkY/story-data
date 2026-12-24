@@ -56,11 +56,12 @@
     },
     "yonsdogz": {
       "children": [],
-      "enSourceHash": "adfa9022",
+      "enLocked": true,
+      "enSourceHash": "c0a63240",
       "id": "yonsdogz",
       "props": {},
-      "textEn": "You wake up in a dark place and see that you seem to be in a room. But you can't move. You realize you're sitting in a chair with your hands tied.",
-      "textId": "Kamu terbangun di sebuah tempat yang gelap, kamu melihat bahwa sepertinya kamu di sebuah ruangan. Namun kamu tidak bisa bergerak. Kamu menyadari bahwa kamu duduk di kursi dengan tangan diikat.",
+      "textEn": "You wake up in a dark place and see that you seem to be in a room. But you can't move. You realize you're sitting in a chair with your hands tied. ",
+      "textId": "Kamu terbangun di sebuah tempat yang gelap, kamu melihat bahwa sepertinya kamu di sebuah ruangan. Namun kamu tidak bisa bergerak. Kamu menyadari bahwa kamu duduk di kursi dengan tangan diikat. Lalu...",
       "type": "narration"
     },
     "3lvht9am": {

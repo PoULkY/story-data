@@ -6,7 +6,7 @@
 // Converted from test.ink (Unity). Directions: N = depan, S = belakang, W = kiri, E = kanan.
 #location:Room
 #info_stats:footstep_sound+footstep_tiles
-Kamu terbangun di sebuah tempat yang gelap, kamu melihat bahwa sepertinya kamu di sebuah ruangan. Namun kamu tidak bisa bergerak. Kamu menyadari bahwa kamu duduk di kursi dengan tangan diikat.
+Kamu terbangun di sebuah tempat yang gelap, kamu melihat bahwa sepertinya kamu di sebuah ruangan. Namun kamu tidak bisa bergerak. Kamu menyadari bahwa kamu duduk di kursi dengan tangan diikat. Lalu...
 -> room.h_3lvht9am
 
 = h_3lvht9am
