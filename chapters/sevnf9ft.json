@@ -16,6 +16,7 @@
     "1yn74b49": {
       "children": [
         "e1g385f4",
+        "dev2xcmu",
         "o7dm1fil",
         "1hozhl06",
         "x1fnffyq",
@@ -40,6 +41,15 @@
       "textEn": "The player walks",
       "textId": "Player berjalan",
       "type": "narration"
+    },
+    "dev2xcmu": {
+      "children": [],
+      "id": "dev2xcmu",
+      "props": {
+        "target": ""
+      },
+      "textId": "",
+      "type": "jump"
     },
     "o7dm1fil": {
       "children": [],
