@@ -1,0 +1,1428 @@
+{
+  "format": "story-editor-sync-chapter",
+  "id": "a38s4nvw",
+  "nodes": {
+    "ez1wwii7": {
+      "children": [
+        "ga5rovq9",
+        "gbejul5h",
+        "4gyeab2u",
+        "f1bqhv8u",
+        "wn9bfj85"
+      ],
+      "id": "ez1wwii7",
+      "props": {
+        "slug": "start"
+      },
+      "textId": "Start",
+      "type": "scene"
+    },
+    "ga5rovq9": {
+      "children": [],
+      "id": "ga5rovq9",
+      "props": {},
+      "textId": "Converted from chapter_2.ink (Unity). Written in English: rewrite the text in Indonesian (the English export then needs the translation, Phase 5).",
+      "type": "note"
+    },
+    "gbejul5h": {
+      "children": [],
+      "id": "gbejul5h",
+      "props": {},
+      "textId": "You go down the stairs and you're at the bottom. You see that there is a way out in front of you",
+      "type": "narration"
+    },
+    "4gyeab2u": {
+      "children": [
+        "v80zzhv9",
+        "6mwgryvw"
+      ],
+      "id": "4gyeab2u",
+      "props": {
+        "dirs": [
+          "forward"
+        ]
+      },
+      "textId": "Jalan ke depan",
+      "type": "move"
+    },
+    "v80zzhv9": {
+      "children": [],
+      "id": "v80zzhv9",
+      "props": {},
+      "textId": "You go along the road leaving the radio station and go back into the forest",
+      "type": "narration"
+    },
+    "6mwgryvw": {
+      "children": [],
+      "id": "6mwgryvw",
+      "props": {},
+      "textId": "",
+      "type": "next"
+    },
+    "f1bqhv8u": {
+      "children": [
+        "95jjayul"
+      ],
+      "id": "f1bqhv8u",
+      "props": {
+        "dirs": [
+          "back",
+          "right"
+        ]
+      },
+      "textId": "Jalan ke belakang, kanan",
+      "type": "move"
+    },
+    "95jjayul": {
+      "children": [],
+      "id": "95jjayul",
+      "props": {},
+      "textId": "The way to town is not this way",
+      "type": "narration"
+    },
+    "wn9bfj85": {
+      "children": [
+        "hq3t58oe"
+      ],
+      "id": "wn9bfj85",
+      "props": {
+        "dirs": [
+          "left"
+        ]
+      },
+      "textId": "Jalan ke kiri",
+      "type": "move"
+    },
+    "hq3t58oe": {
+      "children": [],
+      "id": "hq3t58oe",
+      "props": {},
+      "textId": "You feel like you don't need to climb stairs anymore",
+      "type": "narration"
+    },
+    "3rii0fu5": {
+      "children": [
+        "r6jew29c",
+        "oyudrzqr",
+        "zwx3yhja",
+        "uxk39epg",
+        "4zptw565",
+        "skdk6npw",
+        "2skxbzuu",
+        "ee116vde",
+        "h7zj02hl",
+        "du9hdnbv",
+        "uhwa7w8r",
+        "rz215d3i",
+        "cvzxz12z",
+        "2iv5aa3s",
+        "32y7b7hn",
+        "zp4hrx89"
+      ],
+      "id": "3rii0fu5",
+      "props": {
+        "slug": "forest"
+      },
+      "textId": "Forest",
+      "type": "scene"
+    },
+    "r6jew29c": {
+      "children": [],
+      "id": "r6jew29c",
+      "props": {},
+      "textId": "chapter_2.ink counts the steps with forestTotalSteps and GetForestRadioTowerDialog; here each step is a label. (Going back at the first step sent the old Ink straight to Forest_People_Event.)",
+      "type": "note"
+    },
+    "oyudrzqr": {
+      "children": [
+        "f5uipnaf",
+        "21mkatnc"
+      ],
+      "id": "oyudrzqr",
+      "props": {
+        "dirs": [
+          "forward"
+        ]
+      },
+      "textId": "Jalan ke depan",
+      "type": "move"
+    },
+    "f5uipnaf": {
+      "children": [],
+      "id": "f5uipnaf",
+      "props": {},
+      "textId": "You look around you and everything is a forest",
+      "type": "narration"
+    },
+    "21mkatnc": {
+      "children": [],
+      "id": "21mkatnc",
+      "props": {
+        "target": "Forest_1"
+      },
+      "textId": "Forest_1",
+      "type": "jump"
+    },
+    "zwx3yhja": {
+      "children": [
+        "q4d3alwf"
+      ],
+      "id": "zwx3yhja",
+      "props": {
+        "dirs": [
+          "back"
+        ]
+      },
+      "textId": "Jalan ke belakang",
+      "type": "move"
+    },
+    "q4d3alwf": {
+      "children": [],
+      "id": "q4d3alwf",
+      "props": {},
+      "textId": "The way to town is not this way",
+      "type": "narration"
+    },
+    "uxk39epg": {
+      "children": [
+        "qg21dgmn"
+      ],
+      "id": "uxk39epg",
+      "props": {
+        "dirs": [
+          "left",
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kiri, kanan",
+      "type": "move"
+    },
+    "qg21dgmn": {
+      "children": [],
+      "id": "qg21dgmn",
+      "props": {},
+      "textId": "You don't want to get lost so you don't want to go there",
+      "type": "narration"
+    },
+    "4zptw565": {
+      "children": [],
+      "id": "4zptw565",
+      "props": {
+        "name": "Forest_1"
+      },
+      "textId": "Forest_1",
+      "type": "label"
+    },
+    "skdk6npw": {
+      "children": [
+        "qa11622i",
+        "0i78zyod"
+      ],
+      "id": "skdk6npw",
+      "props": {
+        "dirs": [
+          "forward"
+        ]
+      },
+      "textId": "Jalan ke depan",
+      "type": "move"
+    },
+    "qa11622i": {
+      "children": [],
+      "id": "qa11622i",
+      "props": {},
+      "textId": "The forest is getting denser",
+      "type": "narration"
+    },
+    "0i78zyod": {
+      "children": [],
+      "id": "0i78zyod",
+      "props": {
+        "target": "Forest_2"
+      },
+      "textId": "Forest_2",
+      "type": "jump"
+    },
+    "2skxbzuu": {
+      "children": [
+        "tds3sc0o"
+      ],
+      "id": "2skxbzuu",
+      "props": {
+        "dirs": [
+          "back"
+        ]
+      },
+      "textId": "Jalan ke belakang",
+      "type": "move"
+    },
+    "tds3sc0o": {
+      "children": [],
+      "id": "tds3sc0o",
+      "props": {
+        "target": "Forest"
+      },
+      "textId": "Forest",
+      "type": "jump"
+    },
+    "ee116vde": {
+      "children": [
+        "rjswx3ad"
+      ],
+      "id": "ee116vde",
+      "props": {
+        "dirs": [
+          "left",
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kiri, kanan",
+      "type": "move"
+    },
+    "rjswx3ad": {
+      "children": [],
+      "id": "rjswx3ad",
+      "props": {},
+      "textId": "You don't want to get lost so you don't want to go there",
+      "type": "narration"
+    },
+    "h7zj02hl": {
+      "children": [],
+      "id": "h7zj02hl",
+      "props": {
+        "name": "Forest_2"
+      },
+      "textId": "Forest_2",
+      "type": "label"
+    },
+    "du9hdnbv": {
+      "children": [
+        "k8yuerul"
+      ],
+      "id": "du9hdnbv",
+      "props": {
+        "dirs": [
+          "forward"
+        ]
+      },
+      "textId": "Jalan ke depan",
+      "type": "move"
+    },
+    "k8yuerul": {
+      "children": [],
+      "id": "k8yuerul",
+      "props": {
+        "target": "Forest_People_Event"
+      },
+      "textId": "Forest_People_Event",
+      "type": "jump"
+    },
+    "uhwa7w8r": {
+      "children": [
+        "kwgq77br",
+        "b4vuefex"
+      ],
+      "id": "uhwa7w8r",
+      "props": {
+        "dirs": [
+          "back"
+        ]
+      },
+      "textId": "Jalan ke belakang",
+      "type": "move"
+    },
+    "kwgq77br": {
+      "children": [],
+      "id": "kwgq77br",
+      "props": {},
+      "textId": "You look around you and everything is a forest",
+      "type": "narration"
+    },
+    "b4vuefex": {
+      "children": [],
+      "id": "b4vuefex",
+      "props": {
+        "target": "Forest_1"
+      },
+      "textId": "Forest_1",
+      "type": "jump"
+    },
+    "rz215d3i": {
+      "children": [
+        "oz6ptmw6"
+      ],
+      "id": "rz215d3i",
+      "props": {
+        "dirs": [
+          "left",
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kiri, kanan",
+      "type": "move"
+    },
+    "oz6ptmw6": {
+      "children": [],
+      "id": "oz6ptmw6",
+      "props": {},
+      "textId": "You don't want to get lost so you don't want to go there",
+      "type": "narration"
+    },
+    "cvzxz12z": {
+      "children": [],
+      "id": "cvzxz12z",
+      "props": {
+        "name": "Forest_People_Event"
+      },
+      "textId": "Forest_People_Event",
+      "type": "label"
+    },
+    "2iv5aa3s": {
+      "children": [],
+      "id": "2iv5aa3s",
+      "props": {},
+      "textId": "When you walk, you meet someone. The person asked you for help. He asked for medicine for himself who was dying.",
+      "type": "narration"
+    },
+    "32y7b7hn": {
+      "children": [
+        "9pxa7to2",
+        "94p0dvdc"
+      ],
+      "id": "32y7b7hn",
+      "props": {},
+      "textId": "Give the medicine",
+      "type": "choice"
+    },
+    "9pxa7to2": {
+      "children": [],
+      "id": "9pxa7to2",
+      "props": {},
+      "textId": "You give the person medicine. The person thanked him and gave him an item. He said that if you find a village and enter there, show him this item",
+      "type": "narration"
+    },
+    "94p0dvdc": {
+      "children": [
+        "kv3uju7z"
+      ],
+      "id": "94p0dvdc",
+      "props": {
+        "dirs": [
+          "forward"
+        ]
+      },
+      "textId": "Jalan ke depan",
+      "type": "move"
+    },
+    "kv3uju7z": {
+      "children": [],
+      "id": "kv3uju7z",
+      "props": {},
+      "textId": "",
+      "type": "next"
+    },
+    "zp4hrx89": {
+      "children": [
+        "zu4pdid7",
+        "bh86rhya"
+      ],
+      "id": "zp4hrx89",
+      "props": {},
+      "textId": "Don't give",
+      "type": "choice"
+    },
+    "zu4pdid7": {
+      "children": [],
+      "id": "zu4pdid7",
+      "props": {},
+      "textId": "You don't give that person medicine. The person was sad and slept. You try to hold the person's hand, but a cold feeling attacks your sense of touch. You also know that he is dead.",
+      "type": "narration"
+    },
+    "bh86rhya": {
+      "children": [
+        "sqrdpvna"
+      ],
+      "id": "bh86rhya",
+      "props": {
+        "dirs": [
+          "forward"
+        ]
+      },
+      "textId": "Jalan ke depan",
+      "type": "move"
+    },
+    "sqrdpvna": {
+      "children": [],
+      "id": "sqrdpvna",
+      "props": {},
+      "textId": "",
+      "type": "next"
+    },
+    "ncftar3p": {
+      "children": [
+        "nsj9hymw",
+        "ihcimcdl",
+        "3pfd4ona"
+      ],
+      "id": "ncftar3p",
+      "props": {
+        "slug": "forest_sign_torch"
+      },
+      "textId": "Forest_Sign_Torch",
+      "type": "scene"
+    },
+    "nsj9hymw": {
+      "children": [],
+      "id": "nsj9hymw",
+      "props": {},
+      "textId": "You find a sign that says “village”, and heads to the right. There was a burning torch stuck there",
+      "type": "narration"
+    },
+    "ihcimcdl": {
+      "children": [
+        "rmmpmgk0",
+        "zivxa7al",
+        "1jczxals",
+        "912jay0u"
+      ],
+      "id": "ihcimcdl",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Take it",
+      "type": "choice"
+    },
+    "rmmpmgk0": {
+      "children": [],
+      "id": "rmmpmgk0",
+      "props": {},
+      "textId": "You take the torch with you",
+      "type": "narration"
+    },
+    "zivxa7al": {
+      "children": [],
+      "id": "zivxa7al",
+      "props": {},
+      "textId": "Added: the old Ink checks for the torch later but never gave it.",
+      "type": "note"
+    },
+    "1jczxals": {
+      "children": [],
+      "id": "1jczxals",
+      "props": {
+        "args": {
+          "item": "torch"
+        },
+        "kind": "item_add"
+      },
+      "textId": "",
+      "type": "event"
+    },
+    "912jay0u": {
+      "children": [],
+      "id": "912jay0u",
+      "props": {},
+      "textId": "",
+      "type": "next"
+    },
+    "3pfd4ona": {
+      "children": [
+        "p06dn9yw",
+        "no41uhup"
+      ],
+      "id": "3pfd4ona",
+      "props": {
+        "sticky": true
+      },
+      "textId": "Leave it",
+      "type": "choice"
+    },
+    "p06dn9yw": {
+      "children": [],
+      "id": "p06dn9yw",
+      "props": {},
+      "textId": "You leave it",
+      "type": "narration"
+    },
+    "no41uhup": {
+      "children": [],
+      "id": "no41uhup",
+      "props": {},
+      "textId": "",
+      "type": "next"
+    },
+    "oe6qd94p": {
+      "children": [
+        "65a585ho",
+        "uhoo82xg",
+        "7uv6ywxb",
+        "l5dana4c",
+        "iyds00wq",
+        "9rqwb5sd",
+        "uc9n7zco",
+        "mga6xerd",
+        "fvxfj6zi",
+        "m2w27nze",
+        "xmdy92bd",
+        "ctd9zw4i",
+        "yes1dm7s",
+        "liijauau",
+        "fhnjoj6v",
+        "i6m4xamx",
+        "1y6n4ze7",
+        "uofxesm7",
+        "aqefr0lx",
+        "stqdjygv",
+        "uos2teoi",
+        "cvsceigb",
+        "q4elfuc3",
+        "9yluwnnz",
+        "15y5hn00",
+        "wutbi66c",
+        "8uh7c6sh",
+        "dym7tidj",
+        "lg31jrt7",
+        "xtx4anv6",
+        "ndn9z28b",
+        "6429lbfc",
+        "4x6tnv1n",
+        "9hnwabdj",
+        "1jmjrbeu",
+        "v0he4gag",
+        "a3rjbmei",
+        "x2yrxuwy",
+        "l6zmfrfn"
+      ],
+      "id": "oe6qd94p",
+      "props": {
+        "slug": "forest_road_to_village"
+      },
+      "textId": "Forest_Road_To_Village",
+      "type": "scene"
+    },
+    "65a585ho": {
+      "children": [],
+      "id": "65a585ho",
+      "props": {},
+      "textId": "chapter_2.ink counts the steps with deepForestTotalSteps and GetDeepForestDialog; here each step is a label (Deep_1 … Deep_10).",
+      "type": "note"
+    },
+    "uhoo82xg": {
+      "children": [
+        "jy6fbbf4"
+      ],
+      "id": "uhoo82xg",
+      "props": {
+        "dirs": [
+          "forward",
+          "back",
+          "left"
+        ]
+      },
+      "textId": "Jalan ke depan, belakang, kiri",
+      "type": "move"
+    },
+    "jy6fbbf4": {
+      "children": [],
+      "id": "jy6fbbf4",
+      "props": {},
+      "textId": "TODO",
+      "type": "narration"
+    },
+    "7uv6ywxb": {
+      "children": [
+        "xqcis6sb",
+        "gviz59vo",
+        "9c16kdg4",
+        "njaqz9u8"
+      ],
+      "id": "7uv6ywxb",
+      "props": {
+        "dirs": [
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kanan",
+      "type": "move"
+    },
+    "xqcis6sb": {
+      "children": [],
+      "id": "xqcis6sb",
+      "props": {},
+      "textId": "You keep walking to reach the village. You just realized that your surroundings were getting darker, indicating that it was already evening",
+      "type": "narration"
+    },
+    "gviz59vo": {
+      "children": [
+        "qj8ypoe9"
+      ],
+      "id": "gviz59vo",
+      "props": {
+        "condition": {
+          "has": true,
+          "key": "torch",
+          "kind": "item"
+        }
+      },
+      "textId": "",
+      "type": "if"
+    },
+    "qj8ypoe9": {
+      "children": [],
+      "id": "qj8ypoe9",
+      "props": {},
+      "textId": "By using a torch, you try to penetrate the dark night and dense forest",
+      "type": "narration"
+    },
+    "9c16kdg4": {
+      "children": [],
+      "id": "9c16kdg4",
+      "props": {},
+      "textId": "(sfx of night sounds in the forest such as owls, crickets, etc.)",
+      "type": "note"
+    },
+    "njaqz9u8": {
+      "children": [],
+      "id": "njaqz9u8",
+      "props": {
+        "target": "Deep_1"
+      },
+      "textId": "Deep_1",
+      "type": "jump"
+    },
+    "l5dana4c": {
+      "children": [],
+      "id": "l5dana4c",
+      "props": {
+        "name": "Deep_1"
+      },
+      "textId": "Deep_1",
+      "type": "label"
+    },
+    "iyds00wq": {
+      "children": [
+        "dvro8n16"
+      ],
+      "id": "iyds00wq",
+      "props": {
+        "dirs": [
+          "forward",
+          "back",
+          "left"
+        ]
+      },
+      "textId": "Jalan ke depan, belakang, kiri",
+      "type": "move"
+    },
+    "dvro8n16": {
+      "children": [],
+      "id": "dvro8n16",
+      "props": {},
+      "textId": "TODO",
+      "type": "narration"
+    },
+    "9rqwb5sd": {
+      "children": [
+        "49wnzi6l",
+        "hp3fxd0g"
+      ],
+      "id": "9rqwb5sd",
+      "props": {
+        "dirs": [
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kanan",
+      "type": "move"
+    },
+    "49wnzi6l": {
+      "children": [],
+      "id": "49wnzi6l",
+      "props": {},
+      "textId": "You keep going",
+      "type": "narration"
+    },
+    "hp3fxd0g": {
+      "children": [],
+      "id": "hp3fxd0g",
+      "props": {
+        "target": "Deep_2"
+      },
+      "textId": "Deep_2",
+      "type": "jump"
+    },
+    "uc9n7zco": {
+      "children": [],
+      "id": "uc9n7zco",
+      "props": {
+        "name": "Deep_2"
+      },
+      "textId": "Deep_2",
+      "type": "label"
+    },
+    "mga6xerd": {
+      "children": [
+        "hpbxxrbu"
+      ],
+      "id": "mga6xerd",
+      "props": {
+        "dirs": [
+          "forward",
+          "back",
+          "left"
+        ]
+      },
+      "textId": "Jalan ke depan, belakang, kiri",
+      "type": "move"
+    },
+    "hpbxxrbu": {
+      "children": [],
+      "id": "hpbxxrbu",
+      "props": {},
+      "textId": "TODO",
+      "type": "narration"
+    },
+    "fvxfj6zi": {
+      "children": [
+        "gept3h0i",
+        "6h12qoqd",
+        "rgms5f6j"
+      ],
+      "id": "fvxfj6zi",
+      "props": {
+        "dirs": [
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kanan",
+      "type": "move"
+    },
+    "gept3h0i": {
+      "children": [],
+      "id": "gept3h0i",
+      "props": {},
+      "textId": "You look below you, there is something different, it turns out there is a poisonous snake. You stepped over the snake and continued walking",
+      "type": "narration"
+    },
+    "6h12qoqd": {
+      "children": [],
+      "id": "6h12qoqd",
+      "props": {},
+      "textId": "Without the torch (commented out in the old Ink): \"You walk and feel you touch something, then something attacks your leg. You feel pain and kick something\" (Status: poisoned, damaged)",
+      "type": "note"
+    },
+    "rgms5f6j": {
+      "children": [],
+      "id": "rgms5f6j",
+      "props": {
+        "target": "Deep_3"
+      },
+      "textId": "Deep_3",
+      "type": "jump"
+    },
+    "m2w27nze": {
+      "children": [],
+      "id": "m2w27nze",
+      "props": {
+        "name": "Deep_3"
+      },
+      "textId": "Deep_3",
+      "type": "label"
+    },
+    "xmdy92bd": {
+      "children": [
+        "3a2fv9qv"
+      ],
+      "id": "xmdy92bd",
+      "props": {
+        "dirs": [
+          "forward",
+          "back",
+          "left"
+        ]
+      },
+      "textId": "Jalan ke depan, belakang, kiri",
+      "type": "move"
+    },
+    "3a2fv9qv": {
+      "children": [],
+      "id": "3a2fv9qv",
+      "props": {},
+      "textId": "TODO",
+      "type": "narration"
+    },
+    "ctd9zw4i": {
+      "children": [
+        "kmstmuh3",
+        "blbr7636"
+      ],
+      "id": "ctd9zw4i",
+      "props": {
+        "dirs": [
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kanan",
+      "type": "move"
+    },
+    "kmstmuh3": {
+      "children": [],
+      "id": "kmstmuh3",
+      "props": {},
+      "textId": "You keep going",
+      "type": "narration"
+    },
+    "blbr7636": {
+      "children": [],
+      "id": "blbr7636",
+      "props": {
+        "target": "Deep_4"
+      },
+      "textId": "Deep_4",
+      "type": "jump"
+    },
+    "yes1dm7s": {
+      "children": [],
+      "id": "yes1dm7s",
+      "props": {
+        "name": "Deep_4"
+      },
+      "textId": "Deep_4",
+      "type": "label"
+    },
+    "liijauau": {
+      "children": [
+        "bcrzykxy"
+      ],
+      "id": "liijauau",
+      "props": {
+        "dirs": [
+          "forward",
+          "back",
+          "left"
+        ]
+      },
+      "textId": "Jalan ke depan, belakang, kiri",
+      "type": "move"
+    },
+    "bcrzykxy": {
+      "children": [],
+      "id": "bcrzykxy",
+      "props": {},
+      "textId": "TODO",
+      "type": "narration"
+    },
+    "fhnjoj6v": {
+      "children": [
+        "7nn6jnaq",
+        "49wj5ukt"
+      ],
+      "id": "fhnjoj6v",
+      "props": {
+        "dirs": [
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kanan",
+      "type": "move"
+    },
+    "7nn6jnaq": {
+      "children": [],
+      "id": "7nn6jnaq",
+      "props": {},
+      "textId": "You keep going",
+      "type": "narration"
+    },
+    "49wj5ukt": {
+      "children": [],
+      "id": "49wj5ukt",
+      "props": {
+        "target": "Deep_5"
+      },
+      "textId": "Deep_5",
+      "type": "jump"
+    },
+    "i6m4xamx": {
+      "children": [],
+      "id": "i6m4xamx",
+      "props": {
+        "name": "Deep_5"
+      },
+      "textId": "Deep_5",
+      "type": "label"
+    },
+    "1y6n4ze7": {
+      "children": [
+        "1epn3mq9"
+      ],
+      "id": "1y6n4ze7",
+      "props": {
+        "dirs": [
+          "forward",
+          "back",
+          "left"
+        ]
+      },
+      "textId": "Jalan ke depan, belakang, kiri",
+      "type": "move"
+    },
+    "1epn3mq9": {
+      "children": [],
+      "id": "1epn3mq9",
+      "props": {},
+      "textId": "TODO",
+      "type": "narration"
+    },
+    "uofxesm7": {
+      "children": [
+        "6ssjs44y",
+        "3udnuiq0",
+        "3vzrf8wx"
+      ],
+      "id": "uofxesm7",
+      "props": {
+        "dirs": [
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kanan",
+      "type": "move"
+    },
+    "6ssjs44y": {
+      "children": [],
+      "id": "6ssjs44y",
+      "props": {},
+      "textId": "Suddenly the air became colder. You feel something touch your skin. Something wet. And over time everything gets wetter. You also realize that the rain is coming.",
+      "type": "narration"
+    },
+    "3udnuiq0": {
+      "children": [],
+      "id": "3udnuiq0",
+      "props": {},
+      "textId": "(Raining event, sfx: raining)",
+      "type": "note"
+    },
+    "3vzrf8wx": {
+      "children": [],
+      "id": "3vzrf8wx",
+      "props": {
+        "target": "Deep_6"
+      },
+      "textId": "Deep_6",
+      "type": "jump"
+    },
+    "aqefr0lx": {
+      "children": [],
+      "id": "aqefr0lx",
+      "props": {
+        "name": "Deep_6"
+      },
+      "textId": "Deep_6",
+      "type": "label"
+    },
+    "stqdjygv": {
+      "children": [
+        "xf9xbusf"
+      ],
+      "id": "stqdjygv",
+      "props": {
+        "dirs": [
+          "forward",
+          "back",
+          "left"
+        ]
+      },
+      "textId": "Jalan ke depan, belakang, kiri",
+      "type": "move"
+    },
+    "xf9xbusf": {
+      "children": [],
+      "id": "xf9xbusf",
+      "props": {},
+      "textId": "TODO",
+      "type": "narration"
+    },
+    "uos2teoi": {
+      "children": [
+        "e92a6p0c",
+        "bij7ofd8",
+        "p99w60dn"
+      ],
+      "id": "uos2teoi",
+      "props": {
+        "dirs": [
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kanan",
+      "type": "move"
+    },
+    "e92a6p0c": {
+      "children": [],
+      "id": "e92a6p0c",
+      "props": {},
+      "textId": "You look below you and see something strange. After you look closely and carefully, it turns out it is an animal trap such as for bears or dogs. You avoid the trap and keep going",
+      "type": "narration"
+    },
+    "bij7ofd8": {
+      "children": [],
+      "id": "bij7ofd8",
+      "props": {},
+      "textId": "Without the torch (commented out in the old Ink): \"You are walking as usual and suddenly you step on something that feels different. Then there's a mechanical sound and your legs are in a lot of pain. You point the torch at your feet and find that you have stepped on an animal trap such as for a bear or dog. You let go of the animal's trap and started walking again\" (Sfx of the sound of the trap closing, taking damage)",
+      "type": "note"
+    },
+    "p99w60dn": {
+      "children": [],
+      "id": "p99w60dn",
+      "props": {
+        "target": "Deep_7"
+      },
+      "textId": "Deep_7",
+      "type": "jump"
+    },
+    "cvsceigb": {
+      "children": [],
+      "id": "cvsceigb",
+      "props": {
+        "name": "Deep_7"
+      },
+      "textId": "Deep_7",
+      "type": "label"
+    },
+    "q4elfuc3": {
+      "children": [
+        "9listfwv"
+      ],
+      "id": "q4elfuc3",
+      "props": {
+        "dirs": [
+          "forward",
+          "back",
+          "left"
+        ]
+      },
+      "textId": "Jalan ke depan, belakang, kiri",
+      "type": "move"
+    },
+    "9listfwv": {
+      "children": [],
+      "id": "9listfwv",
+      "props": {},
+      "textId": "TODO",
+      "type": "narration"
+    },
+    "9yluwnnz": {
+      "children": [
+        "bgp7xx1t",
+        "1zfkslpt",
+        "vyljk3oh"
+      ],
+      "id": "9yluwnnz",
+      "props": {
+        "dirs": [
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kanan",
+      "type": "move"
+    },
+    "bgp7xx1t": {
+      "children": [],
+      "id": "bgp7xx1t",
+      "props": {},
+      "textId": "You keep walking, the rain gets heavier. And you decided to run to get to the village more quickly for shelter",
+      "type": "narration"
+    },
+    "1zfkslpt": {
+      "children": [],
+      "id": "1zfkslpt",
+      "props": {},
+      "textId": "(Event the rain gets heavier) (Sfx: sound of rain getting heavier, sound of gluduk)",
+      "type": "note"
+    },
+    "vyljk3oh": {
+      "children": [],
+      "id": "vyljk3oh",
+      "props": {
+        "target": "Deep_8"
+      },
+      "textId": "Deep_8",
+      "type": "jump"
+    },
+    "15y5hn00": {
+      "children": [],
+      "id": "15y5hn00",
+      "props": {
+        "name": "Deep_8"
+      },
+      "textId": "Deep_8",
+      "type": "label"
+    },
+    "wutbi66c": {
+      "children": [
+        "36fhqjz3"
+      ],
+      "id": "wutbi66c",
+      "props": {
+        "dirs": [
+          "forward",
+          "back",
+          "left"
+        ]
+      },
+      "textId": "Jalan ke depan, belakang, kiri",
+      "type": "move"
+    },
+    "36fhqjz3": {
+      "children": [],
+      "id": "36fhqjz3",
+      "props": {},
+      "textId": "TODO",
+      "type": "narration"
+    },
+    "8uh7c6sh": {
+      "children": [
+        "w4f3udwh",
+        "6jybxgsy"
+      ],
+      "id": "8uh7c6sh",
+      "props": {
+        "dirs": [
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kanan",
+      "type": "move"
+    },
+    "w4f3udwh": {
+      "children": [],
+      "id": "w4f3udwh",
+      "props": {},
+      "textId": "You keep running",
+      "type": "narration"
+    },
+    "6jybxgsy": {
+      "children": [],
+      "id": "6jybxgsy",
+      "props": {
+        "target": "Deep_9"
+      },
+      "textId": "Deep_9",
+      "type": "jump"
+    },
+    "dym7tidj": {
+      "children": [],
+      "id": "dym7tidj",
+      "props": {
+        "name": "Deep_9"
+      },
+      "textId": "Deep_9",
+      "type": "label"
+    },
+    "lg31jrt7": {
+      "children": [
+        "d4wleam4"
+      ],
+      "id": "lg31jrt7",
+      "props": {
+        "dirs": [
+          "forward",
+          "back",
+          "left"
+        ]
+      },
+      "textId": "Jalan ke depan, belakang, kiri",
+      "type": "move"
+    },
+    "d4wleam4": {
+      "children": [],
+      "id": "d4wleam4",
+      "props": {},
+      "textId": "TODO",
+      "type": "narration"
+    },
+    "xtx4anv6": {
+      "children": [
+        "co3qvb79",
+        "00fawchp",
+        "lgbj0xk6"
+      ],
+      "id": "xtx4anv6",
+      "props": {
+        "dirs": [
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kanan",
+      "type": "move"
+    },
+    "co3qvb79": {
+      "children": [],
+      "id": "co3qvb79",
+      "props": {},
+      "textId": "You keep running, and suddenly you slip. Heavy rain makes the ground muddy and slippery. You enter a hole filled with water. You see that this hole is quite deep and filled with water from the rain. You also have to think quickly or you will drown",
+      "type": "narration"
+    },
+    "00fawchp": {
+      "children": [],
+      "id": "00fawchp",
+      "props": {},
+      "textId": "The old Ink showed this only when Chapter2_ForestStep10 was true (never set), so it showed \"You saw that the hole you fell into was completely filled with rainwater\" instead.",
+      "type": "note"
+    },
+    "lgbj0xk6": {
+      "children": [],
+      "id": "lgbj0xk6",
+      "props": {
+        "target": "Hole_Loop"
+      },
+      "textId": "Hole_Loop",
+      "type": "jump"
+    },
+    "ndn9z28b": {
+      "children": [],
+      "id": "ndn9z28b",
+      "props": {
+        "name": "Hole_Loop"
+      },
+      "textId": "Hole_Loop",
+      "type": "label"
+    },
+    "6429lbfc": {
+      "children": [
+        "a81ph6ig",
+        "n97p9ygp"
+      ],
+      "id": "6429lbfc",
+      "props": {},
+      "textId": "Climb through the wall",
+      "type": "choice"
+    },
+    "a81ph6ig": {
+      "children": [],
+      "id": "a81ph6ig",
+      "props": {},
+      "textId": "You try to climb out. However, the flow of water makes the walls slippery. You fell back into the water",
+      "type": "narration"
+    },
+    "n97p9ygp": {
+      "children": [],
+      "id": "n97p9ygp",
+      "props": {
+        "target": "Hole_Loop"
+      },
+      "textId": "Hole_Loop",
+      "type": "jump"
+    },
+    "4x6tnv1n": {
+      "children": [
+        "b7zo8kyj",
+        "leatgru1"
+      ],
+      "id": "4x6tnv1n",
+      "props": {},
+      "textId": "Climb through the vines",
+      "type": "choice"
+    },
+    "b7zo8kyj": {
+      "children": [],
+      "id": "b7zo8kyj",
+      "props": {},
+      "textId": "You tried to climb through the vines. Hoping that the plant doesn't break, you keep trying to climb. Finally you managed to get out of the hole",
+      "type": "narration"
+    },
+    "leatgru1": {
+      "children": [],
+      "id": "leatgru1",
+      "props": {
+        "target": "Deep_10"
+      },
+      "textId": "Deep_10",
+      "type": "jump"
+    },
+    "9hnwabdj": {
+      "children": [],
+      "id": "9hnwabdj",
+      "props": {
+        "name": "Deep_10"
+      },
+      "textId": "Deep_10",
+      "type": "label"
+    },
+    "1jmjrbeu": {
+      "children": [
+        "i5rg4eyf"
+      ],
+      "id": "1jmjrbeu",
+      "props": {
+        "dirs": [
+          "forward",
+          "back",
+          "left"
+        ]
+      },
+      "textId": "Jalan ke depan, belakang, kiri",
+      "type": "move"
+    },
+    "i5rg4eyf": {
+      "children": [],
+      "id": "i5rg4eyf",
+      "props": {},
+      "textId": "TODO",
+      "type": "narration"
+    },
+    "v0he4gag": {
+      "children": [
+        "ndh0zljh"
+      ],
+      "id": "v0he4gag",
+      "props": {
+        "dirs": [
+          "right"
+        ]
+      },
+      "textId": "Jalan ke kanan",
+      "type": "move"
+    },
+    "ndh0zljh": {
+      "children": [],
+      "id": "ndh0zljh",
+      "props": {
+        "target": "End_Forest"
+      },
+      "textId": "End_Forest",
+      "type": "jump"
+    },
+    "a3rjbmei": {
+      "children": [],
+      "id": "a3rjbmei",
+      "props": {
+        "name": "End_Forest"
+      },
+      "textId": "End_Forest",
+      "type": "label"
+    },
+    "x2yrxuwy": {
+      "children": [],
+      "id": "x2yrxuwy",
+      "props": {},
+      "textId": "After walking for a while, you finally arrive at the village gate. Someone on guard there saw you walking. You suddenly feel your body is very tired, and finally faint.\n'Hey, are you okay?’, the person asked. But you are no longer conscious.",
+      "type": "narration"
+    },
+    "l6zmfrfn": {
+      "children": [],
+      "id": "l6zmfrfn",
+      "props": {},
+      "textId": "",
+      "type": "end"
+    }
+  },
+  "rootIds": [
+    "ez1wwii7",
+    "3rii0fu5",
+    "ncftar3p",
+    "oe6qd94p"
+  ],
+  "title": "Chapter 2",
+  "version": 1
+}

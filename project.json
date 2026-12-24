@@ -1,7 +1,8 @@
 {
   "chapterOrder": [
     "sevnf9ft",
-    "15fzztvq"
+    "15fzztvq",
+    "a38s4nvw"
   ],
   "flags": [
     {
@@ -35,6 +36,10 @@
     {
       "key": "knife",
       "nameId": "knife"
+    },
+    {
+      "key": "torch",
+      "nameId": "torch"
     }
   ],
   "title": "Chapter_1_main_test",
