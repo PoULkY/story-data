@@ -4,27 +4,27 @@
 === start ===
 // Start
 // Converted from chapter_2.ink (Unity). Written in English: rewrite the text in Indonesian (the English export then needs the translation, Phase 5).
-You go down the stairs and you're at the bottom. You see that there is a way out in front of you
+Kamu menuruni tangga dan sampai di bawah. Kamu melihat ada jalan keluar di depanmu 2
 -> start.h_4gyeab2u
 
 = h_4gyeab2u
 // Jalan ke depan
 + [N]
-    You go along the road leaving the radio station and go back into the forest
+    Kamu menyusuri jalan meninggalkan stasiun radio dan kembali masuk ke hutan
     -> forest
 // Jalan ke belakang, kanan
 + [S]
     -> start.m_f1bqhv8u
 // Jalan ke kiri
 + [W]
-    You feel like you don't need to climb stairs anymore
+    Kamu merasa tidak perlu menaiki tangga lagi
     -> start.h_4gyeab2u
 // Jalan ke belakang, kanan
 + [E]
     -> start.m_f1bqhv8u
 
 = m_f1bqhv8u
-The way to town is not this way
+Jalan ke kota bukan lewat sini
 -> start.h_4gyeab2u
 
 === forest ===
@@ -35,11 +35,11 @@ The way to town is not this way
 = h_oyudrzqr
 // Jalan ke depan
 + [N]
-    You look around you and everything is a forest
+    Kamu melihat sekelilingmu dan semuanya hutan
     -> forest.forest_1
 // Jalan ke belakang
 + [S]
-    The way to town is not this way
+    Jalan ke kota bukan lewat sini
     -> forest.h_oyudrzqr
 // Jalan ke kiri, kanan
 + [W]
@@ -49,7 +49,7 @@ The way to town is not this way
     -> forest.m_uxk39epg
 
 = m_uxk39epg
-You don't want to get lost so you don't want to go there
+Kamu tidak ingin tersesat, jadi kamu tidak mau pergi ke sana
 -> forest.h_oyudrzqr
 
 = forest_1
@@ -58,7 +58,7 @@ You don't want to get lost so you don't want to go there
 = h_skdk6npw
 // Jalan ke depan
 + [N]
-    The forest is getting denser
+    Hutannya semakin lebat
     -> forest.forest_2
 // Jalan ke belakang
 + [S]
@@ -71,7 +71,7 @@ You don't want to get lost so you don't want to go there
     -> forest.m_ee116vde
 
 = m_ee116vde
-You don't want to get lost so you don't want to go there
+Kamu tidak ingin tersesat, jadi kamu tidak mau pergi ke sana
 -> forest.h_skdk6npw
 
 = forest_2
@@ -83,7 +83,7 @@ You don't want to get lost so you don't want to go there
     -> forest.forest_people_event
 // Jalan ke belakang
 + [S]
-    You look around you and everything is a forest
+    Kamu melihat sekelilingmu dan semuanya hutan
     -> forest.forest_1
 // Jalan ke kiri, kanan
 + [W]
@@ -93,19 +93,19 @@ You don't want to get lost so you don't want to go there
     -> forest.m_rz215d3i
 
 = m_rz215d3i
-You don't want to get lost so you don't want to go there
+Kamu tidak ingin tersesat, jadi kamu tidak mau pergi ke sana
 -> forest.h_du9hdnbv
 
 = forest_people_event
-When you walk, you meet someone. The person asked you for help. He asked for medicine for himself who was dying.
+Saat berjalan, kamu bertemu seseorang. Orang itu meminta bantuanmu. Dia meminta obat untuk dirinya yang sedang sekarat.
 -> forest.h_32y7b7hn
 
 = h_32y7b7hn
-* [Give the medicine]
-    You give the person medicine. The person thanked him and gave him an item. He said that if you find a village and enter there, show him this item
+* [Berikan obat]
+    Kamu memberikan obat kepada orang itu. Dia berterima kasih dan memberimu sebuah barang. Dia berkata bahwa jika kamu menemukan sebuah desa dan masuk ke sana, tunjukkan barang ini
     -> forest.h_94p0dvdc
-* [Don't give]
-    You don't give that person medicine. The person was sad and slept. You try to hold the person's hand, but a cold feeling attacks your sense of touch. You also know that he is dead.
+* [Jangan berikan]
+    Kamu tidak memberikan obat kepada orang itu. Orang itu sedih lalu tertidur. Kamu mencoba menggenggam tangannya, namun rasa dingin menyergap indra perabamu. Kamu pun tahu bahwa dia sudah meninggal.
     -> forest.h_bh86rhya
 
 = h_94p0dvdc
@@ -138,17 +138,17 @@ When you walk, you meet someone. The person asked you for help. He asked for med
 
 === forest_sign_torch ===
 // Forest_Sign_Torch
-You find a sign that says “village”, and heads to the right. There was a burning torch stuck there
+Kamu menemukan papan bertuliskan “desa”, yang mengarah ke kanan. Ada obor menyala yang tertancap di sana
 -> forest_sign_torch.h_ihcimcdl
 
 = h_ihcimcdl
-+ [Take it]
-    You take the torch with you
++ [Ambil]
+    Kamu membawa obor itu
     // Added: the old Ink checks for the torch later but never gave it.
     ~ getItem("torch")
     -> forest_road_to_village
-+ [Leave it]
-    You leave it
++ [Tinggalkan]
+    Kamu meninggalkannya
     -> forest_road_to_village
 
 === forest_road_to_village ===
@@ -168,10 +168,10 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.m_uhoo82xg
 // Jalan ke kanan
 + [E]
-    You keep walking to reach the village. You just realized that your surroundings were getting darker, indicating that it was already evening
+    Kamu terus berjalan untuk mencapai desa. Kamu baru menyadari bahwa sekelilingmu semakin gelap, tanda bahwa hari sudah petang
     {
         - isHasItem("torch"):
-            By using a torch, you try to penetrate the dark night and dense forest
+            Dengan obor, kamu mencoba menembus gelapnya malam dan lebatnya hutan
     }
     // (sfx of night sounds in the forest such as owls, crickets, etc.)
     -> forest_road_to_village.deep_1
@@ -195,7 +195,7 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.m_iyds00wq
 // Jalan ke kanan
 + [E]
-    You keep going
+    Kamu terus berjalan
     -> forest_road_to_village.deep_2
 
 = m_iyds00wq
@@ -217,7 +217,7 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.m_mga6xerd
 // Jalan ke kanan
 + [E]
-    You look below you, there is something different, it turns out there is a poisonous snake. You stepped over the snake and continued walking
+    Kamu melihat ke bawah, ada sesuatu yang berbeda, ternyata ada ular berbisa. Kamu melangkahi ular itu dan melanjutkan perjalanan
     // Without the torch (commented out in the old Ink): "You walk and feel you touch something, then something attacks your leg. You feel pain and kick something" (Status: poisoned, damaged)
     -> forest_road_to_village.deep_3
 
@@ -240,7 +240,7 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.m_xmdy92bd
 // Jalan ke kanan
 + [E]
-    You keep going
+    Kamu terus berjalan
     -> forest_road_to_village.deep_4
 
 = m_xmdy92bd
@@ -262,7 +262,7 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.m_liijauau
 // Jalan ke kanan
 + [E]
-    You keep going
+    Kamu terus berjalan
     -> forest_road_to_village.deep_5
 
 = m_liijauau
@@ -284,7 +284,7 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.m_1y6n4ze7
 // Jalan ke kanan
 + [E]
-    Suddenly the air became colder. You feel something touch your skin. Something wet. And over time everything gets wetter. You also realize that the rain is coming.
+    Tiba-tiba udara menjadi lebih dingin. Kamu merasakan sesuatu menyentuh kulitmu. Sesuatu yang basah. Dan lama-kelamaan semuanya semakin basah. Kamu pun menyadari bahwa hujan telah datang.
     // (Raining event, sfx: raining)
     -> forest_road_to_village.deep_6
 
@@ -307,7 +307,7 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.m_stqdjygv
 // Jalan ke kanan
 + [E]
-    You look below you and see something strange. After you look closely and carefully, it turns out it is an animal trap such as for bears or dogs. You avoid the trap and keep going
+    Kamu melihat ke bawah dan menemukan sesuatu yang aneh. Setelah diperhatikan dengan saksama dan hati-hati, ternyata itu perangkap hewan, seperti untuk beruang atau anjing. Kamu menghindari perangkap itu dan terus berjalan
     // Without the torch (commented out in the old Ink): "You are walking as usual and suddenly you step on something that feels different. Then there's a mechanical sound and your legs are in a lot of pain. You point the torch at your feet and find that you have stepped on an animal trap such as for a bear or dog. You let go of the animal's trap and started walking again" (Sfx of the sound of the trap closing, taking damage)
     -> forest_road_to_village.deep_7
 
@@ -330,7 +330,7 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.m_q4elfuc3
 // Jalan ke kanan
 + [E]
-    You keep walking, the rain gets heavier. And you decided to run to get to the village more quickly for shelter
+    Kamu terus berjalan, hujan semakin deras. Kamu pun memutuskan berlari agar lebih cepat sampai di desa untuk berteduh
     // (Event the rain gets heavier) (Sfx: sound of rain getting heavier, sound of gluduk)
     -> forest_road_to_village.deep_8
 
@@ -353,7 +353,7 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.m_wutbi66c
 // Jalan ke kanan
 + [E]
-    You keep running
+    Kamu terus berlari
     -> forest_road_to_village.deep_9
 
 = m_wutbi66c
@@ -375,7 +375,7 @@ You find a sign that says “village”, and heads to the right. There was a bur
     -> forest_road_to_village.m_lg31jrt7
 // Jalan ke kanan
 + [E]
-    You keep running, and suddenly you slip. Heavy rain makes the ground muddy and slippery. You enter a hole filled with water. You see that this hole is quite deep and filled with water from the rain. You also have to think quickly or you will drown
+    Kamu terus berlari, dan tiba-tiba kamu terpeleset. Hujan deras membuat tanah menjadi berlumpur dan licin. Kamu masuk ke sebuah lubang berisi air. Kamu melihat bahwa lubang ini cukup dalam dan dipenuhi air hujan. Kamu juga harus berpikir cepat atau kamu akan tenggelam
     // The old Ink showed this only when Chapter2_ForestStep10 was true (never set), so it showed "You saw that the hole you fell into was completely filled with rainwater" instead.
     -> forest_road_to_village.hole_loop
 
@@ -387,11 +387,11 @@ You find a sign that says “village”, and heads to the right. There was a bur
 -> forest_road_to_village.h_6429lbfc
 
 = h_6429lbfc
-* [Climb through the wall]
-    You try to climb out. However, the flow of water makes the walls slippery. You fell back into the water
+* [Panjat lewat dinding]
+    Kamu mencoba memanjat keluar. Namun, aliran air membuat dindingnya licin. Kamu jatuh kembali ke dalam air
     -> forest_road_to_village.hole_loop
-* [Climb through the vines]
-    You tried to climb through the vines. Hoping that the plant doesn't break, you keep trying to climb. Finally you managed to get out of the hole
+* [Panjat lewat tanaman rambat]
+    Kamu mencoba memanjat lewat tanaman rambat. Sambil berharap tanaman itu tidak putus, kamu terus berusaha memanjat. Akhirnya kamu berhasil keluar dari lubang
     -> forest_road_to_village.deep_10
 
 = deep_10
@@ -416,6 +416,6 @@ You find a sign that says “village”, and heads to the right. There was a bur
 -> forest_road_to_village.h_1jmjrbeu
 
 = end_forest
-After walking for a while, you finally arrive at the village gate. Someone on guard there saw you walking. You suddenly feel your body is very tired, and finally faint.
-'Hey, are you okay?’, the person asked. But you are no longer conscious.
+Setelah berjalan beberapa lama, akhirnya kamu sampai di gerbang desa. Seseorang yang berjaga di sana melihatmu berjalan. Tiba-tiba kamu merasa tubuhmu sangat lelah, dan akhirnya pingsan.
+'Hei, kamu tidak apa-apa?’, tanya orang itu. Namun kamu sudah tidak sadar.
 -> END

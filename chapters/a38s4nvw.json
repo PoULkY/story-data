@@ -27,11 +27,11 @@
     "gbejul5h": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "8d40ec29",
+      "enSourceHash": "d7c18ec9",
       "id": "gbejul5h",
       "props": {},
       "textEn": "You go down the stairs and you're at the bottom. You see that there is a way out in front of you",
-      "textId": "You go down the stairs and you're at the bottom. You see that there is a way out in front of you",
+      "textId": "Kamu menuruni tangga dan sampai di bawah. Kamu melihat ada jalan keluar di depanmu 2",
       "type": "narration"
     },
     "4gyeab2u": {
@@ -54,11 +54,11 @@
     "v80zzhv9": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "288efc90",
+      "enSourceHash": "82e771b9",
       "id": "v80zzhv9",
       "props": {},
       "textEn": "You go along the road leaving the radio station and go back into the forest",
-      "textId": "You go along the road leaving the radio station and go back into the forest",
+      "textId": "Kamu menyusuri jalan meninggalkan stasiun radio dan kembali masuk ke hutan",
       "type": "narration"
     },
     "6mwgryvw": {
@@ -88,11 +88,11 @@
     "95jjayul": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "3f4dfa44",
+      "enSourceHash": "775fe247",
       "id": "95jjayul",
       "props": {},
       "textEn": "The way to town is not this way",
-      "textId": "The way to town is not this way",
+      "textId": "Jalan ke kota bukan lewat sini",
       "type": "narration"
     },
     "wn9bfj85": {
@@ -114,11 +114,11 @@
     "hq3t58oe": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "dc25fef7",
+      "enSourceHash": "cf495f86",
       "id": "hq3t58oe",
       "props": {},
       "textEn": "You feel like you don't need to climb stairs anymore",
-      "textId": "You feel like you don't need to climb stairs anymore",
+      "textId": "Kamu merasa tidak perlu menaiki tangga lagi",
       "type": "narration"
     },
     "3rii0fu5": {
@@ -174,11 +174,11 @@
     "f5uipnaf": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "a27ab2f3",
+      "enSourceHash": "ac5e6f86",
       "id": "f5uipnaf",
       "props": {},
       "textEn": "You look around you and everything is a forest",
-      "textId": "You look around you and everything is a forest",
+      "textId": "Kamu melihat sekelilingmu dan semuanya hutan",
       "type": "narration"
     },
     "21mkatnc": {
@@ -209,11 +209,11 @@
     "q4d3alwf": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "3f4dfa44",
+      "enSourceHash": "775fe247",
       "id": "q4d3alwf",
       "props": {},
       "textEn": "The way to town is not this way",
-      "textId": "The way to town is not this way",
+      "textId": "Jalan ke kota bukan lewat sini",
       "type": "narration"
     },
     "uxk39epg": {
@@ -236,11 +236,11 @@
     "qg21dgmn": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "d1e6ad11",
+      "enSourceHash": "9bb79ac4",
       "id": "qg21dgmn",
       "props": {},
       "textEn": "You don't want to get lost so you don't want to go there",
-      "textId": "You don't want to get lost so you don't want to go there",
+      "textId": "Kamu tidak ingin tersesat, jadi kamu tidak mau pergi ke sana",
       "type": "narration"
     },
     "4zptw565": {
@@ -272,11 +272,11 @@
     "qa11622i": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "f58739c2",
+      "enSourceHash": "872dab65",
       "id": "qa11622i",
       "props": {},
       "textEn": "The forest is getting denser",
-      "textId": "The forest is getting denser",
+      "textId": "Hutannya semakin lebat",
       "type": "narration"
     },
     "0i78zyod": {
@@ -333,11 +333,11 @@
     "rjswx3ad": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "d1e6ad11",
+      "enSourceHash": "9bb79ac4",
       "id": "rjswx3ad",
       "props": {},
       "textEn": "You don't want to get lost so you don't want to go there",
-      "textId": "You don't want to get lost so you don't want to go there",
+      "textId": "Kamu tidak ingin tersesat, jadi kamu tidak mau pergi ke sana",
       "type": "narration"
     },
     "h7zj02hl": {
@@ -394,11 +394,11 @@
     "kwgq77br": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "a27ab2f3",
+      "enSourceHash": "ac5e6f86",
       "id": "kwgq77br",
       "props": {},
       "textEn": "You look around you and everything is a forest",
-      "textId": "You look around you and everything is a forest",
+      "textId": "Kamu melihat sekelilingmu dan semuanya hutan",
       "type": "narration"
     },
     "b4vuefex": {
@@ -430,11 +430,11 @@
     "oz6ptmw6": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "d1e6ad11",
+      "enSourceHash": "9bb79ac4",
       "id": "oz6ptmw6",
       "props": {},
       "textEn": "You don't want to get lost so you don't want to go there",
-      "textId": "You don't want to get lost so you don't want to go there",
+      "textId": "Kamu tidak ingin tersesat, jadi kamu tidak mau pergi ke sana",
       "type": "narration"
     },
     "cvzxz12z": {
@@ -449,11 +449,11 @@
     "2iv5aa3s": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "e6d46253",
+      "enSourceHash": "23e8add5",
       "id": "2iv5aa3s",
       "props": {},
       "textEn": "When you walk, you meet someone. The person asked you for help. He asked for medicine for himself who was dying.",
-      "textId": "When you walk, you meet someone. The person asked you for help. He asked for medicine for himself who was dying.",
+      "textId": "Saat berjalan, kamu bertemu seseorang. Orang itu meminta bantuanmu. Dia meminta obat untuk dirinya yang sedang sekarat.",
       "type": "narration"
     },
     "32y7b7hn": {
@@ -462,21 +462,21 @@
         "94p0dvdc"
       ],
       "enLocked": true,
-      "enSourceHash": "d45d03bd",
+      "enSourceHash": "c28cbc33",
       "id": "32y7b7hn",
       "props": {},
       "textEn": "Give the medicine",
-      "textId": "Give the medicine",
+      "textId": "Berikan obat",
       "type": "choice"
     },
     "9pxa7to2": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "515b09d4",
+      "enSourceHash": "9050be9e",
       "id": "9pxa7to2",
       "props": {},
       "textEn": "You give the person medicine. The person thanked him and gave him an item. He said that if you find a village and enter there, show him this item",
-      "textId": "You give the person medicine. The person thanked him and gave him an item. He said that if you find a village and enter there, show him this item",
+      "textId": "Kamu memberikan obat kepada orang itu. Dia berterima kasih dan memberimu sebuah barang. Dia berkata bahwa jika kamu menemukan sebuah desa dan masuk ke sana, tunjukkan barang ini",
       "type": "narration"
     },
     "94p0dvdc": {
@@ -508,21 +508,21 @@
         "bh86rhya"
       ],
       "enLocked": true,
-      "enSourceHash": "a161e756",
+      "enSourceHash": "f9da4762",
       "id": "zp4hrx89",
       "props": {},
       "textEn": "Don't give",
-      "textId": "Don't give",
+      "textId": "Jangan berikan",
       "type": "choice"
     },
     "zu4pdid7": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "8764cfa7",
+      "enSourceHash": "42eba775",
       "id": "zu4pdid7",
       "props": {},
       "textEn": "You don't give that person medicine. The person was sad and slept. You try to hold the person's hand, but a cold feeling attacks your sense of touch. You also know that he is dead.",
-      "textId": "You don't give that person medicine. The person was sad and slept. You try to hold the person's hand, but a cold feeling attacks your sense of touch. You also know that he is dead.",
+      "textId": "Kamu tidak memberikan obat kepada orang itu. Orang itu sedih lalu tertidur. Kamu mencoba menggenggam tangannya, namun rasa dingin menyergap indra perabamu. Kamu pun tahu bahwa dia sudah meninggal.",
       "type": "narration"
     },
     "bh86rhya": {
@@ -564,11 +564,11 @@
     "nsj9hymw": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "cec53a38",
+      "enSourceHash": "c259bfa7",
       "id": "nsj9hymw",
       "props": {},
       "textEn": "You find a sign that says “village”, and heads to the right. There was a burning torch stuck there",
-      "textId": "You find a sign that says “village”, and heads to the right. There was a burning torch stuck there",
+      "textId": "Kamu menemukan papan bertuliskan “desa”, yang mengarah ke kanan. Ada obor menyala yang tertancap di sana",
       "type": "narration"
     },
     "ihcimcdl": {
@@ -579,23 +579,23 @@
         "912jay0u"
       ],
       "enLocked": true,
-      "enSourceHash": "1718a43f",
+      "enSourceHash": "339aecf6",
       "id": "ihcimcdl",
       "props": {
         "sticky": true
       },
       "textEn": "Take it",
-      "textId": "Take it",
+      "textId": "Ambil",
       "type": "choice"
     },
     "rmmpmgk0": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "90942915",
+      "enSourceHash": "48d58e39",
       "id": "rmmpmgk0",
       "props": {},
       "textEn": "You take the torch with you",
-      "textId": "You take the torch with you",
+      "textId": "Kamu membawa obor itu",
       "type": "narration"
     },
     "zivxa7al": {
@@ -630,23 +630,23 @@
         "no41uhup"
       ],
       "enLocked": true,
-      "enSourceHash": "fb3e2fed",
+      "enSourceHash": "fd25c6b7",
       "id": "3pfd4ona",
       "props": {
         "sticky": true
       },
       "textEn": "Leave it",
-      "textId": "Leave it",
+      "textId": "Tinggalkan",
       "type": "choice"
     },
     "p06dn9yw": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "6aaa2c04",
+      "enSourceHash": "6f644dc1",
       "id": "p06dn9yw",
       "props": {},
       "textEn": "You leave it",
-      "textId": "You leave it",
+      "textId": "Kamu meninggalkannya",
       "type": "narration"
     },
     "no41uhup": {
@@ -762,11 +762,11 @@
     "xqcis6sb": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "0d845934",
+      "enSourceHash": "afe6ac3b",
       "id": "xqcis6sb",
       "props": {},
       "textEn": "You keep walking to reach the village. You just realized that your surroundings were getting darker, indicating that it was already evening",
-      "textId": "You keep walking to reach the village. You just realized that your surroundings were getting darker, indicating that it was already evening",
+      "textId": "Kamu terus berjalan untuk mencapai desa. Kamu baru menyadari bahwa sekelilingmu semakin gelap, tanda bahwa hari sudah petang",
       "type": "narration"
     },
     "gviz59vo": {
@@ -787,11 +787,11 @@
     "qj8ypoe9": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "e502401c",
+      "enSourceHash": "736c5d7d",
       "id": "qj8ypoe9",
       "props": {},
       "textEn": "By using a torch, you try to penetrate the dark night and dense forest",
-      "textId": "By using a torch, you try to penetrate the dark night and dense forest",
+      "textId": "Dengan obor, kamu mencoba menembus gelapnya malam dan lebatnya hutan",
       "type": "narration"
     },
     "9c16kdg4": {
@@ -867,11 +867,11 @@
     "49wnzi6l": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "6b78a22b",
+      "enSourceHash": "5382ddab",
       "id": "49wnzi6l",
       "props": {},
       "textEn": "You keep going",
-      "textId": "You keep going",
+      "textId": "Kamu terus berjalan",
       "type": "narration"
     },
     "hp3fxd0g": {
@@ -941,11 +941,11 @@
     "gept3h0i": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "f794eff7",
+      "enSourceHash": "0fba488c",
       "id": "gept3h0i",
       "props": {},
       "textEn": "You look below you, there is something different, it turns out there is a poisonous snake. You stepped over the snake and continued walking",
-      "textId": "You look below you, there is something different, it turns out there is a poisonous snake. You stepped over the snake and continued walking",
+      "textId": "Kamu melihat ke bawah, ada sesuatu yang berbeda, ternyata ada ular berbisa. Kamu melangkahi ular itu dan melanjutkan perjalanan",
       "type": "narration"
     },
     "6h12qoqd": {
@@ -1021,11 +1021,11 @@
     "kmstmuh3": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "6b78a22b",
+      "enSourceHash": "5382ddab",
       "id": "kmstmuh3",
       "props": {},
       "textEn": "You keep going",
-      "textId": "You keep going",
+      "textId": "Kamu terus berjalan",
       "type": "narration"
     },
     "blbr7636": {
@@ -1094,11 +1094,11 @@
     "7nn6jnaq": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "6b78a22b",
+      "enSourceHash": "5382ddab",
       "id": "7nn6jnaq",
       "props": {},
       "textEn": "You keep going",
-      "textId": "You keep going",
+      "textId": "Kamu terus berjalan",
       "type": "narration"
     },
     "49wj5ukt": {
@@ -1168,11 +1168,11 @@
     "6ssjs44y": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "d57413ba",
+      "enSourceHash": "d1943dab",
       "id": "6ssjs44y",
       "props": {},
       "textEn": "Suddenly the air became colder. You feel something touch your skin. Something wet. And over time everything gets wetter. You also realize that the rain is coming.",
-      "textId": "Suddenly the air became colder. You feel something touch your skin. Something wet. And over time everything gets wetter. You also realize that the rain is coming.",
+      "textId": "Tiba-tiba udara menjadi lebih dingin. Kamu merasakan sesuatu menyentuh kulitmu. Sesuatu yang basah. Dan lama-kelamaan semuanya semakin basah. Kamu pun menyadari bahwa hujan telah datang.",
       "type": "narration"
     },
     "3udnuiq0": {
@@ -1249,11 +1249,11 @@
     "e92a6p0c": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "3694b9c7",
+      "enSourceHash": "c66248da",
       "id": "e92a6p0c",
       "props": {},
       "textEn": "You look below you and see something strange. After you look closely and carefully, it turns out it is an animal trap such as for bears or dogs. You avoid the trap and keep going",
-      "textId": "You look below you and see something strange. After you look closely and carefully, it turns out it is an animal trap such as for bears or dogs. You avoid the trap and keep going",
+      "textId": "Kamu melihat ke bawah dan menemukan sesuatu yang aneh. Setelah diperhatikan dengan saksama dan hati-hati, ternyata itu perangkap hewan, seperti untuk beruang atau anjing. Kamu menghindari perangkap itu dan terus berjalan",
       "type": "narration"
     },
     "bij7ofd8": {
@@ -1330,11 +1330,11 @@
     "bgp7xx1t": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "26d4d8ce",
+      "enSourceHash": "2410042d",
       "id": "bgp7xx1t",
       "props": {},
       "textEn": "You keep walking, the rain gets heavier. And you decided to run to get to the village more quickly for shelter",
-      "textId": "You keep walking, the rain gets heavier. And you decided to run to get to the village more quickly for shelter",
+      "textId": "Kamu terus berjalan, hujan semakin deras. Kamu pun memutuskan berlari agar lebih cepat sampai di desa untuk berteduh",
       "type": "narration"
     },
     "1zfkslpt": {
@@ -1410,11 +1410,11 @@
     "w4f3udwh": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "954f5aae",
+      "enSourceHash": "d88b42d3",
       "id": "w4f3udwh",
       "props": {},
       "textEn": "You keep running",
-      "textId": "You keep running",
+      "textId": "Kamu terus berlari",
       "type": "narration"
     },
     "6jybxgsy": {
@@ -1484,11 +1484,11 @@
     "co3qvb79": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "ee7841a6",
+      "enSourceHash": "6f8723a9",
       "id": "co3qvb79",
       "props": {},
       "textEn": "You keep running, and suddenly you slip. Heavy rain makes the ground muddy and slippery. You enter a hole filled with water. You see that this hole is quite deep and filled with water from the rain. You also have to think quickly or you will drown",
-      "textId": "You keep running, and suddenly you slip. Heavy rain makes the ground muddy and slippery. You enter a hole filled with water. You see that this hole is quite deep and filled with water from the rain. You also have to think quickly or you will drown",
+      "textId": "Kamu terus berlari, dan tiba-tiba kamu terpeleset. Hujan deras membuat tanah menjadi berlumpur dan licin. Kamu masuk ke sebuah lubang berisi air. Kamu melihat bahwa lubang ini cukup dalam dan dipenuhi air hujan. Kamu juga harus berpikir cepat atau kamu akan tenggelam",
       "type": "narration"
     },
     "00fawchp": {
@@ -1522,21 +1522,21 @@
         "n97p9ygp"
       ],
       "enLocked": true,
-      "enSourceHash": "047481c8",
+      "enSourceHash": "b3521911",
       "id": "6429lbfc",
       "props": {},
       "textEn": "Climb through the wall",
-      "textId": "Climb through the wall",
+      "textId": "Panjat lewat dinding",
       "type": "choice"
     },
     "a81ph6ig": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "c49c384c",
+      "enSourceHash": "7f5c7650",
       "id": "a81ph6ig",
       "props": {},
       "textEn": "You try to climb out. However, the flow of water makes the walls slippery. You fell back into the water",
-      "textId": "You try to climb out. However, the flow of water makes the walls slippery. You fell back into the water",
+      "textId": "Kamu mencoba memanjat keluar. Namun, aliran air membuat dindingnya licin. Kamu jatuh kembali ke dalam air",
       "type": "narration"
     },
     "n97p9ygp": {
@@ -1554,21 +1554,21 @@
         "leatgru1"
       ],
       "enLocked": true,
-      "enSourceHash": "50694e0d",
+      "enSourceHash": "e637b837",
       "id": "4x6tnv1n",
       "props": {},
       "textEn": "Climb through the vines",
-      "textId": "Climb through the vines",
+      "textId": "Panjat lewat tanaman rambat",
       "type": "choice"
     },
     "b7zo8kyj": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "36db17df",
+      "enSourceHash": "4f6bd939",
       "id": "b7zo8kyj",
       "props": {},
       "textEn": "You tried to climb through the vines. Hoping that the plant doesn't break, you keep trying to climb. Finally you managed to get out of the hole",
-      "textId": "You tried to climb through the vines. Hoping that the plant doesn't break, you keep trying to climb. Finally you managed to get out of the hole",
+      "textId": "Kamu mencoba memanjat lewat tanaman rambat. Sambil berharap tanaman itu tidak putus, kamu terus berusaha memanjat. Akhirnya kamu berhasil keluar dari lubang",
       "type": "narration"
     },
     "leatgru1": {
@@ -1654,11 +1654,11 @@
     "x2yrxuwy": {
       "children": [],
       "enLocked": true,
-      "enSourceHash": "79528cb2",
+      "enSourceHash": "e2ab48d7",
       "id": "x2yrxuwy",
       "props": {},
       "textEn": "After walking for a while, you finally arrive at the village gate. Someone on guard there saw you walking. You suddenly feel your body is very tired, and finally faint.\n'Hey, are you okay?’, the person asked. But you are no longer conscious.",
-      "textId": "After walking for a while, you finally arrive at the village gate. Someone on guard there saw you walking. You suddenly feel your body is very tired, and finally faint.\n'Hey, are you okay?’, the person asked. But you are no longer conscious.",
+      "textId": "Setelah berjalan beberapa lama, akhirnya kamu sampai di gerbang desa. Seseorang yang berjaga di sana melihatmu berjalan. Tiba-tiba kamu merasa tubuhmu sangat lelah, dan akhirnya pingsan.\n'Hei, kamu tidak apa-apa?’, tanya orang itu. Namun kamu sudah tidak sadar.",
       "type": "narration"
     },
     "l6zmfrfn": {
