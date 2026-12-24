@@ -4,7 +4,7 @@
 === start ===
 // Start
 // Converted from chapter_2.ink (Unity). Written in English: rewrite the text in Indonesian (the English export then needs the translation, Phase 5).
-Kamu menuruni tangga dan sampai di bawah. Kamu melihat ada jalan keluar di depanmu 2
+Kamu menuruni tangga dan sampai di bawah. Kamu melihat ada jalan keluar di depanmu
 -> start.h_4gyeab2u
 
 = h_4gyeab2u
